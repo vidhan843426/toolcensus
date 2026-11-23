@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.40.0` |
+| Latest observed version | `3.41.0` |
 | Status | ok |
-| Weekly downloads | 181916 |
+| Weekly downloads | 120192 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.firecrawl/firecrawl-mcp-server |
-| Surface hash | `sha256:b4d96620261e46b5` |
+| Surface hash | `sha256:b4c088609db80bee` |
 
 
 
@@ -20,8 +20,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 37 |
-| `median_days_between_releases` | 0.33 |
+| `releases_last_90d` | 38 |
+| `median_days_between_releases` | 0.39 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -31,34 +31,34 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `alexandria_library_read` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `0b81877d006b` |
-| `alexandria_library_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9a11f33c2abd` |
-| `firecrawl_agent` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4aedaa0fe2a1` |
-| `firecrawl_agent_status` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `7ac5a1d808df` |
-| `firecrawl_check_crawl_status` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `6a1b230b94bd` |
-| `firecrawl_crawl` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2d0ab3d6eb91` |
-| `firecrawl_credit_usage` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `bfa91294f0c6` |
-| `firecrawl_developer_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `69920f95a81b` |
-| `firecrawl_find_tools` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `7f14a9a85d56` |
-| `firecrawl_gov_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `863fa5d9a010` |
-| `firecrawl_interact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `14635da376cb` |
-| `firecrawl_interact_stop` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `dc51b0e79e2a` |
-| `firecrawl_map` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `127e48e1c7fe` |
-| `firecrawl_monitor_check` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `1325f266ae02` |
-| `firecrawl_monitor_checks` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `d32a8c8b2c70` |
-| `firecrawl_monitor_create` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `356bec67bd94` |
-| `firecrawl_monitor_delete` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d7fe9d5238f6` |
-| `firecrawl_monitor_get` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `466d2c4cd7ff` |
-| `firecrawl_monitor_list` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `492f5707875c` |
-| `firecrawl_monitor_run` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `798bcc488a61` |
-| `firecrawl_monitor_update` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ae7fbf8a07d1` |
-| `firecrawl_parse` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `7601fa4be366` |
-| `firecrawl_research_inspect_paper` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `b8172dd70056` |
-| `firecrawl_research_read_paper` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `a4bc3545a39c` |
-| `firecrawl_research_related_papers` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `f345334ff404` |
-| `firecrawl_research_search_papers` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `154819657205` |
-| `firecrawl_scrape` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `bc4765675eed` |
-| `firecrawl_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `f197af08eefb` |
+| `alexandria_library_read` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `55cd84661ee2` |
+| `alexandria_library_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `639d7b0b7099` |
+| `firecrawl_agent` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3303eb78d13a` |
+| `firecrawl_agent_status` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `740b07de711b` |
+| `firecrawl_check_crawl_status` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `09f0c78c5ade` |
+| `firecrawl_crawl` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d0251a9acf7d` |
+| `firecrawl_credit_usage` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `052e7047adb1` |
+| `firecrawl_developer_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `76175243a28c` |
+| `firecrawl_gov_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `c9a222c0a23e` |
+| `firecrawl_interact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `71e74e04dc1a` |
+| `firecrawl_interact_stop` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6a5f8c90070a` |
+| `firecrawl_map` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `06efb6754398` |
+| `firecrawl_monitor_check` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `55e203d939f2` |
+| `firecrawl_monitor_checks` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `94a1583fe906` |
+| `firecrawl_monitor_create` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `830e025d36e5` |
+| `firecrawl_monitor_delete` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `824286844fbf` |
+| `firecrawl_monitor_get` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `ba42174d79de` |
+| `firecrawl_monitor_list` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `5e5fb3079f40` |
+| `firecrawl_monitor_run` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d43d069440bb` |
+| `firecrawl_monitor_update` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `30208b8850dd` |
+| `firecrawl_parse` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `ffea6e35af06` |
+| `firecrawl_research_inspect_paper` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `7e8b29f83346` |
+| `firecrawl_research_lookup_protein` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `4dd16b002881` |
+| `firecrawl_research_read_paper` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `e5acfd58bdf9` |
+| `firecrawl_research_related_papers` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `d55e9ea41257` |
+| `firecrawl_research_search_papers` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `7f0ebd3a58ed` |
+| `firecrawl_scrape` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `6c141e58442f` |
+| `firecrawl_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `044a36b763c4` |
 
 
 
@@ -123,5 +123,39 @@
 | week 2026-47 | `3.38.0` → `3.40.0` | `firecrawl_search` | description_changed | length 2047 -&gt; 1977 |
 | week 2026-47 | `3.38.0` → `3.40.0` | `firecrawl_search` | input_schema_changed (schema_other) | property 'query' changed (annotations/descriptions) |
 | week 2026-47 | `3.38.0` → `3.40.0` | `firecrawl_search` | output_schema_changed |  |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_research_lookup_protein` | tool_added |  |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_find_tools` | tool_removed |  |
+| week 2026-48 | `3.40.0` → `3.41.0` | `alexandria_library_read` | description_changed | length 1499 -&gt; 1555 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `alexandria_library_search` | description_changed | length 1628 -&gt; 2029 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_agent` | description_changed | length 1981 -&gt; 1979 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_agent_status` | description_changed | length 531 -&gt; 529 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_check_crawl_status` | description_changed | length 164 -&gt; 162 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_crawl` | description_changed | length 584 -&gt; 582 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_credit_usage` | description_changed | length 1450 -&gt; 1448 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_developer_search` | description_changed | length 301 -&gt; 299 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_gov_search` | description_changed | length 1050 -&gt; 1048 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_interact` | description_changed | length 874 -&gt; 872 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_interact_stop` | description_changed | length 120 -&gt; 118 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_map` | description_changed | length 665 -&gt; 663 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_monitor_check` | description_changed | length 453 -&gt; 451 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_monitor_checks` | description_changed | length 161 -&gt; 159 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_monitor_create` | description_changed | length 640 -&gt; 638 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_monitor_delete` | description_changed | length 127 -&gt; 125 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_monitor_get` | description_changed | length 117 -&gt; 115 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_monitor_list` | description_changed | length 141 -&gt; 139 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_monitor_run` | description_changed | length 161 -&gt; 159 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_monitor_update` | description_changed | length 666 -&gt; 664 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_parse` | description_changed | length 936 -&gt; 934 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_research_inspect_paper` | description_changed | length 180 -&gt; 178 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_research_inspect_paper` | output_schema_changed |  |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_research_read_paper` | description_changed | length 239 -&gt; 237 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_research_related_papers` | description_changed | length 349 -&gt; 347 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_research_related_papers` | output_schema_changed |  |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_research_search_papers` | description_changed | length 483 -&gt; 569 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_research_search_papers` | output_schema_changed |  |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_scrape` | description_changed | length 1414 -&gt; 1192 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_scrape` | input_schema_changed (schema_other) | property 'alexandria' removed; property 'requestId' removed; property 'url' now required; property 'domainTools' changed (annotations/descriptions) |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_search` | description_changed | length 1977 -&gt; 1975 |
+| week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_search` | output_schema_changed |  |
 
 

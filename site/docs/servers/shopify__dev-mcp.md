@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.18.0` |
+| Latest observed version | `1.19.0` |
 | Status | ok |
-| Weekly downloads | 36523 |
+| Weekly downloads | 64170 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:72923575196c4328` |
+| Surface hash | `sha256:36fe5bb778f89f67` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -28,7 +28,7 @@
 | `direct_dependency_count` | 20 |
 | `maintainer_count` | 6 |
 | `releases_last_90d` | 16 |
-| `median_days_between_releases` | 0.31 |
+| `median_days_between_releases` | 0.36 |
 | `repo_linked` | False |
 | `registry_listed` | False |
 
@@ -39,7 +39,7 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `feedback` | — | yes | no | `5e863df4eef7` |
-| `learn_shopify_api` | — | yes | no | `779e7b91ff27` |
+| `learn_shopify_api` | — | yes | no | `bec40fc5f203` |
 | `search_docs_chunks` | — | yes | no | `987ed2119e8d` |
 | `validate` | — | yes | no | `4968347abde5` |
 | `validate_theme` | — | yes | no | `71fc3e90e551` |
@@ -54,5 +54,6 @@
 | week 2026-45 | `1.17.0` → `1.18.0` | `learn_shopify_api` | input_schema_changed (schema_other) | property 'api': enum values added; property 'version' changed (annotations/descriptions) |
 | week 2026-45 | `1.17.0` → `1.18.0` | `search_docs_chunks` | input_schema_changed (schema_other) | property 'version' changed (annotations/descriptions) |
 | week 2026-45 | `1.17.0` → `1.18.0` | `validate` | input_schema_changed (schema_other) | property 'version' changed (annotations/descriptions) |
+| week 2026-48 | `1.18.0` → `1.19.0` | `learn_shopify_api` | description_changed | length 13562 -&gt; 13390 |
 
 

@@ -2,17 +2,17 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.74.1` |
+| Latest observed version | `3.80.1` |
 | Status | ok |
-| Weekly downloads | 72316 |
+| Weekly downloads | 56595 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.ruvnet/ruflo |
-| Surface hash | `sha256:c6821240281847da` |
+| Registry entry | not listed |
+| Surface hash | `sha256:5a15dfe1b1e6eed0` |
 
 !!! tip "Improvement hints"
-    - Consider publishing from CI with npm provenance (`npm publish --provenance`).
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 386 of 386 tools.
-    - Consider `additionalProperties: false` on the input schema of 350 tool(s) so unexpected arguments are rejected.
+    - Consider listing the server in the official MCP Registry.
+    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 394 of 394 tools.
+    - Consider `additionalProperties: false` on the input schema of 357 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -20,19 +20,19 @@
 
 | Signal | Value |
 |---|---|
-| `has_provenance` | False |
+| `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
 | `direct_dependency_count` | 1 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 127 |
+| `releases_last_90d` | 122 |
 | `median_days_between_releases` | 0.08 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (386)
+## Tools (394)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@
 | `agent_list` | — | no | no | `e2cb9b79abf0` |
 | `agent_logs` | — | yes | no | `e5157232a266` |
 | `agent_pool` | — | yes | no | `294df4ab9dfd` |
-| `agent_spawn` | — | yes | no | `cab62c0d8ef8` |
+| `agent_spawn` | — | yes | no | `0c6594d46ede` |
 | `agent_status` | — | yes | no | `cb7dab715c67` |
 | `agent_terminate` | — | yes | no | `c578667c7cef` |
 | `agent_update` | — | yes | no | `e6d2e98ad4ad` |
@@ -62,14 +62,20 @@
 | `agentdb_graph-query` | — | yes | no | `b87ec47f43e4` |
 | `agentdb_health` | — | no | no | `81cdf03e1395` |
 | `agentdb_hierarchical-delete` | — | yes | no | `09b1846e7631` |
+| `agentdb_hierarchical-get` | — | yes | no | `71a5196c40f6` |
+| `agentdb_hierarchical-list` | — | no | no | `8649a195ccb0` |
 | `agentdb_hierarchical-recall` | — | yes | no | `130096faba5d` |
-| `agentdb_hierarchical-store` | — | yes | no | `af02fe8d55b7` |
+| `agentdb_hierarchical-stats` | — | no | no | `6a148275ff23` |
+| `agentdb_hierarchical-store` | — | yes | no | `1b9b8ba985e6` |
+| `agentdb_pattern-list` | — | no | no | `ba1895600cd8` |
 | `agentdb_pattern-search` | — | yes | no | `b1f3f9967ad6` |
 | `agentdb_pattern-store` | — | yes | no | `cf491d919923` |
 | `agentdb_route` | — | yes | no | `6e25e177be1a` |
 | `agentdb_semantic-route` | — | yes | no | `c312519a9834` |
 | `agentdb_session-end` | — | yes | no | `0539bf836afc` |
 | `agentdb_session-start` | — | yes | no | `5c413866e5f7` |
+| `agentdb_skill-get` | — | yes | no | `72004073af8f` |
+| `agentdb_skill-list` | — | no | no | `5a0e5108a183` |
 | `agenticow_branch` | — | yes | no | `7753636810e1` |
 | `agenticow_checkpoint` | — | yes | no | `238ba2de57f7` |
 | `agenticow_diff` | — | yes | no | `e4bb6a823e49` |
@@ -83,8 +89,8 @@
 | `aidefence_analyze` | — | yes | no | `741df50768c6` |
 | `aidefence_has_pii` | — | yes | no | `9d76933328bd` |
 | `aidefence_is_safe` | — | yes | no | `2eef16ae1839` |
-| `aidefence_learn` | — | yes | no | `4aec06c4e667` |
-| `aidefence_scan` | — | yes | no | `5a4ba7e3acc5` |
+| `aidefence_learn` | — | yes | no | `ad045fe03da4` |
+| `aidefence_scan` | — | yes | no | `611ff4f818e9` |
 | `aidefence_stats` | — | no | no | `421e0ad68d0b` |
 | `analyze_diff` | — | no | no | `902251670477` |
 | `analyze_diff-classify` | — | no | no | `a8e7f41563e6` |
@@ -212,7 +218,7 @@
 | `hooks_notify` | — | yes | no | `bfefecff0a62` |
 | `hooks_post-command` | — | yes | no | `af3a30c12bc5` |
 | `hooks_post-edit` | — | yes | no | `390acf59f019` |
-| `hooks_post-task` | — | yes | no | `65061b2826d9` |
+| `hooks_post-task` | — | yes | no | `98f08454aac0` |
 | `hooks_pre-command` | — | yes | no | `9112fca1377f` |
 | `hooks_pre-edit` | — | yes | no | `44b38b06be8f` |
 | `hooks_pre-task` | — | yes | no | `b7f975fd9140` |
@@ -252,12 +258,13 @@
 | `memory_import` | — | yes | no | `7268fc0c06df` |
 | `memory_import_claude` | — | no | no | `f91374b5a678` |
 | `memory_list` | — | no | no | `b133e45ca277` |
+| `memory_list_scopes` | — | no | no | `5828028d0db0` |
 | `memory_migrate` | — | no | no | `da88cd110c85` |
-| `memory_retrieve` | — | yes | no | `6c437db863a7` |
-| `memory_search` | — | yes | no | `e1d0ccedfaa0` |
+| `memory_retrieve` | — | yes | no | `d1af396356b7` |
+| `memory_search` | — | yes | no | `26c1e1d30404` |
 | `memory_search_unified` | — | yes | no | `47974d9d07dd` |
 | `memory_stats` | — | no | no | `4870fa95fc5b` |
-| `memory_store` | — | yes | no | `95895dbd0b6d` |
+| `memory_store` | — | yes | no | `942cafa69b58` |
 | `metaharness_audit_list` | — | no | no | `5eba7264711a` |
 | `metaharness_audit_trend` | — | no | no | `877dbcb4f2da` |
 | `metaharness_bench` | — | yes | no | `9dcf33321f6a` |
@@ -416,12 +423,13 @@
 | `x_federation_channel_publish` | — | yes | no | `e9bbfc4fb427` |
 | `x_federation_channel_read` | — | yes | no | `d3d08c193471` |
 | `x_federation_claims` | — | no | no | `4e87535ab776` |
-| `x_federation_invite_mint` | — | no | no | `800e5724f7ff` |
+| `x_federation_invite_mint` | — | no | no | `e3ebe8068892` |
+| `x_federation_invite_revoke` | — | no | no | `3c56f7dbe296` |
 | `x_federation_join` | — | no | no | `c4b81be3fe15` |
 | `x_federation_publish` | — | yes | no | `e934951d0344` |
 | `x_federation_registry` | — | no | no | `7b666a13abd5` |
 | `x_federation_roster` | — | no | no | `4809450732bc` |
-| `x_federation_sync` | — | no | no | `82083aed2bb6` |
+| `x_federation_sync` | — | no | no | `c9bf6f73d562` |
 
 
 

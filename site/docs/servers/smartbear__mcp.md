@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.44.0` |
 | Status | ok |
-| Weekly downloads | 12217 |
+| Weekly downloads | 18565 |
 | Protocol version | 2025-11-25 |
 | Registry entry | com.smartbear/smartbear-mcp |
 | Surface hash | `sha256:4a649e2e4036822b` |
@@ -20,7 +20,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 11 |
 | `maintainer_count` | 4 |
-| `releases_last_90d` | 9 |
+| `releases_last_90d` | 8 |
 | `median_days_between_releases` | 6.06 |
 | `repo_linked` | True |
 | `registry_listed` | True |

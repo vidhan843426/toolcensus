@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.12.0` |
+| Latest observed version | `1.13.0` |
 | Status | ok |
-| Weekly downloads | 53574 |
+| Weekly downloads | 43622 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:ef2e1b7a89233097` |
+| Surface hash | `sha256:87b99f54fb3710fa` |
 
 !!! tip "Improvement hints"
     - Consider whether the install-time script(s) (postinstall) are necessary; many users install with `--ignore-scripts`.
@@ -26,7 +26,7 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 2 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 11 |
+| `releases_last_90d` | 12 |
 | `median_days_between_releases` | 3.94 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -42,7 +42,7 @@
 | `list_pages` | — | yes | no | `e93d87ebb8e1` |
 | `open_drawio_csv` | — | yes | no | `bed3de8a22ee` |
 | `open_drawio_mermaid` | — | yes | no | `f6a9af04333e` |
-| `open_drawio_xml` | — | yes | no | `0cf7bd82e3e5` |
+| `open_drawio_xml` | — | yes | no | `02aecadd2de0` |
 | `search_shapes` | — | yes | no | `45a99340eba0` |
 | `set_page` | — | yes | no | `d9ba1cb5c33c` |
 
@@ -50,4 +50,8 @@
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-48 | `1.12.0` → `1.13.0` | `open_drawio_xml` | description_changed | length 2036 -&gt; 2046 |
+
+

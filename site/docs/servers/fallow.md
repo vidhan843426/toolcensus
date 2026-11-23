@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.43.1` |
+| Latest observed version | `3.47.0` |
 | Status | ok |
-| Weekly downloads | 2514301 |
+| Weekly downloads | 2836680 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.fallow-rs/fallow |
-| Surface hash | `sha256:4cdc61d58d365739` |
+| Surface hash | `sha256:610a1f44a4f6effb` |
 
 !!! tip "Improvement hints"
     - Consider `additionalProperties: false` on the input schema of 43 tool(s) so unexpected arguments are rejected.
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 1 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 31 |
-| `median_days_between_releases` | 0.44 |
+| `releases_last_90d` | 35 |
+| `median_days_between_releases` | 0.45 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -34,14 +34,14 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `analyze` | destructiveHint, openWorldHint, readOnlyHint | no | no | `29069aa3fbbf` |
+| `analyze` | destructiveHint, openWorldHint, readOnlyHint | no | no | `c4d131546cd4` |
 | `audit` | openWorldHint, readOnlyHint | no | no | `899bbdb87d56` |
 | `check_architecture` | openWorldHint, readOnlyHint | no | no | `1bf5de8670f0` |
 | `check_changed` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b4e8aa28e6c9` |
-| `check_health` | destructiveHint, openWorldHint, readOnlyHint | no | no | `5152d6790ef6` |
+| `check_health` | destructiveHint, openWorldHint, readOnlyHint | no | no | `427e43dbed6b` |
 | `check_runtime_coverage` | openWorldHint, readOnlyHint | yes | no | `1e5f544cd9ab` |
 | `code_execute` | openWorldHint, readOnlyHint | yes | no | `326cfb170420` |
-| `decision_surface` | openWorldHint, readOnlyHint | no | no | `598907d4b1b7` |
+| `decision_surface` | openWorldHint, readOnlyHint | no | no | `7c414694c0ea` |
 | `fallow_explain` | openWorldHint, readOnlyHint | yes | no | `1751e13cd2dc` |
 | `feature_flags` | openWorldHint, readOnlyHint | no | no | `c9a0ae83f518` |
 | `find_dupes` | destructiveHint, openWorldHint, readOnlyHint | no | no | `f4d21ed47ff5` |
@@ -61,14 +61,14 @@
 | `impact_all` | idempotentHint, openWorldHint, readOnlyHint | no | no | `946dcdaf90b7` |
 | `impact_closure` | openWorldHint, readOnlyHint | yes | no | `4616ba9a6c63` |
 | `inspect_similar_code` | openWorldHint, readOnlyHint | yes | no | `662e060dd04e` |
-| `inspect_target` | openWorldHint, readOnlyHint | yes | no | `0c344b81fc9c` |
+| `inspect_target` | openWorldHint, readOnlyHint | yes | no | `c08f3106e079` |
 | `list_boundaries` | openWorldHint, readOnlyHint | no | no | `d7b860457fe1` |
 | `list_suppressions` | openWorldHint, readOnlyHint | no | no | `c2395a4de89a` |
 | `mutation_inspect` | openWorldHint, readOnlyHint | yes | no | `44da87be5b33` |
 | `mutation_plan` | openWorldHint, readOnlyHint | no | no | `b6666894e128` |
 | `mutation_tasks` | openWorldHint, readOnlyHint | no | no | `13461f8a31f8` |
 | `project_info` | openWorldHint, readOnlyHint | no | no | `6cae61909180` |
-| `recommend` | openWorldHint, readOnlyHint | no | no | `6793789389c0` |
+| `recommend` | openWorldHint, readOnlyHint | no | no | `f19ca40d578a` |
 | `security_candidates` | openWorldHint, readOnlyHint | no | no | `216f6d89e8d9` |
 | `symbol_impact` | openWorldHint, readOnlyHint | yes | yes | `e25522680b49` |
 | `trace_clone` | openWorldHint, readOnlyHint | no | no | `9ecf5020e250` |
@@ -83,4 +83,12 @@
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-48 | `3.43.1` → `3.47.0` | `analyze` | description_changed | length 2141 -&gt; 2077 |
+| week 2026-48 | `3.43.1` → `3.47.0` | `check_health` | input_schema_changed (schema_other) | property 'save_snapshot' changed (annotations/descriptions) |
+| week 2026-48 | `3.43.1` → `3.47.0` | `decision_surface` | description_changed | length 1810 -&gt; 1802 |
+| week 2026-48 | `3.43.1` → `3.47.0` | `inspect_target` | input_schema_changed (schema_other) | property 'cloud' changed (annotations/descriptions) |
+| week 2026-48 | `3.43.1` → `3.47.0` | `recommend` | description_changed | length 1300 -&gt; 1292 |
+
+

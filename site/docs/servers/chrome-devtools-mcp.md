@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `1.13.0` |
 | Status | ok |
-| Weekly downloads | 2497116 |
+| Weekly downloads | 2074550 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.ChromeDevTools/chrome-devtools-mcp |
 | Surface hash | `sha256:3407ce9aa0d44bce` |
@@ -20,7 +20,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 7 |
+| `releases_last_90d` | 6 |
 | `median_days_between_releases` | 5.58 |
 | `repo_linked` | True |
 | `registry_listed` | True |

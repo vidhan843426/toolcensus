@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `2.6.0` |
 | Status | crashed |
-| Weekly downloads | 13727 |
+| Weekly downloads | 12244 |
 | Protocol version | — |
 | Registry entry | io.github.AgentsKit-io/doc-bridge |
 | Surface hash | `—` |

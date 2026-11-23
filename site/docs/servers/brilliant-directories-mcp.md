@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `6.59.678` |
+| Latest observed version | `6.59.694` |
 | Status | requires_configuration |
-| Weekly downloads | 12312 |
+| Weekly downloads | 13491 |
 | Protocol version | — |
 | Registry entry | io.github.brilliantdirectories/brilliant-directories-mcp |
 | Surface hash | `—` |

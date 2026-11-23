@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.0.37` |
+| Latest observed version | `0.0.39` |
 | Status | ok |
-| Weekly downloads | 11705 |
+| Weekly downloads | 17627 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:a28330dc98ce56be` |
+| Surface hash | `sha256:a810e8fc02e25ee6` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -26,8 +26,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 3 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 3 |
-| `median_days_between_releases` | 5.44 |
+| `releases_last_90d` | 5 |
+| `median_days_between_releases` | 5.72 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -37,8 +37,8 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `knip-docs` | — | yes | no | `568302d806a6` |
-| `knip-run` | — | no | no | `2b1bd07a4a9d` |
+| `knip-docs` | — | yes | no | `9a4172d7a328` |
+| `knip-run` | — | no | no | `fa8d95bf6e84` |
 
 
 

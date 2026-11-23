@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.1.30` |
+| Latest observed version | `0.1.31` |
 | Status | crashed |
-| Weekly downloads | 107816 |
+| Weekly downloads | 100009 |
 | Protocol version | — |
 | Registry entry | dev.svelte/mcp |
 | Surface hash | `—` |
@@ -20,8 +20,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 3 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 4 |
-| `median_days_between_releases` | 3.71 |
+| `releases_last_90d` | 5 |
+| `median_days_between_releases` | 4.19 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

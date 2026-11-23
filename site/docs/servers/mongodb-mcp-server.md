@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `3.3.0` |
 | Status | ok |
-| Weekly downloads | 131304 |
+| Weekly downloads | 145098 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.mongodb-js/mongodb-mcp-server |
 | Surface hash | `sha256:8b67bdc6273caaa2` |
@@ -20,7 +20,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 9 |
-| `releases_last_90d` | 20 |
+| `releases_last_90d` | 18 |
 | `median_days_between_releases` | 2.67 |
 | `repo_linked` | True |
 | `registry_listed` | True |

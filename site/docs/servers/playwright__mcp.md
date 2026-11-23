@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.0.85` |
+| Latest observed version | `0.0.86` |
 | Status | ok |
-| Weekly downloads | 10908336 |
+| Weekly downloads | 11292661 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.microsoft/playwright-mcp |
-| Surface hash | `sha256:02db48a977d2e87e` |
+| Surface hash | `sha256:2dcb7d40ea1a35dc` |
 
 
 
@@ -20,7 +20,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 2 |
 | `maintainer_count` | 5 |
-| `releases_last_90d` | 15 |
+| `releases_last_90d` | 10 |
 | `median_days_between_releases` | 1.0 |
 | `repo_linked` | True |
 | `registry_listed` | True |
@@ -32,7 +32,7 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `browser_click` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `b2af2a07007d` |
-| `browser_close` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `18868ca1f33f` |
+| `browser_close` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `6e444ff911f9` |
 | `browser_console_messages` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `3a1a018a7071` |
 | `browser_drag` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `43839d2dcae9` |
 | `browser_drop` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `db23ae456891` |
@@ -64,5 +64,6 @@
 | Observed | Version | Tool | Change | Details |
 |---|---|---|---|---|
 | week 2026-47 | `0.0.84` → `0.0.85` | `browser_take_screenshot` | description_changed | length 123 -&gt; 240 |
+| week 2026-48 | `0.0.85` → `0.0.86` | `browser_close` | description_changed | length 14 -&gt; 36 |
 
 

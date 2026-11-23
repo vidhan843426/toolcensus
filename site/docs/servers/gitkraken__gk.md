@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `3.1.77` |
 | Status | crashed |
-| Weekly downloads | 99985 |
+| Weekly downloads | 101743 |
 | Protocol version | — |
 | Registry entry | com.gitkraken/gk-cli |
 | Surface hash | `—` |

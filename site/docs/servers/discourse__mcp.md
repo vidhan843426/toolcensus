@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.3.1` |
 | Status | ok |
-| Weekly downloads | 16208 |
+| Weekly downloads | 21456 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.discourse/mcp |
 | Surface hash | `sha256:dbf13b804c552d6e` |
@@ -23,7 +23,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 2 |
 | `maintainer_count` | 8 |
-| `releases_last_90d` | 2 |
+| `releases_last_90d` | 0 |
 | `median_days_between_releases` | 4.8 |
 | `repo_linked` | True |
 | `registry_listed` | True |

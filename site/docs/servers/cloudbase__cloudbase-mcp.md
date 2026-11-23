@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.37.7` |
+| Latest observed version | `2.37.9` |
 | Status | ok |
-| Weekly downloads | 37568 |
+| Weekly downloads | 26231 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.TencentCloudBase/cloudbase-mcp |
-| Surface hash | `sha256:24422fe7ad37720a` |
+| Surface hash | `sha256:9da3d6577f029f31` |
 
 !!! tip "Improvement hints"
     - Consider `additionalProperties: false` on the input schema of 42 tool(s) so unexpected arguments are rejected.
@@ -23,7 +23,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 16 |
-| `releases_last_90d` | 35 |
+| `releases_last_90d` | 30 |
 | `median_days_between_releases` | 1.05 |
 | `repo_linked` | True |
 | `registry_listed` | True |
@@ -42,12 +42,12 @@
 | `downloadTemplate` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `959663bb7224` |
 | `envDomainManagement` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bb66fefce02a` |
 | `manageAgents` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `90fbd45ba797` |
-| `manageAppAuth` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `90d502206e2f` |
+| `manageAppAuth` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5d33ed2e8bfb` |
 | `manageApps` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f8f004cb28e1` |
 | `manageCloudRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6ec7f2d25d76` |
 | `manageDataModel` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6665454c4f61` |
 | `manageEnv` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e86d3550b1ca` |
-| `manageFunctions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7d94d57f56e4` |
+| `manageFunctions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f7735c4938a2` |
 | `manageGateway` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2ccdfae6087b` |
 | `manageHosting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `552930f6e5c1` |
 | `manageLogs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e088f6d5b2e7` |
@@ -134,5 +134,7 @@
 | week 2026-47 | `2.37.5` → `2.37.7` | `deployPlan` | description_changed | length 652 -&gt; 1076 |
 | week 2026-47 | `2.37.5` → `2.37.7` | `managePermissions` | description_changed | length 2324 -&gt; 2363 |
 | week 2026-47 | `2.37.5` → `2.37.7` | `queryPermissions` | description_changed | length 1167 -&gt; 1225 |
+| week 2026-48 | `2.37.7` → `2.37.9` | `manageAppAuth` | description_changed | length 677 -&gt; 705 |
+| week 2026-48 | `2.37.7` → `2.37.9` | `manageFunctions` | input_schema_changed (schema_other) | property 'replaceAll' added (optional); property 'dryRun' changed (annotations/descriptions) |
 
 

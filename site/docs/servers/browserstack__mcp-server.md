@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.6.9` |
+| Latest observed version | `2.6.11` |
 | Status | ok |
-| Weekly downloads | 28046 |
+| Weekly downloads | 28570 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.browserstack/mcp-server |
-| Surface hash | `sha256:3438bf84e53f7316` |
+| Surface hash | `sha256:3d0f0e34c77724cf` |
 
 !!! tip "Improvement hints"
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 1 of 52 tools.
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 103 |
-| `median_days_between_releases` | 0.58 |
+| `releases_last_90d` | 109 |
+| `median_days_between_releases` | 0.65 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -48,7 +48,7 @@
 | `describeCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `352ec4b44f7b` |
 | `describeEntity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d8d19a5fe807` |
 | `expandPercyVisualTesting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `b564655f9cb7` |
-| `fetchAccessibilityIssues` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c82ff2a5778a` |
+| `fetchAccessibilityIssues` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d1fcf79541e9` |
 | `fetchAutomationScreenshots` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f8ebf936acc1` |
 | `fetchBuildInsights` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `1993fc8ec583` |
 | `fetchPercyChanges` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3713154564de` |
@@ -81,7 +81,7 @@
 | `searchCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `353bb3dd75f8` |
 | `setupBrowserStackAppAutomateTests` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `946541dc7984` |
 | `setupBrowserStackAutomateTests` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `229266611249` |
-| `startAccessibilityScan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `380a3f07694f` |
+| `startAccessibilityScan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c68bee78e12f` |
 | `submitFeedback` | — | yes | no | `2bf20ada29c1` |
 | `takeAppScreenshot` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6bc2527a2427` |
 | `updateTestCase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `456757fa48c2` |
@@ -179,5 +179,7 @@
 | week 2026-47 | `2.6.5` → `2.6.9` | `startAccessibilityScan` | input_schema_changed (schema_other) | property 'localIdentifier' added (optional); property 'scanId' added (optional); property 'advancedRules' changed (annotations/descriptions) |
 | week 2026-47 | `2.6.5` → `2.6.9` | `uploadProductRequirementFile` | description_changed | length 306 -&gt; 212 |
 | week 2026-47 | `2.6.5` → `2.6.9` | `uploadProductRequirementFile` | input_schema_changed (schema_other) | property 'file_path' changed (annotations/descriptions) |
+| week 2026-48 | `2.6.9` → `2.6.11` | `fetchAccessibilityIssues` | input_schema_changed (schema_widened) | property 'fixWorkflow' added (optional) |
+| week 2026-48 | `2.6.9` → `2.6.11` | `startAccessibilityScan` | input_schema_changed (schema_widened) | property 'scanScope' added (optional) |
 
 

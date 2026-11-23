@@ -2,16 +2,14 @@
 
 | | |
 |---|---|
-| Latest observed version | `6.3.1` |
+| Latest observed version | `6.4.1` |
 | Status | not_mcp |
-| Weekly downloads | 20160 |
+| Weekly downloads | 17597 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
 
 !!! tip "Improvement hints"
-    - Consider publishing from CI with npm provenance (`npm publish --provenance`).
-    - Consider adding a `repository` field pointing at the public source repository.
     - Consider listing the server in the official MCP Registry.
 
 
@@ -20,14 +18,14 @@
 
 | Signal | Value |
 |---|---|
-| `has_provenance` | False |
+| `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
 | `direct_dependency_count` | 7 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 48 |
-| `median_days_between_releases` | 1.01 |
-| `repo_linked` | False |
+| `releases_last_90d` | 43 |
+| `median_days_between_releases` | 1.04 |
+| `repo_linked` | True |
 | `registry_listed` | False |
 
 

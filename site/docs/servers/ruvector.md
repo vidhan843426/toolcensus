@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.3.27` |
+| Latest observed version | `0.3.28` |
 | Status | crashed |
-| Weekly downloads | 218416 |
+| Weekly downloads | 151643 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |

@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.17.2` |
+| Latest observed version | `4.18.0` |
 | Status | ok |
-| Weekly downloads | 76045 |
+| Weekly downloads | 78030 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.letoribo/mcp-graphql-enhanced |
 | Surface hash | `sha256:d6eaa146ed46cf8c` |

@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.12.23` |
-| Status | crashed |
-| Weekly downloads | 7374 |
+| Latest observed version | `0.15.4` |
+| Status | install_failed |
+| Weekly downloads | 13479 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -25,7 +25,7 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 64 |
+| `releases_last_90d` | 58 |
 | `median_days_between_releases` | 0.44 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -34,7 +34,7 @@
 
 ## Tools (0)
 
-No tools observed (server closed the connection).
+No tools observed ( 404 npm error 404  '@hasna/secrets@0.4.2' is not in this registry. npm error 404 npm error 404 Note that you can also install from a npm error 404 tarball, folder, http url, or git url. npm error A …).
 
 ## Change history
 

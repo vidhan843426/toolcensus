@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.0.2` |
+| Latest observed version | `2.0.3` |
 | Status | requires_configuration |
-| Weekly downloads | 71433 |
+| Weekly downloads | 73296 |
 | Protocol version | — |
 | Registry entry | io.github.anyproto/anytype-mcp |
 | Surface hash | `—` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 9 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 3 |
-| `median_days_between_releases` | 14.52 |
+| `releases_last_90d` | 4 |
+| `median_days_between_releases` | 13.99 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

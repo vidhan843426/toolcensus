@@ -2,18 +2,18 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.2.18` |
+| Latest observed version | `0.2.22` |
 | Status | ok |
-| Weekly downloads | 14476 |
+| Weekly downloads | 24342 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:de6b94e4e33f4e7d` |
+| Surface hash | `sha256:561a0f71d1f2af3e` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
     - Consider listing the server in the official MCP Registry.
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 14 of 14 tools.
-    - Consider `additionalProperties: false` on the input schema of 13 tool(s) so unexpected arguments are rejected.
+    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 15 of 15 tools.
+    - Consider `additionalProperties: false` on the input schema of 14 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -26,31 +26,32 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 8 |
-| `releases_last_90d` | 10 |
-| `median_days_between_releases` | 3.84 |
+| `releases_last_90d` | 13 |
+| `median_days_between_releases` | 3.63 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
 
 
-## Tools (14)
+## Tools (15)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `mcp__C2d` | — | yes | no | `753142992f02` |
 | `mcp__applyDesign` | — | yes | no | `af7caad12cde` |
-| `mcp__downloadExportAssets` | — | no | no | `006c6538b711` |
+| `mcp__downloadExportAssets` | — | no | no | `300b79d7fa10` |
 | `mcp__extractSvg` | — | no | no | `a726a3b887b9` |
 | `mcp__getComponentGenerator` | — | yes | no | `76a47a8e121e` |
 | `mcp__getComponentLink` | — | yes | no | `549d3d436a35` |
 | `mcp__getD2c` | — | yes | no | `db4c701a7b22` |
-| `mcp__getDesignSections` | — | no | no | `c0034e9d711a` |
-| `mcp__getDsl` | — | no | no | `c66a9c5d203b` |
-| `mcp__getExportList` | — | no | no | `09b3b0da83d7` |
+| `mcp__getDesignSections` | — | no | no | `0d62982bb3c9` |
+| `mcp__getDsl` | — | no | no | `477cf35c6cd9` |
+| `mcp__getExportList` | — | no | no | `80202715587b` |
 | `mcp__getFlutterGenerator` | — | yes | no | `407cfad42660` |
 | `mcp__getMeta` | — | yes | no | `05381ddce79d` |
-| `mcp__getPageLayers` | — | no | no | `de96cc8660fd` |
-| `version_0_2_18` | — | no | no | `b57f742ad67f` |
+| `mcp__getPageLayers` | — | no | no | `55eb080204ef` |
+| `mcp__renderLayers` | — | no | no | `f2393166ee0d` |
+| `version_0_2_22` | — | no | no | `b6a0ee05f743` |
 
 
 
@@ -73,5 +74,14 @@
 | week 2026-47 | `0.2.15` → `0.2.18` | `mcp__getFlutterGenerator` | input_schema_changed (schema_widened) | additionalProperties loosened |
 | week 2026-47 | `0.2.15` → `0.2.18` | `mcp__getMeta` | input_schema_changed (schema_widened) | additionalProperties loosened |
 | week 2026-47 | `0.2.15` → `0.2.18` | `mcp__getPageLayers` | input_schema_changed (schema_widened) | additionalProperties loosened |
+| week 2026-48 | `0.2.18` → `0.2.22` | `mcp__renderLayers` | tool_added |  |
+| week 2026-48 | `0.2.18` → `0.2.22` | `version_0_2_22` | tool_added |  |
+| week 2026-48 | `0.2.18` → `0.2.22` | `version_0_2_18` | tool_removed |  |
+| week 2026-48 | `0.2.18` → `0.2.22` | `mcp__downloadExportAssets` | description_changed | length 2503 -&gt; 3084 |
+| week 2026-48 | `0.2.18` → `0.2.22` | `mcp__getDesignSections` | description_changed | length 4759 -&gt; 8074 |
+| week 2026-48 | `0.2.18` → `0.2.22` | `mcp__getDsl` | description_changed | length 699 -&gt; 3156 |
+| week 2026-48 | `0.2.18` → `0.2.22` | `mcp__getExportList` | description_changed | length 2772 -&gt; 3112 |
+| week 2026-48 | `0.2.18` → `0.2.22` | `mcp__getPageLayers` | description_changed | length 3347 -&gt; 3755 |
+| week 2026-48 | `0.2.18` → `0.2.22` | `mcp__getPageLayers` | input_schema_changed (schema_other) | property 'layerId' changed (annotations/descriptions) |
 
 

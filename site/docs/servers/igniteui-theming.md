@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `30.2.0` |
+| Latest observed version | `30.3.0` |
 | Status | ok |
-| Weekly downloads | 11928 |
+| Weekly downloads | 13132 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.IgniteUI/igniteui-theming |
-| Surface hash | `sha256:7a928fdcf8d518fb` |
+| Surface hash | `sha256:a6f9810ef81fc2db` |
 
 !!! tip "Improvement hints"
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 15 of 15 tools.
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 3 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 16 |
-| `median_days_between_releases` | 1.25 |
+| `releases_last_90d` | 15 |
+| `median_days_between_releases` | 1.26 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -35,21 +35,21 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `create_component_theme` | — | yes | no | `5df91361726e` |
-| `create_custom_palette` | — | yes | no | `72f72dd994ff` |
-| `create_elevations` | — | no | no | `aaefa6dba75d` |
-| `create_palette` | — | yes | no | `82c95576b3fd` |
-| `create_theme` | — | yes | no | `6697e39d7a75` |
-| `create_typography` | — | yes | no | `6f16d608a7bc` |
+| `create_component_theme` | — | yes | no | `3d84ba469f38` |
+| `create_custom_palette` | — | yes | no | `0228a339aa7d` |
+| `create_elevations` | — | no | no | `bdaeda0938da` |
+| `create_palette` | — | yes | no | `e59333e78cc9` |
+| `create_theme` | — | yes | no | `6f8a14a66b24` |
+| `create_typography` | — | yes | no | `557987b7d02c` |
 | `detect_platform` | — | no | no | `3e1ef6c5a93e` |
 | `fit_color_scale` | — | yes | no | `a181481ae4bc` |
 | `get_chart_series_colors` | — | no | no | `1ce45923ed67` |
 | `get_color` | — | yes | no | `ae55404206b7` |
 | `get_component_design_tokens` | — | yes | no | `e3424c12267b` |
 | `read_resource` | — | yes | no | `209707e963d1` |
-| `set_roundness` | — | yes | no | `edd98b25d4c8` |
-| `set_size` | — | yes | no | `56bac120551e` |
-| `set_spacing` | — | yes | no | `bf7f1af3cab7` |
+| `set_roundness` | — | yes | no | `bcbfaed0b16f` |
+| `set_size` | — | yes | no | `69f32e0c7416` |
+| `set_spacing` | — | yes | no | `db2d29f991b9` |
 
 
 
@@ -75,5 +75,15 @@
 | week 2026-46 | `30.0.0` → `30.1.0` | `set_size` | input_schema_changed (schema_widened) | additionalProperties loosened |
 | week 2026-46 | `30.0.0` → `30.1.0` | `set_spacing` | input_schema_changed (schema_widened) | additionalProperties loosened |
 | week 2026-47 | `30.1.0` → `30.2.0` | `create_component_theme` | description_changed | length 6841 -&gt; 7784 |
+| week 2026-48 | `30.2.0` → `30.3.0` | `create_component_theme` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
+| week 2026-48 | `30.2.0` → `30.3.0` | `create_custom_palette` | description_changed | length 7079 -&gt; 7550 |
+| week 2026-48 | `30.2.0` → `30.3.0` | `create_custom_palette` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
+| week 2026-48 | `30.2.0` → `30.3.0` | `create_elevations` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
+| week 2026-48 | `30.2.0` → `30.3.0` | `create_palette` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
+| week 2026-48 | `30.2.0` → `30.3.0` | `create_theme` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
+| week 2026-48 | `30.2.0` → `30.3.0` | `create_typography` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
+| week 2026-48 | `30.2.0` → `30.3.0` | `set_roundness` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
+| week 2026-48 | `30.2.0` → `30.3.0` | `set_size` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
+| week 2026-48 | `30.2.0` → `30.3.0` | `set_spacing` | input_schema_changed (schema_other) | property 'output' changed (annotations/descriptions) |
 
 

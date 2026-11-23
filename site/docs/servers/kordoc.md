@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.24.81` |
+| Latest observed version | `4.25.5` |
 | Status | ok |
-| Weekly downloads | 75864 |
+| Weekly downloads | 72277 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.chrisryugj/kordoc |
-| Surface hash | `sha256:34db3435cda69c9a` |
+| Surface hash | `sha256:0722a14135f30856` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -25,8 +25,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 6 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 189 |
-| `median_days_between_releases` | 0.24 |
+| `releases_last_90d` | 195 |
+| `median_days_between_releases` | 0.25 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -46,17 +46,17 @@
 | `extract_profile` | — | yes | no | `b5a8a4f9bfbe` |
 | `extract_tables` | — | yes | no | `fd1e8551b417` |
 | `fill_form` | — | no | no | `a395e9c60318` |
-| `generate_document` | — | yes | no | `892f37bd9bcc` |
+| `generate_document` | — | yes | no | `ec43713d4e3c` |
 | `lint_document` | — | no | no | `5301f3ff43f2` |
 | `parse_chunks` | — | yes | no | `9e3e96c6f80e` |
-| `parse_document` | — | yes | no | `6685f345fe08` |
+| `parse_document` | — | yes | no | `8e4f8ed42cf8` |
 | `parse_form` | — | yes | no | `70c8b5e46ec8` |
 | `parse_metadata` | — | yes | no | `7712aa3b01df` |
 | `parse_pages` | — | yes | no | `d118c1741afc` |
 | `parse_table` | — | yes | no | `71db4d02e532` |
 | `patch_document` | — | yes | no | `f4abe20888e2` |
 | `place_seal` | — | yes | no | `e5c3b2684e84` |
-| `redact_document` | — | yes | no | `56eab03f0abc` |
+| `redact_document` | — | yes | no | `a7140d739a49` |
 | `render_document` | — | yes | no | `dd59fdee55a1` |
 
 
@@ -70,5 +70,9 @@
 | week 2026-47 | `4.24.57` → `4.24.81` | `generate_document` | input_schema_changed (schema_other) | property 'column_gap_mm' added (optional); property 'column_line' added (optional); property 'output_path' changed (annotations/descriptions) |
 | week 2026-47 | `4.24.57` → `4.24.81` | `parse_document` | description_changed | length 243 -&gt; 270 |
 | week 2026-47 | `4.24.57` → `4.24.81` | `parse_document` | input_schema_changed (schema_other) | property 'file_path' changed (annotations/descriptions) |
+| week 2026-48 | `4.24.81` → `4.25.5` | `generate_document` | description_changed | length 1828 -&gt; 1857 |
+| week 2026-48 | `4.24.81` → `4.25.5` | `generate_document` | input_schema_changed (schema_widened) | property 'layout_path' added (optional) |
+| week 2026-48 | `4.24.81` → `4.25.5` | `parse_document` | input_schema_changed (schema_other) | property 'ocr_rec' changed (annotations/descriptions) |
+| week 2026-48 | `4.24.81` → `4.25.5` | `redact_document` | input_schema_changed (schema_widened) | property 'use_model' added (optional) |
 
 
