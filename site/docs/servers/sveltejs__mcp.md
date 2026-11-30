@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.1.31` |
 | Status | crashed |
-| Weekly downloads | 100009 |
+| Weekly downloads | 76102 |
 | Protocol version | — |
 | Registry entry | dev.svelte/mcp |
 | Surface hash | `—` |

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.2.22` |
+| Latest observed version | `0.2.24` |
 | Status | ok |
-| Weekly downloads | 24342 |
+| Weekly downloads | 12466 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:561a0f71d1f2af3e` |
+| Surface hash | `sha256:844038e507cb03b8` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -26,8 +26,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 8 |
-| `releases_last_90d` | 13 |
-| `median_days_between_releases` | 3.63 |
+| `releases_last_90d` | 15 |
+| `median_days_between_releases` | 3.68 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -42,7 +42,7 @@
 | `mcp__downloadExportAssets` | — | no | no | `300b79d7fa10` |
 | `mcp__extractSvg` | — | no | no | `a726a3b887b9` |
 | `mcp__getComponentGenerator` | — | yes | no | `76a47a8e121e` |
-| `mcp__getComponentLink` | — | yes | no | `549d3d436a35` |
+| `mcp__getComponentLink` | — | yes | no | `9ff6fb9a005d` |
 | `mcp__getD2c` | — | yes | no | `db4c701a7b22` |
 | `mcp__getDesignSections` | — | no | no | `0d62982bb3c9` |
 | `mcp__getDsl` | — | no | no | `477cf35c6cd9` |
@@ -51,7 +51,7 @@
 | `mcp__getMeta` | — | yes | no | `05381ddce79d` |
 | `mcp__getPageLayers` | — | no | no | `55eb080204ef` |
 | `mcp__renderLayers` | — | no | no | `f2393166ee0d` |
-| `version_0_2_22` | — | no | no | `b6a0ee05f743` |
+| `version_0_2_24` | — | no | no | `9260ca8b97e8` |
 
 
 
@@ -83,5 +83,8 @@
 | week 2026-48 | `0.2.18` → `0.2.22` | `mcp__getExportList` | description_changed | length 2772 -&gt; 3112 |
 | week 2026-48 | `0.2.18` → `0.2.22` | `mcp__getPageLayers` | description_changed | length 3347 -&gt; 3755 |
 | week 2026-48 | `0.2.18` → `0.2.22` | `mcp__getPageLayers` | input_schema_changed (schema_other) | property 'layerId' changed (annotations/descriptions) |
+| week 2026-49 | `0.2.22` → `0.2.24` | `version_0_2_24` | tool_added |  |
+| week 2026-49 | `0.2.22` → `0.2.24` | `version_0_2_22` | tool_removed |  |
+| week 2026-49 | `0.2.22` → `0.2.24` | `mcp__getComponentLink` | description_changed | length 310 -&gt; 457 |
 
 

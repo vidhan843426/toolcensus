@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `3.10.1` |
 | Status | not_mcp |
-| Weekly downloads | 95968 |
+| Weekly downloads | 125513 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |

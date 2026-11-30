@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.9.0` |
+| Latest observed version | `0.10.0` |
 | Status | ok |
-| Weekly downloads | 52628 |
+| Weekly downloads | 54177 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:3790532d022b0aae` |
+| Surface hash | `sha256:f6150a9626ff2107` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -25,8 +25,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 2 |
 | `maintainer_count` | 6 |
-| `releases_last_90d` | 8 |
-| `median_days_between_releases` | 8.07 |
+| `releases_last_90d` | 9 |
+| `median_days_between_releases` | 7.65 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -60,7 +60,7 @@
 | `device_swipe` | — | yes | no | `1010d605e45c` |
 | `device_tap_coordinates` | — | yes | no | `a3808b757467` |
 | `device_tap_element` | — | no | no | `39bf55108765` |
-| `device_type` | — | yes | no | `38b042f5d5ce` |
+| `device_type` | — | yes | no | `ac438712fc1a` |
 | `device_wait_for` | — | no | no | `f8f62f9d751d` |
 | `hermes_cdp` | — | yes | no | `88c82063b94e` |
 | `hermes_targets` | readOnlyHint | no | no | `052134ef6746` |
@@ -80,5 +80,6 @@
 | week 2026-47 | `0.7.0` → `0.8.0` | `device_wait_for` | description_changed | length 132 -&gt; 185 |
 | week 2026-48 | `0.8.0` → `0.9.0` | `device_dismiss_keyboard` | description_changed | length 222 -&gt; 342 |
 | week 2026-48 | `0.8.0` → `0.9.0` | `device_type` | description_changed | length 157 -&gt; 209 |
+| week 2026-49 | `0.9.0` → `0.10.0` | `device_type` | description_changed | length 209 -&gt; 196 |
 
 

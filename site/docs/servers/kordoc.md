@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.25.5` |
+| Latest observed version | `4.25.34` |
 | Status | ok |
-| Weekly downloads | 72277 |
+| Weekly downloads | 96281 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.chrisryugj/kordoc |
-| Surface hash | `sha256:0722a14135f30856` |
+| Surface hash | `sha256:56b51eaa24d116f2` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -25,8 +25,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 6 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 195 |
-| `median_days_between_releases` | 0.25 |
+| `releases_last_90d` | 221 |
+| `median_days_between_releases` | 0.22 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -49,7 +49,7 @@
 | `generate_document` | — | yes | no | `ec43713d4e3c` |
 | `lint_document` | — | no | no | `5301f3ff43f2` |
 | `parse_chunks` | — | yes | no | `9e3e96c6f80e` |
-| `parse_document` | — | yes | no | `8e4f8ed42cf8` |
+| `parse_document` | — | yes | no | `e9cd423bb03d` |
 | `parse_form` | — | yes | no | `70c8b5e46ec8` |
 | `parse_metadata` | — | yes | no | `7712aa3b01df` |
 | `parse_pages` | — | yes | no | `d118c1741afc` |
@@ -74,5 +74,6 @@
 | week 2026-48 | `4.24.81` → `4.25.5` | `generate_document` | input_schema_changed (schema_widened) | property 'layout_path' added (optional) |
 | week 2026-48 | `4.24.81` → `4.25.5` | `parse_document` | input_schema_changed (schema_other) | property 'ocr_rec' changed (annotations/descriptions) |
 | week 2026-48 | `4.24.81` → `4.25.5` | `redact_document` | input_schema_changed (schema_widened) | property 'use_model' added (optional) |
+| week 2026-49 | `4.25.5` → `4.25.34` | `parse_document` | input_schema_changed (schema_other) | property 'charts' added (optional); property 'memos' changed (annotations/descriptions) |
 
 

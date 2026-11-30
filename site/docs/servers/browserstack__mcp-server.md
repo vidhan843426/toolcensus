@@ -2,16 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.6.11` |
+| Latest observed version | `2.9.0` |
 | Status | ok |
-| Weekly downloads | 28570 |
+| Weekly downloads | 31630 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.browserstack/mcp-server |
-| Surface hash | `sha256:3d0f0e34c77724cf` |
+| Surface hash | `sha256:d2e4aab6bc9276ef` |
 
 !!! tip "Improvement hints"
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 1 of 52 tools.
-    - Consider `additionalProperties: false` on the input schema of 51 tool(s) so unexpected arguments are rejected.
+    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 1 of 50 tools.
+    - Consider `additionalProperties: false` on the input schema of 49 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -24,29 +24,27 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 109 |
-| `median_days_between_releases` | 0.65 |
+| `releases_last_90d` | 116 |
+| `median_days_between_releases` | 0.56 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
 
 
-## Tools (52)
+## Tools (50)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `accessibilityExpert` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `18a93e8b0a93` |
 | `addPercySnapshotCommands` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `470230e6c034` |
 | `addTestResult` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2b28dc7bc058` |
-| `askBrowserStackAI` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `15e7161e2da5` |
+| `askBrowserStackAI` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `44b80282553e` |
 | `createAccessibilityAuthConfig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `ce09a0d9fd15` |
 | `createLCASteps` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `48a9017d74e4` |
 | `createProjectOrFolder` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e2a684d1ebbd` |
 | `createTestCase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `96ac3b64100b` |
-| `createTestCasesFromFile` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a7fb0261637e` |
 | `createTestRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3a2a044e0fff` |
-| `describeCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `352ec4b44f7b` |
-| `describeEntity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d8d19a5fe807` |
+| `describeCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `ec5824a46d90` |
+| `describeEntity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4bcbb2b20f92` |
 | `expandPercyVisualTesting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `b564655f9cb7` |
 | `fetchAccessibilityIssues` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d1fcf79541e9` |
 | `fetchAutomationScreenshots` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f8ebf936acc1` |
@@ -59,14 +57,14 @@
 | `getFailureLogs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `50fd97bd32ba` |
 | `getSubTestPlan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `00e2f11a23b1` |
 | `getTestPlan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `849e2117283b` |
-| `invokeCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `da3a64f39278` |
+| `invokeCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e4565e3f7980` |
 | `listBuildId` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5702c17e6f16` |
 | `listFolders` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fed8f57a5f9f` |
 | `listProducts` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f1e31628e46a` |
 | `listSessions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `1f04b5186279` |
 | `listSubTestPlans` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `9bacf442c316` |
 | `listTestCaseTemplates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `6ff0cc4763de` |
-| `listTestCases` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d6658d760f7e` |
+| `listTestCases` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `89062cd4fac9` |
 | `listTestFiles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f492f8213996` |
 | `listTestIds` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `651687aa9518` |
 | `listTestPlans` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `919fb2363454` |
@@ -74,19 +72,19 @@
 | `managePercyBuildApproval` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5635eb86ad4e` |
 | `percyVisualTestIntegrationAgent` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `46731c762a53` |
 | `prepareSelfHealingPlan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f4c2a44ddd2f` |
-| `runAppLiveSession` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f52b517e820a` |
-| `runAppTestsOnBrowserStack` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `afc98aa2acd0` |
+| `runAppLiveSession` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `94adddda460b` |
+| `runAppTestsOnBrowserStack` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f88fd640ceee` |
 | `runBrowserLiveSession` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4bbd5758f356` |
 | `runPercyScan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fe2d509295d3` |
 | `searchCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `353bb3dd75f8` |
 | `setupBrowserStackAppAutomateTests` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `946541dc7984` |
 | `setupBrowserStackAutomateTests` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `229266611249` |
-| `startAccessibilityScan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c68bee78e12f` |
+| `startAccessibilityScan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `30cc91306861` |
 | `submitFeedback` | — | yes | no | `2bf20ada29c1` |
 | `takeAppScreenshot` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6bc2527a2427` |
+| `testManagementAIAgents` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bb643a8873a3` |
 | `updateTestCase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `456757fa48c2` |
 | `updateTestRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4487c369f00e` |
-| `uploadProductRequirementFile` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5b252fc00662` |
 
 
 
@@ -181,5 +179,21 @@
 | week 2026-47 | `2.6.5` → `2.6.9` | `uploadProductRequirementFile` | input_schema_changed (schema_other) | property 'file_path' changed (annotations/descriptions) |
 | week 2026-48 | `2.6.9` → `2.6.11` | `fetchAccessibilityIssues` | input_schema_changed (schema_widened) | property 'fixWorkflow' added (optional) |
 | week 2026-48 | `2.6.9` → `2.6.11` | `startAccessibilityScan` | input_schema_changed (schema_widened) | property 'scanScope' added (optional) |
+| week 2026-49 | `2.6.11` → `2.9.0` | `testManagementAIAgents` | tool_added |  |
+| week 2026-49 | `2.6.11` → `2.9.0` | `accessibilityExpert` | tool_removed |  |
+| week 2026-49 | `2.6.11` → `2.9.0` | `createTestCasesFromFile` | tool_removed |  |
+| week 2026-49 | `2.6.11` → `2.9.0` | `uploadProductRequirementFile` | tool_removed |  |
+| week 2026-49 | `2.6.11` → `2.9.0` | `askBrowserStackAI` | description_changed | length 532 -&gt; 505 |
+| week 2026-49 | `2.6.11` → `2.9.0` | `askBrowserStackAI` | input_schema_changed (schema_other) | property 'answers' changed (annotations/descriptions) |
+| week 2026-49 | `2.6.11` → `2.9.0` | `describeCapability` | description_changed | length 201 -&gt; 197 |
+| week 2026-49 | `2.6.11` → `2.9.0` | `describeCapability` | input_schema_changed (schema_widened) | property 'product': enum values added |
+| week 2026-49 | `2.6.11` → `2.9.0` | `describeEntity` | input_schema_changed (schema_widened) | property 'product': enum values added |
+| week 2026-49 | `2.6.11` → `2.9.0` | `invokeCapability` | input_schema_changed (schema_widened) | property 'product': enum values added |
+| week 2026-49 | `2.6.11` → `2.9.0` | `listTestCases` | description_changed | length 200 -&gt; 195 |
+| week 2026-49 | `2.6.11` → `2.9.0` | `listTestCases` | input_schema_changed (schema_other) | property 'custom_fields' added (optional); property 'id' added (optional); property 'review_status' added (optional); property 'case_type' changed (annotations/descriptions) |
+| week 2026-49 | `2.6.11` → `2.9.0` | `runAppLiveSession` | description_changed | length 185 -&gt; 188 |
+| week 2026-49 | `2.6.11` → `2.9.0` | `runAppLiveSession` | input_schema_changed (schema_other) | property 'browserstackAppUrl' added (optional); property 'appPath' no longer required; property 'appPath' changed (annotations/descriptions) |
+| week 2026-49 | `2.6.11` → `2.9.0` | `runAppTestsOnBrowserStack` | input_schema_changed (schema_other) | property 'screenReader' added (optional); property 'screenReaderLinearNavigation' added (optional); property 'accessibility' changed (annotations/descriptions) |
+| week 2026-49 | `2.6.11` → `2.9.0` | `startAccessibilityScan` | input_schema_changed (schema_other) | property 'screenReader' added (optional); property 'advancedRules' changed (annotations/descriptions) |
 
 

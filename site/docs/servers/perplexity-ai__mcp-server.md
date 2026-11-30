@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.3.0` |
+| Latest observed version | `1.5.0` |
 | Status | requires_configuration |
-| Weekly downloads | 81430 |
+| Weekly downloads | 172533 |
 | Protocol version | — |
 | Registry entry | ai.perplexity/mcp-server |
 | Surface hash | `—` |
@@ -24,7 +24,7 @@
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 3 |
 | `releases_last_90d` | 2 |
-| `median_days_between_releases` | 2.53 |
+| `median_days_between_releases` | 3.22 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

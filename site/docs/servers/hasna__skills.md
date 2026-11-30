@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.10.105` |
 | Status | crashed |
-| Weekly downloads | 51391 |
+| Weekly downloads | 32151 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -23,7 +23,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 13 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 152 |
+| `releases_last_90d` | 149 |
 | `median_days_between_releases` | 0.22 |
 | `repo_linked` | True |
 | `registry_listed` | False |

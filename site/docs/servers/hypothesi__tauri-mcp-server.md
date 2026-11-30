@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.13.2` |
 | Status | ok |
-| Weekly downloads | 30200 |
+| Weekly downloads | 27215 |
 | Protocol version | 2024-11-05 |
 | Registry entry | io.github.hypothesi/mcp-server-tauri |
 | Surface hash | `sha256:12d10318b30c0cb2` |
@@ -20,7 +20,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 7 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 5 |
+| `releases_last_90d` | 4 |
 | `median_days_between_releases` | 3.35 |
 | `repo_linked` | True |
 | `registry_listed` | True |

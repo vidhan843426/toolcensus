@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.13.22` |
+| Latest observed version | `0.13.24` |
 | Status | not_mcp |
-| Weekly downloads | 17287 |
+| Weekly downloads | 18245 |
 | Protocol version | — |
 | Registry entry | io.github.cyanheads/mcp-ts-core |
 | Surface hash | `—` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 7 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 29 |
-| `median_days_between_releases` | 0.23 |
+| `releases_last_90d` | 31 |
+| `median_days_between_releases` | 0.24 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

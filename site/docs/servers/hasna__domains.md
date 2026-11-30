@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.3.3` |
+| Latest observed version | `0.4.1` |
 | Status | crashed |
-| Weekly downloads | 28873 |
+| Weekly downloads | 18405 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -26,7 +26,7 @@
 | `direct_dependency_count` | 12 |
 | `maintainer_count` | 1 |
 | `releases_last_90d` | 8 |
-| `median_days_between_releases` | 0.87 |
+| `median_days_between_releases` | 0.88 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 

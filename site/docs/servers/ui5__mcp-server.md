@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.3.3` |
 | Status | ok |
-| Weekly downloads | 96524 |
+| Weekly downloads | 78735 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.UI5/mcp-server |
 | Surface hash | `sha256:1fba53a36e015611` |

@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.11.0` |
+| Latest observed version | `2.12.0` |
 | Status | ok |
-| Weekly downloads | 14922 |
+| Weekly downloads | 14494 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.ihor-sokoliuk/mcp-searxng |
 | Surface hash | `sha256:2188582ed687d451` |
@@ -24,7 +24,7 @@
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
 | `releases_last_90d` | 14 |
-| `median_days_between_releases` | 2.1 |
+| `median_days_between_releases` | 2.13 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

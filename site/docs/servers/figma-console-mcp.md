@@ -2,17 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.46.0` |
+| Latest observed version | `2.5.0` |
 | Status | ok |
-| Weekly downloads | 11491 |
+| Weekly downloads | 46362 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:563dc98209d5c0c3` |
+| Surface hash | `sha256:c22f6081f077c0a6` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 130 of 130 tools.
-    - Consider `additionalProperties: false` on the input schema of 121 tool(s) so unexpected arguments are rejected.
+    - Consider `additionalProperties: false` on the input schema of 27 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -23,149 +22,49 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 9 |
+| `direct_dependency_count` | 11 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 24 |
-| `median_days_between_releases` | 0.71 |
+| `releases_last_90d` | 36 |
+| `median_days_between_releases` | 0.65 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
 
 
-## Tools (130)
+## Tools (30)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `figjam_auto_arrange` | — | yes | no | `eab625e1fee7` |
-| `figjam_create_code_block` | — | yes | no | `160fb3047057` |
-| `figjam_create_connector` | — | yes | no | `ff9eb4a2841f` |
-| `figjam_create_section` | — | no | no | `b7d88eace32a` |
-| `figjam_create_shape_with_text` | — | no | no | `6ce10d86d81c` |
-| `figjam_create_stickies` | — | yes | no | `270b69468ba2` |
-| `figjam_create_sticky` | — | yes | no | `5faad04b5e56` |
-| `figjam_create_table` | — | yes | no | `87515517a747` |
-| `figjam_get_board_contents` | — | no | no | `68bc32bb8d76` |
-| `figjam_get_connections` | — | no | no | `3f4c07f27331` |
-| `figma_add_component_property` | — | yes | no | `e3e7d8349604` |
-| `figma_add_mode` | — | yes | no | `b36e6259992b` |
-| `figma_add_shape_to_slide` | — | yes | no | `16953bb3f546` |
-| `figma_add_slot_property` | — | yes | no | `2274f4054cb8` |
-| `figma_add_text_to_slide` | — | yes | no | `4114a40edb3e` |
-| `figma_analyze_component_set` | — | yes | no | `d5546c1e2701` |
-| `figma_append_to_slot` | — | no | no | `a84b8642ee06` |
-| `figma_apply_animation` | — | yes | no | `50f4029a55b4` |
-| `figma_apply_shader` | — | yes | no | `db412604f518` |
-| `figma_arrange_component_set` | — | no | no | `dbadbbda93ff` |
-| `figma_audit_component_accessibility` | — | no | no | `61db696ff1ef` |
-| `figma_audit_design_system_report` | — | no | no | `c6a9e7d214e7` |
-| `figma_batch_create_variables` | — | yes | no | `02399df624c9` |
-| `figma_batch_update_variables` | — | yes | no | `f63aae1e0f77` |
-| `figma_blame_node` | — | no | no | `341fd9f9ca2d` |
-| `figma_capture_screenshot` | — | no | no | `4c4d79411adb` |
-| `figma_check_design_parity` | — | yes | no | `9c7e088a54aa` |
-| `figma_clear_console` | — | no | no | `970348c6e347` |
-| `figma_clone_node` | — | yes | no | `a67c62ca1e06` |
-| `figma_create_child` | — | yes | no | `789e3cf2ca40` |
-| `figma_create_component_set` | — | no | no | `6ab8f439dfc0` |
-| `figma_create_slide` | — | no | no | `2c685a9d2888` |
-| `figma_create_slot` | — | yes | no | `3ea0101132c2` |
-| `figma_create_variable` | — | yes | no | `441298f2b11b` |
-| `figma_create_variable_collection` | — | yes | no | `cac5b8a695af` |
-| `figma_delete_comment` | — | yes | no | `70faa48fe1cb` |
-| `figma_delete_component_property` | — | yes | no | `69fbb77ff6c8` |
-| `figma_delete_node` | — | yes | no | `153bd56dfe05` |
-| `figma_delete_slide` | — | yes | no | `6815a672ed83` |
-| `figma_delete_variable` | — | yes | no | `d9c21d9b1624` |
-| `figma_delete_variable_collection` | — | yes | no | `b7e696b1ab45` |
-| `figma_diagnose` | — | no | no | `1382cec72ba0` |
-| `figma_diff_versions` | — | yes | no | `e2eeb527a2e0` |
-| `figma_ds_analyze` | — | yes | no | `7ff4d3de2e32` |
-| `figma_ds_extract_component` | — | yes | no | `9026d6ab5acf` |
-| `figma_ds_extract_tokens` | — | no | no | `062ca9573e4d` |
-| `figma_ds_scaffold` | — | yes | no | `bfde000f5d30` |
-| `figma_ds_setup_storybook` | — | yes | no | `f970eb80dd2e` |
-| `figma_ds_status` | — | yes | no | `18c5946d235a` |
-| `figma_ds_verify` | — | yes | no | `0850550e147f` |
-| `figma_duplicate_slide` | — | yes | no | `a69e90a3a016` |
-| `figma_edit_component_property` | — | yes | no | `9d0719f315a4` |
-| `figma_execute` | — | yes | no | `6dbbde162150` |
-| `figma_execute_across_files` | — | yes | no | `7f8c9065cfd7` |
-| `figma_export_animation` | — | yes | no | `efe8f9495d73` |
-| `figma_export_tokens` | — | no | no | `50d235683dd3` |
-| `figma_focus_slide` | — | yes | no | `c1447642b197` |
-| `figma_generate_changelog` | — | yes | no | `e31b664a76fd` |
-| `figma_generate_component_doc` | — | yes | no | `5fe030cb60ec` |
-| `figma_get_animations` | — | no | no | `b3293e64c198` |
-| `figma_get_annotation_categories` | — | no | no | `2518647c3d7c` |
-| `figma_get_annotations` | — | yes | no | `732f69082235` |
-| `figma_get_changes_since_version` | — | yes | no | `65b6da0e2414` |
-| `figma_get_code_layers` | — | no | no | `45aa583230b6` |
-| `figma_get_comments` | — | no | no | `8bf73e8607c9` |
-| `figma_get_component` | — | yes | no | `3d4445003712` |
-| `figma_get_component_details` | — | no | no | `41edd728a21c` |
-| `figma_get_component_for_development` | — | yes | no | `c000ee3b8800` |
-| `figma_get_component_for_development_deep` | — | yes | no | `1a80af538275` |
-| `figma_get_component_image` | — | yes | no | `ffc743d922f7` |
-| `figma_get_console_logs` | — | no | no | `f1574c435c02` |
-| `figma_get_design_changes` | — | no | no | `2a627dfb90e9` |
-| `figma_get_design_system_kit` | — | no | no | `c29e1f017bef` |
-| `figma_get_design_system_summary` | — | no | no | `26c39234b64c` |
-| `figma_get_file_at_version` | — | yes | no | `c6d515430228` |
-| `figma_get_file_data` | — | no | no | `eda34a831897` |
-| `figma_get_file_for_plugin` | — | no | no | `8c9299b89de9` |
-| `figma_get_file_versions` | — | no | no | `6d952832cbaf` |
-| `figma_get_focused_slide` | — | no | no | `d87dbf2126a1` |
-| `figma_get_library_component_by_key` | — | yes | no | `cc3aff7b0c20` |
-| `figma_get_library_components` | — | no | no | `4797cc9446d2` |
-| `figma_get_library_variables` | — | no | no | `dcf34605cdd0` |
-| `figma_get_selection` | — | no | no | `eb5befc39c85` |
-| `figma_get_slide_content` | — | yes | no | `663ff5a1bbd5` |
-| `figma_get_slide_grid` | — | no | no | `925fb0f09ca5` |
-| `figma_get_slide_transition` | — | yes | no | `864707a4abd3` |
-| `figma_get_slots` | — | yes | no | `46c031aaf8da` |
-| `figma_get_status` | — | no | no | `50be004bb20a` |
-| `figma_get_styles` | — | no | no | `f9e39a3a5e60` |
-| `figma_get_text_styles` | — | no | no | `a4dda3f03933` |
-| `figma_get_token_values` | — | no | no | `87a1d8d49163` |
-| `figma_get_variables` | — | no | no | `84b9aa47002e` |
-| `figma_import_library_variable` | — | yes | no | `7cdcbe536133` |
-| `figma_import_tokens` | — | no | no | `1932be0866b6` |
-| `figma_instantiate_component` | — | no | no | `a2ab5c772869` |
-| `figma_lint_design` | — | no | no | `157f5cd870d5` |
-| `figma_list_open_files` | — | no | no | `1b7f43e5f61f` |
-| `figma_list_shaders` | — | no | no | `0c9690e015c4` |
-| `figma_list_slides` | — | no | no | `d06f2404f496` |
-| `figma_manage_animation_styles` | — | yes | no | `3a625266d1f0` |
-| `figma_move_node` | — | yes | no | `a8a33fe0d9f3` |
-| `figma_navigate` | — | yes | no | `7a720a7f475d` |
-| `figma_post_comment` | — | yes | no | `e2d27bbdecd3` |
-| `figma_reconnect` | — | no | no | `17d8992a36fa` |
-| `figma_reload_plugin` | — | no | no | `43d184ddd6b7` |
-| `figma_remove_animation` | — | yes | no | `c30a0244b8b2` |
-| `figma_rename_mode` | — | yes | no | `6e3bf56fd89c` |
-| `figma_rename_node` | — | yes | no | `ea60167c48d4` |
-| `figma_rename_variable` | — | yes | no | `90d8a7982e18` |
-| `figma_reorder_slides` | — | yes | no | `9916ef13658b` |
-| `figma_reset_slot` | — | no | no | `06157fc3d711` |
-| `figma_resize_node` | — | yes | no | `07bf92a91bef` |
-| `figma_scan_code_accessibility` | — | yes | no | `5ad62608aaff` |
-| `figma_search_components` | — | no | no | `801d5ffe6f94` |
-| `figma_set_annotations` | — | yes | no | `4d9d03ea3d4e` |
-| `figma_set_description` | — | yes | no | `c33f83d3b724` |
-| `figma_set_fills` | — | yes | no | `717048c4b1b8` |
-| `figma_set_image_fill` | — | yes | no | `913df587cb7b` |
-| `figma_set_instance_properties` | — | yes | no | `8d14ba53a2eb` |
-| `figma_set_layout` | — | yes | no | `3e3c1f7b1236` |
-| `figma_set_slide_background` | — | yes | no | `b0e9d694f8d8` |
-| `figma_set_slide_transition` | — | yes | no | `4d33ee8cfb0b` |
-| `figma_set_slides_view_mode` | — | yes | no | `6209b6ba28d0` |
-| `figma_set_strokes` | — | yes | no | `4d4ec5b9a2b5` |
-| `figma_set_text` | — | yes | no | `ba815027cb5d` |
-| `figma_setup_design_tokens` | — | yes | no | `6255d65a69db` |
-| `figma_skip_slide` | — | yes | no | `a78612778702` |
-| `figma_take_screenshot` | — | no | no | `64cad01e61f5` |
-| `figma_update_variable` | — | yes | no | `b38219078a91` |
-| `figma_watch_console` | — | no | no | `b10fc4871208` |
+| `figma_audit_adherence` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `dc7752bff531` |
+| `figma_bind_tokens` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f008529c5ae2` |
+| `figma_call` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f729d535a899` |
+| `figma_capture_screenshot` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d047b2e5447a` |
+| `figma_clone_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `1353a7f26486` |
+| `figma_create_child` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4a9e62d4f927` |
+| `figma_delete_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e62a01e65892` |
+| `figma_diagnose` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `535cc9e9f4fb` |
+| `figma_enable_toolsets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `13c702677a62` |
+| `figma_execute` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3774703bb886` |
+| `figma_get_design_system_summary` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5bf1dac0e9de` |
+| `figma_get_selection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `9a55aa210afd` |
+| `figma_get_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3d70cbe2a620` |
+| `figma_get_text_styles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3a4bf3200ff1` |
+| `figma_get_variables` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `43961afa5e74` |
+| `figma_instantiate_component` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `a98f1ca0eb67` |
+| `figma_lint_design` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `83919539fc82` |
+| `figma_list_open_files` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `456efbbe965e` |
+| `figma_move_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6abb1ab8d8ee` |
+| `figma_navigate` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7a4c5d94177e` |
+| `figma_reconnect` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5424e23f296c` |
+| `figma_rename_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `dbc5c242964e` |
+| `figma_resize_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `883b84b1e2af` |
+| `figma_resolve_components` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2b9e22b9f98e` |
+| `figma_search_components` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `654644ed8921` |
+| `figma_set_fills` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fa0f03f155a6` |
+| `figma_set_instance_properties` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `77cbcf41559b` |
+| `figma_set_layout` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `64ee9bcd779a` |
+| `figma_set_strokes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `8482287df0cf` |
+| `figma_set_text` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e4d870e13a78` |
 
 
 
@@ -301,5 +200,175 @@
 | week 2026-45 | `1.41.4` → `1.46.0` | `figma_take_screenshot` | input_schema_changed (schema_widened) | additionalProperties loosened |
 | week 2026-45 | `1.41.4` → `1.46.0` | `figma_update_variable` | input_schema_changed (schema_widened) | additionalProperties loosened |
 | week 2026-45 | `1.41.4` → `1.46.0` | `figma_watch_console` | input_schema_changed (schema_widened) | additionalProperties loosened |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_audit_adherence` | tool_added |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_bind_tokens` | tool_added |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_call` | tool_added |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_enable_toolsets` | tool_added |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_resolve_components` | tool_added |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_auto_arrange` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_create_code_block` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_create_connector` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_create_section` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_create_shape_with_text` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_create_stickies` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_create_sticky` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_create_table` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_get_board_contents` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figjam_get_connections` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_add_component_property` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_add_mode` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_add_shape_to_slide` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_add_slot_property` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_add_text_to_slide` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_analyze_component_set` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_append_to_slot` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_apply_animation` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_apply_shader` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_arrange_component_set` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_audit_component_accessibility` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_audit_design_system_report` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_batch_create_variables` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_batch_update_variables` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_blame_node` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_check_design_parity` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_clear_console` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_create_component_set` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_create_slide` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_create_slot` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_create_variable` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_create_variable_collection` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_delete_comment` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_delete_component_property` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_delete_slide` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_delete_variable` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_delete_variable_collection` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_diff_versions` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_ds_analyze` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_ds_extract_component` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_ds_extract_tokens` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_ds_scaffold` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_ds_setup_storybook` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_ds_status` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_ds_verify` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_duplicate_slide` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_edit_component_property` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_execute_across_files` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_export_animation` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_export_tokens` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_focus_slide` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_generate_changelog` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_generate_component_doc` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_animations` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_annotation_categories` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_annotations` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_changes_since_version` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_code_layers` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_comments` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_component` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_component_details` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_component_for_development` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_component_for_development_deep` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_component_image` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_console_logs` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_design_changes` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_design_system_kit` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_file_at_version` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_file_data` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_file_for_plugin` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_file_versions` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_focused_slide` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_library_component_by_key` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_library_components` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_library_variables` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_slide_content` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_slide_grid` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_slide_transition` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_slots` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_styles` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_token_values` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_import_library_variable` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_import_tokens` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_list_shaders` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_list_slides` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_manage_animation_styles` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_post_comment` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_reload_plugin` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_remove_animation` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_rename_mode` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_rename_variable` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_reorder_slides` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_reset_slot` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_scan_code_accessibility` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_annotations` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_description` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_image_fill` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_slide_background` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_slide_transition` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_slides_view_mode` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_setup_design_tokens` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_skip_slide` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_take_screenshot` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_update_variable` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_watch_console` | tool_removed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_capture_screenshot` | description_changed | length 735 -&gt; 220 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_capture_screenshot` | input_schema_changed (schema_other) | property 'format' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_capture_screenshot` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_clone_node` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_clone_node` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_create_child` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_create_child` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_delete_node` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_delete_node` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_diagnose` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_diagnose` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_execute` | description_changed | length 1913 -&gt; 689 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_execute` | input_schema_changed (schema_other) | property 'code' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_execute` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_design_system_summary` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_design_system_summary` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_selection` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_selection` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_status` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_status` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_text_styles` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_text_styles` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_variables` | description_changed | length 855 -&gt; 300 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_variables` | input_schema_changed (schema_other) | property 'parseFromConsole' removed; property 'useConsoleFallback' removed; property 'collection' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_get_variables` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_instantiate_component` | description_changed | length 722 -&gt; 233 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_instantiate_component` | input_schema_changed (schema_other) | property 'componentKey' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_instantiate_component` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_lint_design` | description_changed | length 1493 -&gt; 487 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_lint_design` | input_schema_changed (schema_other) | property 'nodeId' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_lint_design` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_list_open_files` | description_changed | length 306 -&gt; 415 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_list_open_files` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_list_open_files` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_move_node` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_move_node` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_navigate` | description_changed | length 970 -&gt; 336 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_navigate` | input_schema_changed (schema_other) | property 'lock' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_navigate` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_reconnect` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_reconnect` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_rename_node` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_rename_node` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_resize_node` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_resize_node` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_search_components` | description_changed | length 490 -&gt; 203 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_search_components` | input_schema_changed (schema_other) | property 'includePrivate' added (optional); property 'category' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_search_components` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_fills` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_fills` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_instance_properties` | description_changed | length 528 -&gt; 269 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_instance_properties` | input_schema_changed (schema_other) | property 'nodeId' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_instance_properties` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_layout` | input_schema_changed (schema_other) | property 'fileKey' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_layout` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_strokes` | input_schema_changed (schema_other) | schema changed |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_strokes` | annotations_changed |  |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_text` | description_changed | length 467 -&gt; 273 |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_text` | input_schema_changed (schema_other) | property 'fontFamily' changed (annotations/descriptions) |
+| week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_text` | annotations_changed |  |
 
 

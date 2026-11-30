@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.4.0` |
+| Latest observed version | `0.4.2` |
 | Status | ok |
-| Weekly downloads | 180048 |
+| Weekly downloads | 180473 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:23d1d63e4a130c45` |
+| Surface hash | `sha256:4055d1187fa29028` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -25,7 +25,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 0 |
+| `releases_last_90d` | 2 |
 | `median_days_between_releases` | 0.7 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -36,13 +36,21 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `browser_eval` | — | no | no | `d350b1571fb9` |
-| `nextjs_call` | — | no | no | `1a61ae1b3f32` |
-| `nextjs_docs` | — | no | no | `9fd0a513e6cf` |
-| `nextjs_index` | — | no | no | `7d86561116de` |
+| `browser_eval` | — | no | no | `1f3ad79f5bf6` |
+| `nextjs_call` | — | yes | no | `7b4f97710001` |
+| `nextjs_docs` | — | no | no | `5a6ece21df57` |
+| `nextjs_index` | — | no | no | `ae2ab942e7d7` |
 
 
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-49 | `0.4.0` → `0.4.2` | `browser_eval` | input_schema_changed (schema_other) | property 'task' changed (annotations/descriptions) |
+| week 2026-49 | `0.4.0` → `0.4.2` | `nextjs_call` | input_schema_changed (schema_other) | property 'port': type widened; property 'port' now required; property 'toolName' now required; property 'args': type changed |
+| week 2026-49 | `0.4.0` → `0.4.2` | `nextjs_docs` | description_changed | length 609 -&gt; 686 |
+| week 2026-49 | `0.4.0` → `0.4.2` | `nextjs_docs` | input_schema_changed (schema_other) | property 'project_path' changed (annotations/descriptions) |
+| week 2026-49 | `0.4.0` → `0.4.2` | `nextjs_index` | input_schema_changed (schema_widened) | property 'port': type widened |
+
+

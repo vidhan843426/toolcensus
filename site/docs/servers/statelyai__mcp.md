@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.31.0` |
+| Latest observed version | `0.34.2` |
 | Status | ok |
-| Weekly downloads | 19934 |
+| Weekly downloads | 30118 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:f14dd863a9e7f931` |
+| Surface hash | `sha256:c2efb7f17830b802` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -27,7 +27,7 @@
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 1 |
 | `releases_last_90d` | 41 |
-| `median_days_between_releases` | 1.46 |
+| `median_days_between_releases` | 1.45 |
 | `repo_linked` | False |
 | `registry_listed` | False |
 
@@ -38,10 +38,10 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `apply_machine_patches` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `87a2334b21b6` |
-| `check_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2a2102915f5d` |
+| `check_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `fb02dadc7c9e` |
 | `convert_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `83f9ecf1d693` |
 | `diff_machines` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f548adc76080` |
-| `export_machine_image` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `9677c00d0510` |
+| `export_machine_image` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `87ce1b72b048` |
 | `extract_machines_from_code` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `83f4db543ac5` |
 | `generate_graph_paths` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `adad30e58555` |
 | `get_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6905b7a9903a` |
@@ -50,15 +50,15 @@
 | `list_machines` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `1b4d76f1ebde` |
 | `list_stately_project_machines` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6d955bf57086` |
 | `list_stately_projects` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `770ef148015b` |
-| `read_visualization_workspace` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `075863fe341e` |
+| `read_visualization_workspace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `63c6e3bb7da2` |
 | `report_visualization_rendered` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `dce0ca763b82` |
 | `review_machine_implementation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d8ed020f356b` |
 | `simulate_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `84d029eb61b9` |
-| `update_visualization_workspace` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `33fe71fb589b` |
+| `update_visualization_workspace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `9f0ce75eb047` |
 | `validate_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `cba512a4440c` |
-| `visualize_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `889a223e822f` |
-| `visualize_machines` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2ec78854b610` |
-| `visualize_stately_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `9078106f1e8f` |
+| `visualize_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `7d14ca945a59` |
+| `visualize_machines` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fedc9ffc2321` |
+| `visualize_stately_machine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c26541a1600b` |
 
 
 
@@ -116,5 +116,18 @@
 | week 2026-48 | `0.28.1` → `0.31.0` | `visualize_machine` | input_schema_changed (schema_other) | property 'autoColor' added (optional); property 'format' changed (annotations/descriptions) |
 | week 2026-48 | `0.28.1` → `0.31.0` | `visualize_machines` | input_schema_changed (schema_other) | property 'autoColor' added (optional); property 'models' changed (annotations/descriptions) |
 | week 2026-48 | `0.28.1` → `0.31.0` | `visualize_stately_machine` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.31.0` → `0.34.2` | `check_machine` | description_changed | length 563 -&gt; 649 |
+| week 2026-49 | `0.31.0` → `0.34.2` | `check_machine` | input_schema_changed (schema_other) | property 'rules' no longer required; property 'rules' changed (annotations/descriptions) |
+| week 2026-49 | `0.31.0` → `0.34.2` | `export_machine_image` | input_schema_changed (schema_widened) | property 'autoColor' added (optional) |
+| week 2026-49 | `0.31.0` → `0.34.2` | `read_visualization_workspace` | description_changed | length 140 -&gt; 145 |
+| week 2026-49 | `0.31.0` → `0.34.2` | `read_visualization_workspace` | input_schema_changed (schema_widened) | property 'offset' added (optional) |
+| week 2026-49 | `0.31.0` → `0.34.2` | `read_visualization_workspace` | annotations_changed |  |
+| week 2026-49 | `0.31.0` → `0.34.2` | `update_visualization_workspace` | annotations_changed |  |
+| week 2026-49 | `0.31.0` → `0.34.2` | `visualize_machine` | description_changed | length 475 -&gt; 575 |
+| week 2026-49 | `0.31.0` → `0.34.2` | `visualize_machine` | input_schema_changed (schema_other) | property 'presentation' added (optional); property 'autoColor' changed (annotations/descriptions) |
+| week 2026-49 | `0.31.0` → `0.34.2` | `visualize_machine` | output_schema_changed |  |
+| week 2026-49 | `0.31.0` → `0.34.2` | `visualize_machines` | input_schema_changed (schema_other) | property 'autoColor' changed (annotations/descriptions) |
+| week 2026-49 | `0.31.0` → `0.34.2` | `visualize_machines` | annotations_changed |  |
+| week 2026-49 | `0.31.0` → `0.34.2` | `visualize_stately_machine` | output_schema_changed |  |
 
 

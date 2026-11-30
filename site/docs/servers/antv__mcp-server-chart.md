@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.9.10` |
 | Status | ok |
-| Weekly downloads | 79248 |
+| Weekly downloads | 51689 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.antvis/mcp-server-chart |
 | Surface hash | `sha256:6137eddeac5f0722` |

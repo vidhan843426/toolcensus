@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.41.0` |
+| Latest observed version | `3.42.0` |
 | Status | ok |
-| Weekly downloads | 120192 |
+| Weekly downloads | 95517 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.firecrawl/firecrawl-mcp-server |
-| Surface hash | `sha256:b4c088609db80bee` |
+| Surface hash | `sha256:1c645c8b90a3cb8a` |
 
 
 
@@ -20,8 +20,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 38 |
-| `median_days_between_releases` | 0.39 |
+| `releases_last_90d` | 39 |
+| `median_days_between_releases` | 0.45 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -32,7 +32,7 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `alexandria_library_read` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `55cd84661ee2` |
-| `alexandria_library_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `639d7b0b7099` |
+| `alexandria_library_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bfa7b3edfc80` |
 | `firecrawl_agent` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3303eb78d13a` |
 | `firecrawl_agent_status` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `740b07de711b` |
 | `firecrawl_check_crawl_status` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `09f0c78c5ade` |
@@ -157,5 +157,6 @@
 | week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_scrape` | input_schema_changed (schema_other) | property 'alexandria' removed; property 'requestId' removed; property 'url' now required; property 'domainTools' changed (annotations/descriptions) |
 | week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_search` | description_changed | length 1977 -&gt; 1975 |
 | week 2026-48 | `3.40.0` → `3.41.0` | `firecrawl_search` | output_schema_changed |  |
+| week 2026-49 | `3.41.0` → `3.42.0` | `alexandria_library_search` | description_changed | length 2029 -&gt; 2033 |
 
 

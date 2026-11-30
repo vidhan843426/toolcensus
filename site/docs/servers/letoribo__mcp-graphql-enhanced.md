@@ -2,16 +2,17 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.18.0` |
+| Latest observed version | `5.0.2` |
 | Status | ok |
-| Weekly downloads | 78030 |
+| Weekly downloads | 52983 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.letoribo/mcp-graphql-enhanced |
-| Surface hash | `sha256:d6eaa146ed46cf8c` |
+| Surface hash | `sha256:b896f771fcce9147` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 2 of 2 tools.
+    - Consider `additionalProperties: false` on the input schema of 2 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -24,7 +25,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 14 |
+| `releases_last_90d` | 13 |
 | `median_days_between_releases` | 1.17 |
 | `repo_linked` | True |
 | `registry_listed` | True |
@@ -35,8 +36,8 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `introspect-schema` | — | no | yes | `80662cc3286e` |
-| `query-graphql` | — | yes | yes | `9b327f5a20b2` |
+| `introspect-schema` | — | no | no | `98a0ad8fac9b` |
+| `query-graphql` | — | yes | no | `ff78eacc35e0` |
 
 
 
@@ -45,5 +46,7 @@
 | Observed | Version | Tool | Change | Details |
 |---|---|---|---|---|
 | week 2026-45 | `4.15.4` → `4.15.7` | `introspect-schema` | input_schema_changed (schema_other) | property 'typeDepth' changed (annotations/descriptions) |
+| week 2026-49 | `4.18.0` → `5.0.2` | `introspect-schema` | input_schema_changed (schema_widened) | additionalProperties loosened |
+| week 2026-49 | `4.18.0` → `5.0.2` | `query-graphql` | input_schema_changed (schema_widened) | additionalProperties loosened |
 
 

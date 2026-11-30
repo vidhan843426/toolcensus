@@ -2,12 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.24.0` |
+| Latest observed version | `0.25.0` |
 | Status | ok |
-| Weekly downloads | 1586924 |
+| Weekly downloads | 1371900 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.e2e-inc/e2e |
-| Surface hash | `sha256:aae2421d4121c363` |
+| Surface hash | `sha256:c7c015e5483f288d` |
+
+!!! tip "Improvement hints"
+    - Consider `additionalProperties: false` on the input schema of 1 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -20,7 +23,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 77 |
+| `releases_last_90d` | 82 |
 | `median_days_between_releases` | 1.0 |
 | `repo_linked` | True |
 | `registry_listed` | True |
@@ -31,10 +34,10 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `call` | openWorldHint, readOnlyHint | yes | yes | `7a50bf6b48c2` |
-| `close_session` | openWorldHint, readOnlyHint | no | yes | `0cd9be166c85` |
-| `open_session` | openWorldHint, readOnlyHint | no | yes | `994fa98ab085` |
-| `tools` | openWorldHint, readOnlyHint | no | yes | `11255e51ba1b` |
+| `call` | openWorldHint, readOnlyHint | yes | no | `92b291f45a19` |
+| `close_session` | openWorldHint, readOnlyHint | no | yes | `3f4bc1be1ea3` |
+| `open_session` | openWorldHint, readOnlyHint | no | yes | `d94307b3531c` |
+| `tools` | openWorldHint, readOnlyHint | no | yes | `bdfa1ffb88d6` |
 
 
 
@@ -43,5 +46,11 @@
 | Observed | Version | Tool | Change | Details |
 |---|---|---|---|---|
 | week 2026-48 | `0.23.1` → `0.24.0` | `run_tests` | tool_removed |  |
+| week 2026-49 | `0.24.0` → `0.25.0` | `call` | description_changed | length 342 -&gt; 417 |
+| week 2026-49 | `0.24.0` → `0.25.0` | `call` | input_schema_changed (schema_widened) | additionalProperties loosened |
+| week 2026-49 | `0.24.0` → `0.25.0` | `close_session` | description_changed | length 138 -&gt; 202 |
+| week 2026-49 | `0.24.0` → `0.25.0` | `open_session` | description_changed | length 795 -&gt; 685 |
+| week 2026-49 | `0.24.0` → `0.25.0` | `open_session` | input_schema_changed (schema_widened) | property 'attach' added (optional); property 'path' added (optional) |
+| week 2026-49 | `0.24.0` → `0.25.0` | `tools` | description_changed | length 545 -&gt; 557 |
 
 

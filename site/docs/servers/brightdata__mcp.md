@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.8.0` |
+| Latest observed version | `4.10.0` |
 | Status | ok |
-| Weekly downloads | 16905 |
+| Weekly downloads | 17801 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.brightdata/brightdata-mcp |
-| Surface hash | `sha256:2ced05aebd3f4499` |
+| Surface hash | `sha256:a5e8430b70ad7df4` |
 
 
 
@@ -19,9 +19,9 @@
 | `has_install_scripts` | False |
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
-| `maintainer_count` | 7 |
-| `releases_last_90d` | 15 |
-| `median_days_between_releases` | 3.54 |
+| `maintainer_count` | 6 |
+| `releases_last_90d` | 18 |
+| `median_days_between_releases` | 3.24 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -32,16 +32,15 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `ask_brightdata_assistant` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `a94b545c7734` |
+| `business_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `59e2fefbf9c9` |
 | `chatgpt_ai_insights` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `7096dc0634ab` |
 | `get_scraper_details` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `2a2aa39da3c7` |
 | `get_scraper_progress` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `151780141115` |
 | `get_scraper_results` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `e725331354cc` |
 | `list_dataset_fields` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `2b717842fe7d` |
-| `perplexity_ai_insights` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `96204e9a7d0b` |
 | `refresh_scrapers` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `df6c865ed4d1` |
 | `run_scraper` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `50757fa2f8ed` |
-| `scrape_as_markdown` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `d3336813272b` |
-| `scrape_batch` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `ab69e432184b` |
+| `scrape_batch` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `30d35dae980f` |
 | `scraping_browser_click_ref` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `b1f757365ffc` |
 | `scraping_browser_fill_form` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `f78842df8636` |
 | `scraping_browser_get_html` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `98b944add1de` |
@@ -56,11 +55,12 @@
 | `scraping_browser_snapshot` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `d05688dcec37` |
 | `scraping_browser_type_ref` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `91b789f82a21` |
 | `scraping_browser_wait_for_ref` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `d0384b211788` |
-| `search_dataset` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `66017b4d2786` |
+| `search_dataset` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `10ffc4f2bb70` |
 | `search_engine` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `bf3c31765cce` |
 | `search_engine_batch` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `1303a0a91716` |
 | `search_scrapers` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `261a824a2b80` |
 | `session_stats` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `378dc8ebe04b` |
+| `web_fetch` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `541618ec6b7c` |
 
 
 

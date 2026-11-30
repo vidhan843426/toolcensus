@@ -2,17 +2,17 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.26.0` |
+| Latest observed version | `2.29.0` |
 | Status | ok |
-| Weekly downloads | 19654 |
+| Weekly downloads | 15588 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:54374ec7b1a52400` |
+| Surface hash | `sha256:78ef10ecaa476b85` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 1 of 15 tools.
-    - Consider `additionalProperties: false` on the input schema of 14 tool(s) so unexpected arguments are rejected.
+    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 1 of 16 tools.
+    - Consider `additionalProperties: false` on the input schema of 15 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -25,18 +25,19 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 9 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 43 |
-| `median_days_between_releases` | 1.12 |
+| `releases_last_90d` | 37 |
+| `median_days_between_releases` | 1.17 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
 
 
-## Tools (15)
+## Tools (16)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `close-session` | destructiveHint | yes | no | `a78ba6e9da61` |
+| `destructive-command` | destructiveHint | yes | no | `95967cbdab6a` |
 | `list-connections` | readOnlyHint | no | no | `fc9c5b77d9ee` |
 | `list-sessions` | readOnlyHint | no | no | `c092d6f94585` |
 | `open-session` | — | yes | no | `bd23a5cca7cd` |

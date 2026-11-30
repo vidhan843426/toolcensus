@@ -2,12 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `6.10.1` |
-| Status | ok |
-| Weekly downloads | 326938 |
-| Protocol version | 2025-11-25 |
-| Registry entry | io.github.morluto/rea |
-| Surface hash | `sha256:9b626df536980bd0` |
+| Latest observed version | `7.0.0` |
+| Status | not_mcp |
+| Weekly downloads | 279674 |
+| Protocol version | — |
+| Registry entry | not listed |
+| Surface hash | `—` |
+
+!!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
 
 
 
@@ -18,284 +21,18 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 43 |
+| `direct_dependency_count` | 44 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 16 |
-| `median_days_between_releases` | 0.67 |
+| `releases_last_90d` | 17 |
+| `median_days_between_releases` | 0.82 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (263)
+## Tools (0)
 
-| Tool | Annotations | Required declared | additionalProperties false | Tool hash |
-|---|---|---|---|---|
-| `act_on_build_computer` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3e8f8e6e2935` |
-| `address_name` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `2468f4a5b890` |
-| `address_to_file_offset` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `93f680b6af23` |
-| `analyze_function` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ace590c6d4e8` |
-| `analyze_javascript_application` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e7aa307d46f0` |
-| `analyze_swift_types` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `54c4a5098c4e` |
-| `analyze_web_bundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `43825d670732` |
-| `annotate_native_function` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `33b7ffad78f9` |
-| `audit_release_exposure` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `546f1d75dc2e` |
-| `batch_decompile` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `b4af4bedda5e` |
-| `binary_overview` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `a041330f0777` |
-| `binary_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `41a4fd935cbc` |
-| `build_call_path` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5a9d5764089f` |
-| `build_reconstruction_obligation_ledger` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `cc4aa81214f2` |
-| `capture_adb_screen` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6d52ed0f65ef` |
-| `capture_browser_scenario` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a166de8e603e` |
-| `capture_electron_scenario` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ca1089395b26` |
-| `capture_native_ui_scenario` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `639b7f7f35d8` |
-| `capture_process_scenario` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c69572a4470a` |
-| `capture_web_screenshot` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `243236e7d460` |
-| `check_build_task` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `defeb9fd6a4b` |
-| `close_binary` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `b6a200678c75` |
-| `close_build_computer` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1ab7ddc37b7f` |
-| `close_frida_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9f768aca741f` |
-| `close_gdb_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ad79b808a816` |
-| `close_rizin_debug_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b9c6dceae662` |
-| `collect_adb_bugreport` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `abd23e97c97b` |
-| `comment` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `e0c3fc4385df` |
-| `compare_application_versions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3edd9ff70e3d` |
-| `compare_artifacts` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `263a5d9ab533` |
-| `compare_bundles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `86fa72c384e1` |
-| `compare_functions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `492ff5489dda` |
-| `compare_javascript_export_shapes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2be25c96737a` |
-| `compare_managed_members` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9556f94012ba` |
-| `compare_process_captures` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0e8fe0ce677b` |
-| `compare_source_to_bundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e4382a318df8` |
-| `compare_static_and_observed_endpoints` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `fc11aa7569f7` |
-| `compare_wasm_interfaces` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c407b1f4e1a2` |
-| `compare_web_captures` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `6e757983194a` |
-| `compare_web_screenshots` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `dc65d96eae7d` |
-| `correlate_static_and_runtime` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9db3c515f434` |
-| `current_address` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `dd0060a660a2` |
-| `current_document` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `36be3674d094` |
-| `current_procedure` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `f6bf34a4bc94` |
-| `cutter_command` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `30c0d112105e` |
-| `decode_android_resources` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6fa5a23b377e` |
-| `decode_interface_builder` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `f097f7f12d9e` |
-| `decode_signal_recording` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `037c10fd4e3b` |
-| `decompile_all` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e12b1e528e34` |
-| `decompile_jeb_item` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4c9038786daf` |
-| `demangle_swift` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `eb8197aaf970` |
-| `discover_webmcp_tools` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `aa73290ff9c8` |
-| `evaluate_reconstruction_coverage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `02c3bf889ce5` |
-| `execute_rizin_command` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `65e9df6b29ab` |
-| `export_build_environment` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2c7564279afe` |
-| `export_environment_bundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ce281355dc20` |
-| `export_evidence_bundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7f4401321b2a` |
-| `export_web_scripts` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0f4f905865ab` |
-| `extract_artifact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `52cb8dff32d8` |
-| `extract_firmware` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2540e50634f9` |
-| `extract_uefi_firmware` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1946831ca02e` |
-| `find_changed_behavior` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `70db47371556` |
-| `find_xrefs_to_name` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `63829620104c` |
-| `frida_session_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e98504b0a32f` |
-| `gdb_console` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e0e79fa34862` |
-| `gdb_session_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c32644081670` |
-| `get_call_graph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `80492b5e8858` |
-| `get_evidence_bundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `a289c9598a5a` |
-| `get_navigation_context` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `092dbd0a0e9f` |
-| `get_objc_classes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `a2ec023ed441` |
-| `get_objc_protocols` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `1f5625e93e4b` |
-| `goto_address` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1bd8efd60e1a` |
-| `guided_workflows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f0ddb9a4dc44` |
-| `identify_flutter_build` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3589d20ef1bc` |
-| `import_evidence_bundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `639ee2336e83` |
-| `import_managed_reconstruction` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `778313ce2ad6` |
-| `inline_comment` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `98d3ceefb4d6` |
-| `inspect_adb_client` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `266317f48375` |
-| `inspect_adb_device` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3be0b7a2d773` |
-| `inspect_adb_display` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c02655930793` |
-| `inspect_adb_package` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `25085f17b640` |
-| `inspect_adb_window` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `833c04cc47a1` |
-| `inspect_address_context` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c192e0c0ea75` |
-| `inspect_analysis_settings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `2d54f1203caf` |
-| `inspect_analysis_view` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9c29845f85e7` |
-| `inspect_android_class` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `83da01ecf0ca` |
-| `inspect_android_jni_bindings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `34b7e568c24b` |
-| `inspect_android_method` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `acb2d14f1167` |
-| `inspect_android_package` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `21ac66834965` |
-| `inspect_api_contract` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `94941f27005f` |
-| `inspect_apk_signature` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `063398ac88e1` |
-| `inspect_apktool_client` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `5a12879193a3` |
-| `inspect_apple_ips` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3f5bef774630` |
-| `inspect_artifact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `a8e474a73ffc` |
-| `inspect_asset_catalog` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `d918a1fc8ac3` |
-| `inspect_binary_hardening` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `587a27de8cfe` |
-| `inspect_binary_layout` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2d6ff3cd99cf` |
-| `inspect_byte_entropy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `15b3db70f824` |
-| `inspect_dart_aot` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9cb3c93d6f98` |
-| `inspect_desktop_application` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2cdd277dd243` |
-| `inspect_devicetree` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4ee16961aeb2` |
-| `inspect_dwarf_units` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8b748dc8822c` |
-| `inspect_electron_fuses` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0b006627daeb` |
-| `inspect_electron_page` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b151dae78995` |
-| `inspect_elf_debug_link` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ca8d900b2308` |
-| `inspect_elf_dependencies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `cc8779a78eab` |
-| `inspect_elf_notes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `568958ce408c` |
-| `inspect_elf_unwind_ranges` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f27ab1f006b1` |
-| `inspect_erlang_beam` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4c8d8e162d53` |
-| `inspect_evm_interface` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `39eda7b3c09c` |
-| `inspect_firmware_regions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b1770c2c5601` |
-| `inspect_go_binary` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `04100717adb6` |
-| `inspect_gpu_code_objects` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `61d2503235e8` |
-| `inspect_il2cpp_metadata` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ec9e8b735a5e` |
-| `inspect_jeb_client` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `0e871ae71587` |
-| `inspect_kernel_build_config` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c7ca34c4983b` |
-| `inspect_kernel_module` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e36e43e4820d` |
-| `inspect_keyed_archive` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `28ad67424814` |
-| `inspect_macho` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `6463df5a23f1` |
-| `inspect_managed_artifact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `2ca722d162e9` |
-| `inspect_managed_members` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `973dda4a0588` |
-| `inspect_managed_native_boundaries` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `59515a22a9e6` |
-| `inspect_maven_gradle_metadata` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8d16e2312360` |
-| `inspect_model_artifact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `751e45eb9af3` |
-| `inspect_native_api` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6450acc7c368` |
-| `inspect_native_data_type` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `02b4055a7a0f` |
-| `inspect_native_dispatch_metadata` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `e0014fc59165` |
-| `inspect_native_exports` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `203fe453105c` |
-| `inspect_native_initializers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `516564526a50` |
-| `inspect_native_instruction` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e97db33cd42b` |
-| `inspect_native_load_image` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `c95822434cd1` |
-| `inspect_ntfs_journal` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e3bb7a328a6c` |
-| `inspect_nuget_nupkg` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `fa523a7ba56d` |
-| `inspect_packet_capture` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8f13b84993bf` |
-| `inspect_packet_fields` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `16eca69c3e42` |
-| `inspect_pcap_capture` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1d870a3427d4` |
-| `inspect_pcap_client` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `7fbe24636c39` |
-| `inspect_pe_certificates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a4192091dbc1` |
-| `inspect_pe_imports` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `11d62fb5fb00` |
-| `inspect_pe_load_config` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `86d12073a87c` |
-| `inspect_pe_resources` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `36286089c0e1` |
-| `inspect_playwright_trace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b3df30032632` |
-| `inspect_plist` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `27da9d46477c` |
-| `inspect_python_pyc` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7793297df009` |
-| `inspect_recorded_crash` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `77c82b1183df` |
-| `inspect_rust_binary` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `98329457e9db` |
-| `inspect_signal_decoders` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `328ff170b237` |
-| `inspect_signature` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `83b24196a195` |
-| `inspect_sqlite_database` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f43bd319bbeb` |
-| `inspect_uefi_firmware` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b4f983ad562c` |
-| `inspect_uefi_nvram` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c745c6f0b59d` |
-| `inspect_v8_code_cache` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6335e6fbdb77` |
-| `inspect_wasm_artifact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ee1c0336b5a5` |
-| `inspect_web_event_listeners` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `574111b764ff` |
-| `inspect_web_network_capture` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f9883c34c440` |
-| `inspect_web_page` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ae6e3580ecfd` |
-| `inspect_windows_shortcut` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f98c1b5b966e` |
-| `inspect_with_objdump` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c3b543674f05` |
-| `install_adb_package` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9376566432b3` |
-| `instrument_with_frida` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d94cd858ba17` |
-| `list_adb_devices` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `d1626bebde10` |
-| `list_adb_directory` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `63e6f3beadbb` |
-| `list_adb_features` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `306517f8e4be` |
-| `list_adb_packages` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f6f528b4132e` |
-| `list_adb_processes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `651810fb49c1` |
-| `list_adb_services` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c514dfdc0ff7` |
-| `list_architectures` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `cc62a3341054` |
-| `list_bookmarks` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `8a63bda2382d` |
-| `list_browser_targets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c730d73ef400` |
-| `list_cutter_sessions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `cb2a4ebed9e5` |
-| `list_documents` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `9565f7f36730` |
-| `list_electron_targets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ee390bf96c43` |
-| `list_frida_devices` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `69b4d84196ff` |
-| `list_frida_processes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `f40d0bb71441` |
-| `list_javascript_runtime_targets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `07b173018e69` |
-| `list_jeb_units` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `64100edf1fee` |
-| `list_names` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `e7d6a5d30560` |
-| `list_procedures` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `2625a07e2578` |
-| `list_segments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `61a8a7183426` |
-| `list_strings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `0e2210ba9c1b` |
-| `list_unknowns` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `e6c4af2a7199` |
-| `load_frida_script` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9729ac88dfef` |
-| `mark_build_checkpoint` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `acbefde00687` |
-| `match_native_functions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4a87f16c21d4` |
-| `measure_build_task` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `470e342f9a6a` |
-| `next_address` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `9d09141a7873` |
-| `observe_javascript_runtime` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `fafa17b65d5c` |
-| `observe_native_calls` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bb0901753760` |
-| `observe_native_ui` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b517cac43161` |
-| `observe_web_execution` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1563f20dd351` |
-| `observe_web_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4b0ba0d51bd2` |
-| `open_binary` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `53848701a299` |
-| `open_bundle_resources` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6438aac3956e` |
-| `open_jeb_project` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a60e1d847739` |
-| `prev_address` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `e783cabe4b01` |
-| `procedure_address` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e6e229a17b0f` |
-| `procedure_assembly` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `507ec82942ba` |
-| `procedure_callees` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c5c1316210e3` |
-| `procedure_callers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f2d50c5880b6` |
-| `procedure_info` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b4409f79fc42` |
-| `procedure_pseudo_code` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e82e91db94d5` |
-| `procedure_references` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4df572e2d156` |
-| `project_android_application_graph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `05675200348c` |
-| `project_apple_application_graph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `006476ca2b58` |
-| `project_harmony_application_graph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d667cfbd2f84` |
-| `project_managed_application_graph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `e573bf08b970` |
-| `pull_adb_file` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8c8f2578357a` |
-| `pull_adb_package` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7a071362cc35` |
-| `push_adb_file` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b2e6c9ef8a30` |
-| `read_adb_logcat` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b34c9d4d6aad` |
-| `read_adb_setting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `53967a632dea` |
-| `read_bytes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8ccaf22964dc` |
-| `read_function_instructions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f97df43b9262` |
-| `read_guidance_section` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6141b9301b6e` |
-| `reconcile_javascript_runtime` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c28ad0306531` |
-| `record_build_consent` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e0702db036db` |
-| `record_unknown` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `35c5aac5521c` |
-| `recover_javascript_sources` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5f38ee4f0031` |
-| `reset_investigation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `66a6547df992` |
-| `resolve_adb_packages` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `48e749c38bb3` |
-| `resolve_containing_procedure` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ce6cce6d1a3a` |
-| `resolve_native_call_targets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0711ab086f69` |
-| `resume_frida_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e458ca0b9e8d` |
-| `rizin_debug_command` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `913e10e27482` |
-| `rizin_debug_session_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `636d82ec0146` |
-| `search_android_classes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4ea2aceba573` |
-| `search_bytes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c2645218e0ef` |
-| `search_guidance` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `faad4e33425e` |
-| `search_procedures` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bf83d80ed6be` |
-| `search_strings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f5002db207e4` |
-| `set_address_name` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a70f813077d0` |
-| `set_addresses_names` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `99b91104dff5` |
-| `set_bookmark` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d60e6490275b` |
-| `set_comment` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1bf8a07802b1` |
-| `set_inline_comment` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8ee8c9451af4` |
-| `start_adb_activity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f019f901d3dd` |
-| `start_adb_app` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c8f0baec44a9` |
-| `start_build_capture` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a30eaf448a58` |
-| `start_build_computer` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `609e93c9b3bc` |
-| `start_frida_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `fa4136b438b5` |
-| `start_gdb_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `2d513829be01` |
-| `start_rizin_debug_session` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ac3526b72c47` |
-| `stop_adb_app` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2e7efcd3c640` |
-| `stop_build_capture` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b06cd874c3ae` |
-| `trace_android_references` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ef42cefee901` |
-| `trace_application_feature` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `178be8217ae1` |
-| `trace_call_path` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `31a5f7b1496a` |
-| `trace_dylib_resolution` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `070e6f09747b` |
-| `trace_feature` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `19b9a55a28b7` |
-| `trace_javascript_semantics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c84b725981b8` |
-| `trace_native_ui_action` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `94a27c5b56f3` |
-| `trace_native_values` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `313e52cfc066` |
-| `trace_web_module_imports` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `111d80e496de` |
-| `trace_web_source_location` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2d017e5a98eb` |
-| `uninstall_adb_package` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `34332ff75fe5` |
-| `unload_frida_script` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `646439e9f967` |
-| `unset_bookmark` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c35ca6dbb803` |
-| `update_analysis_settings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `765ffa615263` |
-| `update_unknown` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f5a3476a384c` |
-| `verify_managed_native_boundaries` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `369f6900a68a` |
-| `verify_reconstruction` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6e67fbcd8751` |
-| `verify_unknown_resolution` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `51bf8818a8a2` |
-| `xrefs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `1b5dbe03b229` |
-
-
+No tools observed (server closed the connection).
 
 ## Change history
 

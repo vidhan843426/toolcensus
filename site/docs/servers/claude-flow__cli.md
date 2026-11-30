@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.80.1` |
+| Latest observed version | `3.80.12` |
 | Status | ok |
-| Weekly downloads | 90665 |
+| Weekly downloads | 114555 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:5a15dfe1b1e6eed0` |
+| Surface hash | `sha256:e9a513b66f9db28e` |
 
 !!! tip "Improvement hints"
     - Consider whether the install-time script(s) (postinstall) are necessary; many users install with `--ignore-scripts`.
@@ -26,7 +26,7 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 31 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 122 |
+| `releases_last_90d` | 133 |
 | `median_days_between_releases` | 0.04 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -255,7 +255,7 @@
 | `memory_compress` | — | no | no | `92e3977e5e11` |
 | `memory_delete` | — | yes | no | `399c35edc064` |
 | `memory_detailed-stats` | — | no | no | `dcfab0f25b1e` |
-| `memory_export` | — | yes | no | `eab3cf257934` |
+| `memory_export` | — | yes | no | `4e87f78722a7` |
 | `memory_import` | — | yes | no | `7268fc0c06df` |
 | `memory_import_claude` | — | no | no | `f91374b5a678` |
 | `memory_list` | — | no | no | `b133e45ca277` |
@@ -346,7 +346,7 @@
 | `task_assign` | — | yes | no | `d00203fefc2d` |
 | `task_cancel` | — | yes | no | `4d72d6383389` |
 | `task_complete` | — | yes | no | `497cc63a367a` |
-| `task_create` | — | yes | no | `2a38bd624bfe` |
+| `task_create` | — | yes | no | `cc994b86d111` |
 | `task_list` | — | no | no | `535d9d23791c` |
 | `task_retry` | — | yes | no | `b4fcac2e7dff` |
 | `task_status` | — | yes | no | `530d03f8773c` |
@@ -436,4 +436,10 @@
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-49 | `3.80.1` → `3.80.12` | `memory_export` | description_changed | length 307 -&gt; 314 |
+| week 2026-49 | `3.80.1` → `3.80.12` | `memory_export` | input_schema_changed (schema_widened) | property 'format': enum values added |
+| week 2026-49 | `3.80.1` → `3.80.12` | `task_create` | input_schema_changed (schema_widened) | property 'swarmId' added (optional) |
+
+

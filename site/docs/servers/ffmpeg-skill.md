@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.7.0` |
+| Latest observed version | `4.37.2` |
 | Status | crashed |
-| Weekly downloads | 17616 |
+| Weekly downloads | 24871 |
 | Protocol version | — |
 | Registry entry | io.github.kajisho5/ffmpeg-skill |
 | Surface hash | `—` |
@@ -20,7 +20,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 262 |
+| `releases_last_90d` | 316 |
 | `median_days_between_releases` | 0.08 |
 | `repo_linked` | True |
 | `registry_listed` | True |

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.41.0` |
+| Latest observed version | `0.43.0` |
 | Status | ok |
-| Weekly downloads | 28539 |
+| Weekly downloads | 29159 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.dembrandt/dembrandt |
-| Surface hash | `sha256:0126aa8535480151` |
+| Surface hash | `sha256:f8e5ade4349199cc` |
 
 !!! tip "Improvement hints"
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 21 of 21 tools.
@@ -43,16 +43,16 @@
 | `export_shadcn` | — | no | no | `710064a8958f` |
 | `export_tailwind` | — | no | no | `8d3e6fe706a8` |
 | `generate_design_md` | — | no | no | `a187f49ab10d` |
-| `get_brand_identity` | — | yes | no | `36652cd35cbd` |
-| `get_color_palette` | — | yes | no | `d9cd247a910c` |
-| `get_component_styles` | — | yes | no | `fd363824a6af` |
-| `get_design_tokens` | — | yes | no | `cc9f9d452b2c` |
+| `get_brand_identity` | — | yes | no | `6b8c5b20dc44` |
+| `get_color_palette` | — | yes | no | `61716c057ee4` |
+| `get_component_styles` | — | yes | no | `f125876b64ac` |
+| `get_design_tokens` | — | yes | no | `ee954120618a` |
 | `get_findings` | — | no | no | `7168f7ff8368` |
 | `get_job_status` | — | yes | no | `ecae47f06c8d` |
-| `get_motion` | — | yes | no | `ffbb0128ff3a` |
-| `get_spacing` | — | yes | no | `cb805f6eacb7` |
-| `get_surfaces` | — | yes | no | `f8106e33332e` |
-| `get_typography` | — | yes | no | `626fba58390f` |
+| `get_motion` | — | yes | no | `7a9a5650ee45` |
+| `get_spacing` | — | yes | no | `b33c1a33c073` |
+| `get_surfaces` | — | yes | no | `914649859afa` |
+| `get_typography` | — | yes | no | `6c6dd026cad3` |
 | `list_jobs` | — | no | no | `ebae7c062a7b` |
 | `render_report` | — | no | no | `b5eedbdb2e38` |
 | `validate_dtcg` | — | yes | no | `dd4b55b4fba6` |
@@ -73,5 +73,13 @@
 | week 2026-48 | `0.39.2` → `0.41.0` | `get_spacing` | description_changed | length 490 -&gt; 493 |
 | week 2026-48 | `0.39.2` → `0.41.0` | `get_surfaces` | description_changed | length 550 -&gt; 553 |
 | week 2026-48 | `0.39.2` → `0.41.0` | `get_typography` | description_changed | length 762 -&gt; 765 |
+| week 2026-49 | `0.41.0` → `0.43.0` | `get_brand_identity` | input_schema_changed (schema_other) | property 'basicAuth' changed (annotations/descriptions) |
+| week 2026-49 | `0.41.0` → `0.43.0` | `get_color_palette` | input_schema_changed (schema_other) | property 'basicAuth' changed (annotations/descriptions) |
+| week 2026-49 | `0.41.0` → `0.43.0` | `get_component_styles` | input_schema_changed (schema_other) | property 'basicAuth' changed (annotations/descriptions) |
+| week 2026-49 | `0.41.0` → `0.43.0` | `get_design_tokens` | input_schema_changed (schema_other) | property 'basicAuth' changed (annotations/descriptions) |
+| week 2026-49 | `0.41.0` → `0.43.0` | `get_motion` | input_schema_changed (schema_other) | property 'basicAuth' changed (annotations/descriptions) |
+| week 2026-49 | `0.41.0` → `0.43.0` | `get_spacing` | input_schema_changed (schema_other) | property 'basicAuth' changed (annotations/descriptions) |
+| week 2026-49 | `0.41.0` → `0.43.0` | `get_surfaces` | input_schema_changed (schema_other) | property 'basicAuth' changed (annotations/descriptions) |
+| week 2026-49 | `0.41.0` → `0.43.0` | `get_typography` | input_schema_changed (schema_other) | property 'basicAuth' changed (annotations/descriptions) |
 
 

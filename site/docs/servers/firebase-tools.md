@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `15.37.0` |
 | Status | crashed |
-| Weekly downloads | 5296361 |
+| Weekly downloads | 4639760 |
 | Protocol version | — |
 | Registry entry | io.github.firebase/firebase-mcp |
 | Surface hash | `—` |
@@ -23,7 +23,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 66 |
 | `maintainer_count` | 6 |
-| `releases_last_90d` | 21 |
+| `releases_last_90d` | 20 |
 | `median_days_between_releases` | 6.01 |
 | `repo_linked` | True |
 | `registry_listed` | True |

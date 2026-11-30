@@ -2,16 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.7.0` |
+| Latest observed version | `2.6.0` |
 | Status | ok |
-| Weekly downloads | 77563 |
+| Weekly downloads | 12495 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:2b3dcbd25bf40609` |
+| Surface hash | `sha256:826b773a54d8af73` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
-    - Consider `additionalProperties: false` on the input schema of 82 tool(s) so unexpected arguments are rejected.
+    - Consider `additionalProperties: false` on the input schema of 116 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -22,110 +22,152 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 14 |
+| `direct_dependency_count` | 16 |
 | `maintainer_count` | 9 |
-| `releases_last_90d` | 59 |
+| `releases_last_90d` | 43 |
 | `median_days_between_releases` | 0.8 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
 
 
-## Tools (91)
+## Tools (133)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `admin_get_current_user` | destructiveHint, idempotentHint, readOnlyHint | no | no | `291178b63dfd` |
-| `admin_get_organization` | destructiveHint, idempotentHint, readOnlyHint | no | no | `bc1abe13f59f` |
-| `admin_get_privacy_center` | destructiveHint, idempotentHint, readOnlyHint | no | no | `78cacc92b18b` |
-| `admin_list_api_keys` | destructiveHint, idempotentHint, readOnlyHint | no | no | `2b2198809343` |
-| `admin_list_scopes` | destructiveHint, idempotentHint, readOnlyHint | no | no | `4a731408312a` |
-| `admin_list_teams` | destructiveHint, idempotentHint, readOnlyHint | no | no | `c3fa853b230d` |
-| `admin_list_users` | destructiveHint, idempotentHint, readOnlyHint | no | no | `ce4b48665f05` |
-| `admin_test_connection` | destructiveHint, idempotentHint, readOnlyHint | no | no | `5073f5742da0` |
-| `assessments_add_section` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `97db41b96270` |
-| `assessments_answer_question` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `b6e7ba6f1552` |
-| `assessments_create` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `41afd3170e12` |
-| `assessments_create_group` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `0f108ae3e60e` |
-| `assessments_create_template` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `2b11b2fd52e0` |
-| `assessments_export_template` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `03e705846bc6` |
-| `assessments_get` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `d0f2df6a6623` |
-| `assessments_list` | destructiveHint, idempotentHint, readOnlyHint | no | no | `d365adbceb23` |
-| `assessments_list_comments` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `29fa3916bf34` |
-| `assessments_list_groups` | destructiveHint, idempotentHint, readOnlyHint | no | no | `de940b36ca5a` |
-| `assessments_list_templates` | destructiveHint, idempotentHint, readOnlyHint | no | no | `9a80c4eeec65` |
-| `assessments_prefill` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `f7fcbf990986` |
-| `assessments_submit_response` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `67f0d1445397` |
-| `assessments_update` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `351e4e34fdc5` |
-| `assessments_update_assignees` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `506c407fe053` |
-| `assessments_write_comment` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `57c3a1cef48a` |
-| `consent_bulk_triage` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `4d2f57fb9c80` |
-| `consent_cookie_triage_review_app` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `fe37630d031b` |
-| `consent_get_aggregate_analytics` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `26a96900c972` |
-| `consent_get_analytics_data` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `c71053a1b25e` |
-| `consent_get_inventory_stats` | destructiveHint, idempotentHint, readOnlyHint | no | no | `473ff1482f76` |
-| `consent_get_preferences` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `334812560045` |
-| `consent_get_timeseries_analytics` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `f3270133a4bc` |
-| `consent_list_airgap_bundles` | destructiveHint, idempotentHint, readOnlyHint | no | no | `0e55c0b5fc30` |
-| `consent_list_cookies` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `1a53806cd7e2` |
-| `consent_list_data_flows` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `c119b57cd49a` |
-| `consent_list_purposes` | destructiveHint, idempotentHint, readOnlyHint | no | no | `8c88a248fdbe` |
-| `consent_list_regimes` | destructiveHint, idempotentHint, readOnlyHint | no | no | `69748326505b` |
-| `consent_list_roc_records` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `ac28d3473f55` |
-| `consent_update_cookies` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `3cc0e366841c` |
-| `consent_update_data_flows` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `26801bbe7a0b` |
-| `custom_functions_get_code` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `f5f59dc93de8` |
-| `custom_functions_list` | destructiveHint, idempotentHint, readOnlyHint | no | no | `c40b6d346d28` |
-| `custom_functions_promote_version` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `5cad0a4caf0a` |
-| `custom_functions_test_run` | destructiveHint, idempotentHint, readOnlyHint | no | no | `c379ea93ebc8` |
-| `custom_functions_upsert` | destructiveHint, idempotentHint, readOnlyHint | no | no | `277360e04a21` |
-| `discovery_classify_text` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `d366767fd547` |
-| `discovery_list_plugins` | destructiveHint, idempotentHint, readOnlyHint | no | no | `2f409c0d5c10` |
-| `discovery_list_scans` | destructiveHint, idempotentHint, readOnlyHint | no | no | `f15e8f3ec57e` |
-| `discovery_ner_extract` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `a83897fcf2eb` |
-| `docs_fetch` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `255e1d17a9b1` |
-| `docs_list` | destructiveHint, idempotentHint, readOnlyHint | no | no | `140d2611cb92` |
-| `dsr_analyze` | destructiveHint, idempotentHint, readOnlyHint | no | no | `9cfaa78fc13b` |
-| `dsr_cancel` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `f6f0e6f84fe8` |
-| `dsr_enrich_identifiers` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `e795a28adb2c` |
-| `dsr_get_details` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `547027b63f18` |
-| `dsr_list` | destructiveHint, idempotentHint, readOnlyHint | no | no | `3abf93d24e73` |
-| `dsr_list_identifiers` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `ccbd1f205fb4` |
-| `dsr_list_pending_requests` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `6dfcc5f6d38d` |
-| `dsr_list_request_data_silos` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `7b84b7268ec7` |
-| `dsr_poll_status` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `d85cb424a47c` |
-| `dsr_submit` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `49ba51404677` |
-| `inventory_analyze` | destructiveHint, idempotentHint, readOnlyHint | no | no | `13a58a763410` |
-| `inventory_get_data_silo` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `383f3d54eaf5` |
-| `inventory_list_business_entities` | destructiveHint, idempotentHint, readOnlyHint | no | no | `434414394e59` |
-| `inventory_list_catalog_integrations` | destructiveHint, idempotentHint, readOnlyHint | no | no | `8b91057a6cdf` |
-| `inventory_list_categories` | destructiveHint, idempotentHint, readOnlyHint | no | no | `faad198aaf47` |
-| `inventory_list_data_points` | destructiveHint, idempotentHint, readOnlyHint | no | no | `4f52425ba1cb` |
-| `inventory_list_data_silos` | destructiveHint, idempotentHint, readOnlyHint | no | no | `f8eb27be284b` |
-| `inventory_list_data_subjects` | destructiveHint, idempotentHint, readOnlyHint | no | no | `efdb5f52ee18` |
-| `inventory_list_identifiers` | destructiveHint, idempotentHint, readOnlyHint | no | no | `56bea17816c1` |
-| `inventory_list_processing_purposes` | destructiveHint, idempotentHint, readOnlyHint | no | no | `65021b2fb3bd` |
-| `inventory_list_sub_data_points` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `e561eed9dbef` |
-| `inventory_list_vendors` | destructiveHint, idempotentHint, readOnlyHint | no | no | `864c7caae684` |
-| `inventory_update_or_create_data_point` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `7d9aaf5f637b` |
-| `inventory_write_category` | destructiveHint, idempotentHint, readOnlyHint | no | no | `30450eddb978` |
-| `inventory_write_data_silo` | destructiveHint, idempotentHint, readOnlyHint | no | no | `6fd9069a2d6a` |
-| `inventory_write_processing_purpose` | destructiveHint, idempotentHint, readOnlyHint | no | no | `bdf669faef44` |
-| `inventory_write_vendor` | destructiveHint, idempotentHint, readOnlyHint | no | no | `622c268e1863` |
-| `policy_get_templates` | destructiveHint, idempotentHint, readOnlyHint | no | no | `91079da2e8eb` |
-| `policy_list_bundles` | destructiveHint, idempotentHint, readOnlyHint | no | no | `60f2c39ee16b` |
-| `policy_publish` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `e9d3dabb0e5a` |
-| `policy_set_live` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `b38361b5463f` |
-| `preferences_append_identifiers` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `d4cd5b62a887` |
-| `preferences_delete` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `adef4a07939a` |
-| `preferences_delete_identifiers` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `226c8e47cc40` |
-| `preferences_list_partitions` | destructiveHint, idempotentHint, readOnlyHint | no | no | `3e0df0ed69a1` |
-| `preferences_query` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `8ead362dbfe2` |
-| `preferences_update_identifiers` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `a443f0de69bd` |
-| `preferences_upsert` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `4cb1776b2451` |
-| `workflows_list` | destructiveHint, idempotentHint, readOnlyHint | no | no | `cc0abb2493dd` |
-| `workflows_list_email_templates` | destructiveHint, idempotentHint, readOnlyHint | no | no | `45232035030a` |
-| `workflows_update_config` | destructiveHint, idempotentHint, readOnlyHint | yes | no | `fb94fad95135` |
+| `admin_get_current_user` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5264779bc9cd` |
+| `admin_get_organization` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `49bb61f5e7f7` |
+| `admin_list_action_item_collections` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `81e8090d4baa` |
+| `admin_list_action_items` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3d78c7100e49` |
+| `admin_list_api_keys` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `444b3b958037` |
+| `admin_list_scopes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `ea3c2b68ebb7` |
+| `admin_list_teams` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `71be0b9059c3` |
+| `admin_list_users` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `0c3c2add4500` |
+| `admin_test_connection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5d7db5247f49` |
+| `admin_write_action_item_collections` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `77f226bde25c` |
+| `admin_write_action_items` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3b556493ba18` |
+| `admin_write_teams` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `916bddf8b8d4` |
+| `assessments_add_section` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fcbc5622633e` |
+| `assessments_answer_question` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e0645dfcb49e` |
+| `assessments_create` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `df14116f1525` |
+| `assessments_create_group` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `86bde46c7a55` |
+| `assessments_create_template` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5831a09e64f5` |
+| `assessments_export_template` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bf215a94f20b` |
+| `assessments_get` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f4f127d6a047` |
+| `assessments_list` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e436f5d6b37b` |
+| `assessments_list_comments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a1c4931b1070` |
+| `assessments_list_groups` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `74909d541f46` |
+| `assessments_list_templates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `699c4865685a` |
+| `assessments_prefill` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6da97fd6138e` |
+| `assessments_submit_response` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `807452e6dc11` |
+| `assessments_update` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f93aa4d7571d` |
+| `assessments_update_assignees` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4e66913d2495` |
+| `assessments_write_comment` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d40027da89ce` |
+| `config_diff` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c37d8e72c33c` |
+| `config_get_schema` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `509bf2798f2e` |
+| `config_preview_push` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `eda10f8d8b30` |
+| `config_pull` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5e946804121b` |
+| `config_push` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0e792c0ac2d2` |
+| `consent_bulk_triage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `662242fff905` |
+| `consent_cookie_triage_review_app` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0227d1081b0d` |
+| `consent_deploy_bundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7ab3b8b71c79` |
+| `consent_get_aggregate_analytics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7c48081523b2` |
+| `consent_get_analytics_data` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f5f558bd7ad1` |
+| `consent_get_inventory_stats` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `8cdda35d5ef8` |
+| `consent_get_preferences` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5c25b9913586` |
+| `consent_get_timeseries_analytics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `31912d5f7c83` |
+| `consent_list_airgap_bundles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `171a78faa07c` |
+| `consent_list_cookies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `521a7fbda148` |
+| `consent_list_data_flows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `096a0e954665` |
+| `consent_list_purposes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e60201474aef` |
+| `consent_list_regimes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `205b9f38f324` |
+| `consent_list_roc_records` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3b349af03290` |
+| `consent_list_sites` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d20c3570cd68` |
+| `consent_preview_deploy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `667c36425ae4` |
+| `consent_update_cookies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e6f250f7efc5` |
+| `consent_update_data_flows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `257c95efdddd` |
+| `consent_write_consent_manager` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e2668064d0d8` |
+| `consent_write_purposes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e91de711f388` |
+| `consent_write_sites` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fd6c57d2fd97` |
+| `custom_functions_get_code` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0ddc5589d5ec` |
+| `custom_functions_list` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `8a840ce56f95` |
+| `custom_functions_promote_version` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `35ef25152786` |
+| `custom_functions_test_run` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `21a860a7d147` |
+| `custom_functions_upsert` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `986fc729d147` |
+| `discovery_classify_text` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f06a59370fe9` |
+| `discovery_list_plugins` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d2326801fbf5` |
+| `discovery_list_results` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e5032c68ca1f` |
+| `discovery_list_scans` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `89e6da1e3cd1` |
+| `discovery_ner_extract` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f95aaafd161d` |
+| `discovery_write_results` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7ddebe11dc54` |
+| `docs_fetch` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f8c49d170304` |
+| `docs_integration_lookup` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d496e129a102` |
+| `docs_list` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `20b1acfe5488` |
+| `dsr_analyze` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `1e9dcd0cd2bd` |
+| `dsr_cancel` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a40644037af3` |
+| `dsr_enrich_identifiers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bd08ff6ba488` |
+| `dsr_get_details` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f751014b39f2` |
+| `dsr_list` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `8de63a2a14c4` |
+| `dsr_list_actions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `99f3ca67abab` |
+| `dsr_list_enrichers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c2903828e047` |
+| `dsr_list_identifiers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c85a3ccc5b2b` |
+| `dsr_list_pending_requests` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `45279d2a5efd` |
+| `dsr_list_request_data_silos` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `ba881f92a9d1` |
+| `dsr_poll_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0fd3dee57f67` |
+| `dsr_submit` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `29e3b2d3286e` |
+| `dsr_write_actions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5a874a7f31c7` |
+| `dsr_write_enrichers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `97466d86c0a9` |
+| `inventory_analyze` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `fcef9fad6bb9` |
+| `inventory_get_data_silo` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `12b629aa0ab4` |
+| `inventory_list_business_entities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `138086836f0c` |
+| `inventory_list_catalog_integrations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `75418dcb76f9` |
+| `inventory_list_categories` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d9b9b1ab6ccc` |
+| `inventory_list_custom_fields` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e4ea44b43c8b` |
+| `inventory_list_data_points` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e75b7e0e83df` |
+| `inventory_list_data_silos` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `a3971d9c260d` |
+| `inventory_list_data_subjects` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f601bc35ac13` |
+| `inventory_list_identifiers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `15f2f2f1d332` |
+| `inventory_list_processing_activities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `10af5839fd8d` |
+| `inventory_list_processing_purposes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `55ab95c232df` |
+| `inventory_list_sub_data_points` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `eca5ace0e805` |
+| `inventory_list_vendors` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `21416c271b51` |
+| `inventory_update_or_create_data_point` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `59a399b4da3a` |
+| `inventory_write_business_entities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `21df8b4e14ed` |
+| `inventory_write_category` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `afdf98a74832` |
+| `inventory_write_custom_fields` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `90a4b716b255` |
+| `inventory_write_data_silo` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3724659234a5` |
+| `inventory_write_data_subjects` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `101609da904b` |
+| `inventory_write_identifiers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `159612b907e5` |
+| `inventory_write_processing_activities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `14b962c0aa8a` |
+| `inventory_write_processing_purpose` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `1b0e83f77228` |
+| `inventory_write_vendor` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c209a548f432` |
+| `policy_get_templates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `82dcf0cd13fe` |
+| `policy_list_bundles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d47e41386313` |
+| `policy_publish` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `44bc23725a55` |
+| `policy_set_live` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7aeca9346d9d` |
+| `preferences_append_identifiers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d3a8aef24126` |
+| `preferences_delete` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `779578c58d60` |
+| `preferences_delete_identifiers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4f82df558dd4` |
+| `preferences_list_option_values` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `461622ddefbe` |
+| `preferences_list_partitions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `6db3e3ed2bf7` |
+| `preferences_list_workflow_configs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f1e7569feaa9` |
+| `preferences_query` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a05a231c9ee1` |
+| `preferences_update_identifiers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `9be12354318b` |
+| `preferences_upsert` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bb2659f51eb3` |
+| `preferences_write_option_values` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `b28187acb16c` |
+| `preferences_write_partitions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `44cc26faf67d` |
+| `preferences_write_workflow_configs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `43e0e0aed0e7` |
+| `privacy_center_get` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `ba56d0d9de1d` |
+| `privacy_center_list_intl_messages` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `bc242eb23213` |
+| `privacy_center_list_policies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f2a6e5cdf35f` |
+| `privacy_center_write` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `69a138522740` |
+| `privacy_center_write_intl_messages` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fb2916a88204` |
+| `privacy_center_write_policies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `114b9b85cabd` |
+| `workflows_list` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5924b09fa167` |
+| `workflows_list_email_templates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c3be584ca957` |
+| `workflows_update_config` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6e363e1086b1` |
+| `workflows_write_configs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fa13b9244728` |
+| `workflows_write_email_templates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f8f56898c85d` |
 
 
 

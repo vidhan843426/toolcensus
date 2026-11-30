@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.13.0` |
+| Latest observed version | `1.14.0` |
 | Status | ok |
-| Weekly downloads | 2074550 |
+| Weekly downloads | 2941333 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.ChromeDevTools/chrome-devtools-mcp |
-| Surface hash | `sha256:3407ce9aa0d44bce` |
+| Surface hash | `sha256:4c7b8c8f76940449` |
 
 
 
@@ -20,8 +20,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 6 |
-| `median_days_between_releases` | 5.58 |
+| `releases_last_90d` | 7 |
+| `median_days_between_releases` | 5.62 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -39,12 +39,12 @@
 | `fill` | readOnlyHint | yes | yes | `d3f6dd367a1a` |
 | `fill_form` | readOnlyHint | yes | yes | `ecd34b0b7a03` |
 | `get_console_message` | readOnlyHint | yes | yes | `c5e974ba5928` |
-| `get_css_styles` | readOnlyHint | yes | yes | `260a7563550d` |
+| `get_css_styles` | readOnlyHint | yes | yes | `9c1d57a8f8d4` |
 | `get_network_request` | readOnlyHint | yes | yes | `d2fe32047544` |
 | `handle_dialog` | readOnlyHint | yes | yes | `9f29d4da0c4d` |
 | `hover` | readOnlyHint | yes | yes | `a884dd06835b` |
 | `lighthouse_audit` | readOnlyHint | yes | yes | `4234ff6de249` |
-| `list_console_messages` | readOnlyHint | yes | yes | `3362bddfe0d8` |
+| `list_console_messages` | readOnlyHint | yes | yes | `3539cc317616` |
 | `list_network_requests` | readOnlyHint | yes | yes | `ebe20a6592a7` |
 | `list_pages` | readOnlyHint | no | yes | `5dcff5be9bee` |
 | `navigate_page` | readOnlyHint | yes | yes | `74ba9498f961` |
@@ -53,13 +53,13 @@
 | `performance_start_trace` | readOnlyHint | yes | yes | `37e876a0cc19` |
 | `performance_stop_trace` | readOnlyHint | yes | yes | `52aa9f649258` |
 | `press_key` | readOnlyHint | yes | yes | `317558a0858f` |
-| `resize_page` | readOnlyHint | yes | yes | `3e266b3ee533` |
+| `resize_page` | readOnlyHint | yes | yes | `d72e12d79237` |
 | `screencast_start` | readOnlyHint | yes | yes | `a1a42df994a8` |
 | `screencast_stop` | readOnlyHint | yes | yes | `54030d4a8c85` |
 | `select_page` | readOnlyHint | yes | yes | `e2e65a2963bf` |
 | `set_logpoints` | readOnlyHint | yes | yes | `91cf9f244253` |
 | `take_heapsnapshot` | readOnlyHint | yes | yes | `6bf0c536a019` |
-| `take_screenshot` | readOnlyHint | yes | yes | `b64d774d3770` |
+| `take_screenshot` | readOnlyHint | yes | yes | `68a4eb802179` |
 | `take_snapshot` | readOnlyHint | yes | yes | `4e54a6c4b866` |
 | `type_text` | readOnlyHint | yes | yes | `0602a661ed3d` |
 | `upload_file` | readOnlyHint | yes | yes | `ab7f2dbb65c5` |
@@ -75,5 +75,10 @@
 | week 2026-47 | `1.12.0` → `1.13.0` | `performance_start_trace` | input_schema_changed (schema_other) | property 'ignoreCache' changed (annotations/descriptions) |
 | week 2026-47 | `1.12.0` → `1.13.0` | `press_key` | description_changed | length 166 -&gt; 323 |
 | week 2026-47 | `1.12.0` → `1.13.0` | `wait_for` | input_schema_changed (schema_other) | property 'text' changed (annotations/descriptions) |
+| week 2026-49 | `1.13.0` → `1.14.0` | `get_css_styles` | description_changed | length 608 -&gt; 1124 |
+| week 2026-49 | `1.13.0` → `1.14.0` | `get_css_styles` | input_schema_changed (schema_widened) | property 'computedProperties' added (optional) |
+| week 2026-49 | `1.13.0` → `1.14.0` | `list_console_messages` | input_schema_changed (schema_narrowed) | property 'serviceWorkerId' removed |
+| week 2026-49 | `1.13.0` → `1.14.0` | `resize_page` | description_changed | length 66 -&gt; 152 |
+| week 2026-49 | `1.13.0` → `1.14.0` | `take_screenshot` | input_schema_changed (schema_widened) | property 'omitBackground' added (optional) |
 
 

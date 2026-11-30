@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.190.5` |
+| Latest observed version | `0.195.0` |
 | Status | ok |
-| Weekly downloads | 92427 |
+| Weekly downloads | 86696 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.Softeria/ms-365-mcp-server |
-| Surface hash | `sha256:71e7eae49ac6b53c` |
+| Surface hash | `sha256:038ee9b7016ac698` |
 
 !!! tip "Improvement hints"
     - Consider `additionalProperties: false` on the input schema of 191 tool(s) so unexpected arguments are rejected.
@@ -21,10 +21,10 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 13 |
+| `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 98 |
-| `median_days_between_releases` | 0.39 |
+| `releases_last_90d` | 105 |
+| `median_days_between_releases` | 0.38 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -34,209 +34,209 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `accept-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8f605d7206af` |
-| `add-calendar-event-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a378d3b1dd73` |
-| `add-excel-table-rows` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5f11ca66b0d1` |
-| `add-mail-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `71a6113face4` |
-| `cancel-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5fac70731011` |
-| `clear-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ede583ad0f13` |
-| `copy-drive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2333d0717d3c` |
-| `copy-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `37c81428aa22` |
-| `create-calendar` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `379ec1740cd8` |
-| `create-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `209905459f98` |
-| `create-calendar-event-attachment-upload-session` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `34971e05f403` |
-| `create-contact-child-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `043992d0b830` |
-| `create-contact-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2b9257827e19` |
-| `create-contact-in-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8e647e36965d` |
-| `create-draft-email` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4d79787092fe` |
-| `create-drive-item-preview` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2b646302abaf` |
-| `create-drive-item-share-link` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `71a24433cb5f` |
-| `create-excel-chart` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ab01d80ccfd1` |
-| `create-excel-table` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e7c45b3841d8` |
-| `create-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `388a9bcddb6b` |
-| `create-forward-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6424a0dc2119` |
-| `create-mail-attachment-upload-session` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4a1a9eb8529d` |
-| `create-mail-child-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `85c7750567b0` |
-| `create-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1c0ab1585e52` |
-| `create-mail-rule` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `307ff1fa17ff` |
-| `create-my-calendar-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `866c69be6598` |
-| `create-onedrive-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a42f4c072497` |
-| `create-onenote-notebook` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c71918769af1` |
-| `create-onenote-page` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4bad6cf60e15` |
-| `create-onenote-section` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `83b1cd340ce2` |
-| `create-onenote-section-page` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d329c3b1a627` |
-| `create-outlook-category` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `edfb5748d110` |
-| `create-outlook-contact` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9ef9f8af5cae` |
-| `create-planner-bucket` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `80038a3e3740` |
-| `create-planner-plan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f1c5dbf0f66f` |
-| `create-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `68b6dab33ab5` |
-| `create-planner-task-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `28e234f66faf` |
-| `create-reply-all-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `53231d149e40` |
-| `create-reply-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `acff69450449` |
-| `create-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `55debe25fa6c` |
-| `create-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `04d55ddf66d3` |
-| `create-todo-checklist-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `456f5ca3e83e` |
-| `create-todo-linked-resource` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `726d894a7970` |
-| `create-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0a615a7ffff6` |
-| `create-todo-task-list` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a12850633782` |
-| `create-upload-session` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `784a5e6517a8` |
-| `decline-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8afaeb186be9` |
-| `delete-calendar` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1b138305d510` |
-| `delete-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `decec65cc215` |
-| `delete-contact-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e17c87679b27` |
-| `delete-drive-item-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e1b0cf0a77e6` |
-| `delete-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `eba25dee7b6c` |
-| `delete-excel-table-row` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6b3872d9c015` |
-| `delete-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `cf1b5f13e1d5` |
-| `delete-mail-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `50768e7a8ee9` |
-| `delete-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3a29646d7693` |
-| `delete-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d96f63665325` |
-| `delete-mail-message-skip-deleted-items` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b8256a4ea08d` |
-| `delete-mail-rule` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `592b4c745eb4` |
-| `delete-my-calendar-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `598218b90fe7` |
-| `delete-onedrive-file` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c619a1244f46` |
-| `delete-onenote-page` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8018e4b987cc` |
-| `delete-outlook-contact` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c6ffa2043e74` |
-| `delete-planner-bucket` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f68dd7afbe8f` |
-| `delete-planner-task-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1ccf9f5228e0` |
-| `delete-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `308629a5d6e6` |
-| `delete-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a3e46a13b164` |
-| `delete-todo-checklist-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4dc97faf9718` |
-| `delete-todo-linked-resource` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3fa98ec1c4da` |
-| `delete-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4b7ff28b9dee` |
-| `delete-todo-task-list` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `cd7c293b1210` |
-| `dismiss-calendar-event-reminder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9db8ce70868f` |
-| `download-bytes` | openWorldHint, readOnlyHint | yes | yes | `580a95794537` |
-| `download-bytes-to-file` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `b03b03e041d9` |
-| `format-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4dc6ae846303` |
-| `format-excel-range-border` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `36c442ec90e8` |
-| `format-excel-range-fill` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `08dbaab1adcb` |
-| `format-excel-range-font` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1cd7bd4d5785` |
-| `forward-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b6b9ecd382cd` |
-| `forward-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6809da192352` |
-| `get-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `630047bfadac` |
-| `get-calendar-view` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `50c508aa11c0` |
-| `get-current-user` | destructiveHint, openWorldHint, readOnlyHint | no | no | `e1afe8c95a0e` |
-| `get-download-url` | openWorldHint, readOnlyHint | no | yes | `afd381d92aab` |
-| `get-drive-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `91fabb50ec35` |
-| `get-drive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b46bf0d18de2` |
-| `get-drive-root-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d18ede675c9f` |
-| `get-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e07b6ffa01fe` |
-| `get-excel-range-format` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `41aabd27ed2f` |
-| `get-excel-table` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1a7176b69163` |
-| `get-excel-used-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `eb27ee860f62` |
-| `get-mail-attachment-content` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a5a471f24c80` |
-| `get-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a913ae92d240` |
-| `get-mail-message-mime` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f1895a654143` |
-| `get-mail-tips` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e24e6317b7b8` |
-| `get-mailbox-settings` | destructiveHint, openWorldHint, readOnlyHint | no | no | `f0a56b49f504` |
-| `get-my-profile` | destructiveHint, openWorldHint, readOnlyHint | no | no | `2ba2757eb37d` |
-| `get-onenote-page-content` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3d3e636c57e3` |
-| `get-outlook-contact` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `334d7600bb30` |
-| `get-planner-bucket` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4c01a20cd53e` |
-| `get-planner-plan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4c95d341aebc` |
-| `get-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `849b1e6b858c` |
-| `get-planner-task-details` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1a1a37dea184` |
-| `get-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `140c59afd1ee` |
-| `get-specific-calendar-view` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `40df3fc00f34` |
-| `get-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `23667eb553c2` |
-| `get-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `610c7d87a1eb` |
-| `get-upload-url` | openWorldHint, readOnlyHint | no | yes | `f97fc128fa5a` |
-| `graph-batch` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e44c44c5bb3d` |
-| `insert-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `acf7d629b448` |
-| `list-accounts` | openWorldHint, readOnlyHint | no | no | `44052c4d8712` |
-| `list-all-onenote-sections` | destructiveHint, openWorldHint, readOnlyHint | no | no | `22d7041e01b1` |
-| `list-calendar-event-instances` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `17f2e069f265` |
-| `list-calendar-events` | destructiveHint, openWorldHint, readOnlyHint | no | no | `b1ef63db23e5` |
-| `list-calendar-events-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `89c464ecf1bc` |
-| `list-calendar-view-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ea86af8059d9` |
-| `list-calendars` | destructiveHint, openWorldHint, readOnlyHint | no | no | `3082b1db4a83` |
-| `list-contact-folder-child-folders` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7a5b232347ac` |
-| `list-contact-folder-contacts` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4bed46134e39` |
-| `list-contact-folders` | destructiveHint, openWorldHint, readOnlyHint | no | no | `1297b04ce003` |
-| `list-drive-item-permissions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `dc9786037173` |
-| `list-drive-item-thumbnails` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `30e87fe77c38` |
-| `list-drive-item-versions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0e645fc2bf31` |
-| `list-drives` | destructiveHint, openWorldHint, readOnlyHint | no | no | `2c6d4ffcd83c` |
-| `list-excel-table-rows` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d8de4c5ad8a2` |
-| `list-excel-tables` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `55a347150640` |
-| `list-excel-worksheets` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0cac231bea22` |
-| `list-focused-inbox-overrides` | destructiveHint, openWorldHint, readOnlyHint | no | no | `054b36de2a23` |
-| `list-folder-files` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6e692e636a9c` |
-| `list-group-planner-plans` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `52ff9458c0a3` |
-| `list-mail-attachments` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `dc9f1dfcc2e5` |
-| `list-mail-child-folders` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `811cd806133f` |
-| `list-mail-folder-messages` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c0977fcf2d29` |
-| `list-mail-folder-messages-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d0116d6604a0` |
-| `list-mail-folders` | destructiveHint, openWorldHint, readOnlyHint | no | no | `782ad8729ed0` |
-| `list-mail-messages` | destructiveHint, openWorldHint, readOnlyHint | no | no | `1a9c5eafc2c4` |
-| `list-mail-rules` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8e21f690fa30` |
-| `list-my-calendar-permissions` | destructiveHint, openWorldHint, readOnlyHint | no | no | `ab176f5bc76b` |
-| `list-onenote-notebook-sections` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `13dae0d4103b` |
-| `list-onenote-notebooks` | destructiveHint, openWorldHint, readOnlyHint | no | no | `70a6fc3c0de4` |
-| `list-onenote-pages` | destructiveHint, openWorldHint, readOnlyHint | no | no | `119635871cf2` |
-| `list-onenote-section-groups` | destructiveHint, openWorldHint, readOnlyHint | no | no | `932a4baab5cc` |
-| `list-onenote-section-pages` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `bbb84f006c5f` |
-| `list-outlook-categories` | destructiveHint, openWorldHint, readOnlyHint | no | no | `d92d243197dd` |
-| `list-outlook-contacts` | destructiveHint, openWorldHint, readOnlyHint | no | no | `6b8464db93dd` |
-| `list-plan-buckets` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `58a065ea492a` |
-| `list-plan-tasks` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8d0875559606` |
-| `list-planner-task-messages` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1ef564c17940` |
-| `list-planner-tasks` | destructiveHint, openWorldHint, readOnlyHint | no | no | `7470820b88a7` |
-| `list-specific-calendar-events` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1232ddc298b4` |
-| `list-subscriptions` | destructiveHint, openWorldHint, readOnlyHint | no | no | `91580557dc80` |
-| `list-supported-languages` | destructiveHint, openWorldHint, readOnlyHint | no | no | `c3ef51d80700` |
-| `list-supported-time-zones` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e3948de38012` |
-| `list-todo-checklist-items` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `51c186ff7c7e` |
-| `list-todo-linked-resources` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `dd68b9e833ab` |
-| `list-todo-task-lists` | destructiveHint, openWorldHint, readOnlyHint | no | no | `94e1314c9374` |
-| `list-todo-task-lists-delta` | destructiveHint, openWorldHint, readOnlyHint | no | no | `1bbfec96e601` |
-| `list-todo-tasks` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `cbddd65edf59` |
-| `login` | openWorldHint, readOnlyHint | no | yes | `81e9e827b80b` |
-| `logout` | openWorldHint, readOnlyHint | no | no | `7e10b9a6b958` |
-| `merge-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ffe42846a064` |
-| `move-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `57e28066ce13` |
-| `move-rename-onedrive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e1e59c42038b` |
-| `parse-teams-url` | openWorldHint, readOnlyHint | yes | yes | `96e64fabbe8f` |
-| `read-mail-text` | openWorldHint, readOnlyHint | no | yes | `e71380b5181e` |
-| `reauthorize-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a1c6630b2056` |
-| `remove-account` | openWorldHint, readOnlyHint | yes | yes | `28531f2a566e` |
-| `reply-all-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0f5601e259cb` |
-| `reply-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e197f3a86efe` |
-| `search-onedrive-files` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `46e21c1c9b34` |
-| `select-account` | openWorldHint, readOnlyHint | yes | yes | `bd18d1740b74` |
-| `send-draft-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2847b473a8b4` |
-| `send-mail` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `851af3665788` |
-| `share-drive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5b1ab01f71cb` |
-| `snooze-calendar-event-reminder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f69cf07fd107` |
-| `sort-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `52a0f9f66140` |
-| `tentatively-accept-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ee5b0046248a` |
-| `unmerge-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f61e503285d9` |
-| `update-calendar` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e753ab68b866` |
-| `update-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `42b369d43202` |
-| `update-contact-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a58ad8e627fc` |
-| `update-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `22bbb7e4cfd6` |
-| `update-excel-table-row` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4fcc55f22822` |
-| `update-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d0ad1870f7da` |
-| `update-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1e90a533ab57` |
-| `update-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3eace002118e` |
-| `update-mail-rule` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `327e1a822c5c` |
-| `update-mailbox-settings` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d29e2d1c685d` |
-| `update-my-calendar-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ac6fd9fd1a5f` |
-| `update-onenote-page-content` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6cc00e4d74c1` |
-| `update-outlook-contact` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ecb4a0edaa87` |
-| `update-planner-bucket` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5fa733ebe954` |
-| `update-planner-plan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `85f3e52b1eef` |
-| `update-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3fbc9a3eac8a` |
-| `update-planner-task-details` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5a7517247846` |
-| `update-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `af802f89bfd4` |
-| `update-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2c3e50445a94` |
-| `update-todo-checklist-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `534246f5a500` |
-| `update-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e00a5c23f7b1` |
-| `update-todo-task-list` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `10a23f5fa3a4` |
-| `upload-file-content` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0e2362f06ff5` |
-| `upload-my-profile-photo` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `24ee60948f5a` |
-| `verify-login` | openWorldHint, readOnlyHint | no | no | `73b629704760` |
+| `accept-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f71df80ffc9e` |
+| `add-calendar-event-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `667ab7b6a9f1` |
+| `add-excel-table-rows` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ae3038d700e4` |
+| `add-mail-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4a21353f3298` |
+| `cancel-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `510c8908ceaa` |
+| `clear-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d3e4696eea56` |
+| `copy-drive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `fb73a28c708e` |
+| `copy-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `460c16d39269` |
+| `create-calendar` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `080b929f37ad` |
+| `create-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1af2ef23a73e` |
+| `create-calendar-event-attachment-upload-session` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2ec017608b46` |
+| `create-contact-child-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `311473753533` |
+| `create-contact-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `44eb21e97c0f` |
+| `create-contact-in-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4efe3dd787c5` |
+| `create-draft-email` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `10ac0ac95d80` |
+| `create-drive-item-preview` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8a7e6d05af73` |
+| `create-drive-item-share-link` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `35fefae2e0f7` |
+| `create-excel-chart` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e1c9e632dc05` |
+| `create-excel-table` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `91b22346ff33` |
+| `create-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6519e14e85a4` |
+| `create-forward-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2e90ff29fd51` |
+| `create-mail-attachment-upload-session` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4a9aa431a8b6` |
+| `create-mail-child-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e41f8ebcac41` |
+| `create-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4deac755d929` |
+| `create-mail-rule` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e1beb4db3b20` |
+| `create-my-calendar-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5cefb64fd46c` |
+| `create-onedrive-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `747a94eb60f6` |
+| `create-onenote-notebook` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7e05455eb03c` |
+| `create-onenote-page` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `394f09a6cdab` |
+| `create-onenote-section` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ff8fa8cb46c5` |
+| `create-onenote-section-page` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ad9e495de35e` |
+| `create-outlook-category` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e7dc5c1b2d3f` |
+| `create-outlook-contact` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b3fec1edb1cb` |
+| `create-planner-bucket` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `955bdba614c2` |
+| `create-planner-plan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9f34aa8f2d18` |
+| `create-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5b6132b7e097` |
+| `create-planner-task-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e5f1b0118e85` |
+| `create-reply-all-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `be7d5aae071e` |
+| `create-reply-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7763de68f4aa` |
+| `create-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `efac87cd3164` |
+| `create-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d30266fde616` |
+| `create-todo-checklist-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4325ef1fbe27` |
+| `create-todo-linked-resource` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `865ce902d960` |
+| `create-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9156da500660` |
+| `create-todo-task-list` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8c38e64da01f` |
+| `create-upload-session` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e377fe75aac0` |
+| `decline-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f5e12a6cfc84` |
+| `delete-calendar` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1181deec6d2d` |
+| `delete-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `25922903c407` |
+| `delete-contact-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `efcaf801140d` |
+| `delete-drive-item-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d70872baa138` |
+| `delete-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d3f936765bc1` |
+| `delete-excel-table-row` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3d10f6b2941e` |
+| `delete-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `53f71904382f` |
+| `delete-mail-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2a57eafc16d3` |
+| `delete-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `da15ab37d7d9` |
+| `delete-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `14ec1e535653` |
+| `delete-mail-message-skip-deleted-items` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a98ce89ad70f` |
+| `delete-mail-rule` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `53549c9a743c` |
+| `delete-my-calendar-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `bb0c24d36cd2` |
+| `delete-onedrive-file` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `090cea32575a` |
+| `delete-onenote-page` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b8a0c11b75dc` |
+| `delete-outlook-contact` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `dd404105d075` |
+| `delete-planner-bucket` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0e296a42cf2a` |
+| `delete-planner-task-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `13e66b91be7d` |
+| `delete-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `97f18bed9bf4` |
+| `delete-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `06632bb96cb3` |
+| `delete-todo-checklist-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9602a88c90c6` |
+| `delete-todo-linked-resource` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c2cb50b28090` |
+| `delete-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `97a029b83f76` |
+| `delete-todo-task-list` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `aaf078aae1a3` |
+| `dismiss-calendar-event-reminder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d766efe35b46` |
+| `download-bytes` | openWorldHint, readOnlyHint | yes | yes | `ea6b20de2698` |
+| `download-bytes-to-file` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `7668df812567` |
+| `format-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `85a9962116be` |
+| `format-excel-range-border` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1d670040bb9e` |
+| `format-excel-range-fill` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a31d195eb452` |
+| `format-excel-range-font` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `18432db35e68` |
+| `forward-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8458d44e4f61` |
+| `forward-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `eb44c20081c2` |
+| `get-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `cfe3960d2c24` |
+| `get-calendar-view` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `be21392a80ab` |
+| `get-current-user` | destructiveHint, openWorldHint, readOnlyHint | no | no | `071748d64750` |
+| `get-download-url` | openWorldHint, readOnlyHint | no | yes | `72aed00d72a5` |
+| `get-drive-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `91ea9b603f0f` |
+| `get-drive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8aafe32f8249` |
+| `get-drive-root-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f33eb4c291b5` |
+| `get-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `854e237fb7d0` |
+| `get-excel-range-format` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `72b037bbc2f3` |
+| `get-excel-table` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3e78929d6276` |
+| `get-excel-used-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c199d8b59706` |
+| `get-mail-attachment-content` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6ee143ec9b07` |
+| `get-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b5c91f4c7771` |
+| `get-mail-message-mime` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `34ceba0adfdf` |
+| `get-mail-tips` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e1a46d8e335b` |
+| `get-mailbox-settings` | destructiveHint, openWorldHint, readOnlyHint | no | no | `b962c9987e9e` |
+| `get-my-profile` | destructiveHint, openWorldHint, readOnlyHint | no | no | `ea68cca1f86a` |
+| `get-onenote-page-content` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `25d1f714a8a6` |
+| `get-outlook-contact` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `95e8a2fec393` |
+| `get-planner-bucket` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6718fc2da07d` |
+| `get-planner-plan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f350a4f6eaa3` |
+| `get-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `797af97bff89` |
+| `get-planner-task-details` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `af7ac8f9a96a` |
+| `get-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b5bc7af3a865` |
+| `get-specific-calendar-view` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3454f1daadc7` |
+| `get-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d554613810ad` |
+| `get-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2805750baffb` |
+| `get-upload-url` | openWorldHint, readOnlyHint | no | yes | `e6aed51397c8` |
+| `graph-batch` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d0e79a8f5f63` |
+| `insert-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `86f18ed18ad4` |
+| `list-accounts` | openWorldHint, readOnlyHint | no | no | `0501fa538d19` |
+| `list-all-onenote-sections` | destructiveHint, openWorldHint, readOnlyHint | no | no | `7b61d9334104` |
+| `list-calendar-event-instances` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `52ec3dc16dea` |
+| `list-calendar-events` | destructiveHint, openWorldHint, readOnlyHint | no | no | `2c129a3865c1` |
+| `list-calendar-events-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a8731f07a7de` |
+| `list-calendar-view-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0e33cfa1eabc` |
+| `list-calendars` | destructiveHint, openWorldHint, readOnlyHint | no | no | `5c27d43c2404` |
+| `list-contact-folder-child-folders` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `bb2d1ae43bbc` |
+| `list-contact-folder-contacts` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e17de90ba97a` |
+| `list-contact-folders` | destructiveHint, openWorldHint, readOnlyHint | no | no | `61aaaa1d320d` |
+| `list-drive-item-permissions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2f46f36d49c0` |
+| `list-drive-item-thumbnails` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `80e9111951f7` |
+| `list-drive-item-versions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `435b4bed9a28` |
+| `list-drives` | destructiveHint, openWorldHint, readOnlyHint | no | no | `eb4381b8f437` |
+| `list-excel-table-rows` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1629aeb628af` |
+| `list-excel-tables` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4e153f3fd875` |
+| `list-excel-worksheets` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `73d7c34f5cfb` |
+| `list-focused-inbox-overrides` | destructiveHint, openWorldHint, readOnlyHint | no | no | `46e0a45fece8` |
+| `list-folder-files` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `71c835bfeb84` |
+| `list-group-planner-plans` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `00b1cf055bbe` |
+| `list-mail-attachments` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f8a8bf05f017` |
+| `list-mail-child-folders` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c03383c79f49` |
+| `list-mail-folder-messages` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `95e3c7a46b59` |
+| `list-mail-folder-messages-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `eb31c169d801` |
+| `list-mail-folders` | destructiveHint, openWorldHint, readOnlyHint | no | no | `37bd82eb89d6` |
+| `list-mail-messages` | destructiveHint, openWorldHint, readOnlyHint | no | no | `01915229331d` |
+| `list-mail-rules` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8ac3ccedff87` |
+| `list-my-calendar-permissions` | destructiveHint, openWorldHint, readOnlyHint | no | no | `337332d624e6` |
+| `list-onenote-notebook-sections` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4acf33922afa` |
+| `list-onenote-notebooks` | destructiveHint, openWorldHint, readOnlyHint | no | no | `3c6994c0330b` |
+| `list-onenote-pages` | destructiveHint, openWorldHint, readOnlyHint | no | no | `c1fcd38b911d` |
+| `list-onenote-section-groups` | destructiveHint, openWorldHint, readOnlyHint | no | no | `5f4e5f9fe20e` |
+| `list-onenote-section-pages` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `23f13bd6aa37` |
+| `list-outlook-categories` | destructiveHint, openWorldHint, readOnlyHint | no | no | `af0c8c19e172` |
+| `list-outlook-contacts` | destructiveHint, openWorldHint, readOnlyHint | no | no | `33a19f317356` |
+| `list-plan-buckets` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7d2b7cd9f9e3` |
+| `list-plan-tasks` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `44b9536844da` |
+| `list-planner-task-messages` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f87af6ba98c7` |
+| `list-planner-tasks` | destructiveHint, openWorldHint, readOnlyHint | no | no | `828af3d26401` |
+| `list-specific-calendar-events` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9a5d64babad9` |
+| `list-subscriptions` | destructiveHint, openWorldHint, readOnlyHint | no | no | `2fa704dba426` |
+| `list-supported-languages` | destructiveHint, openWorldHint, readOnlyHint | no | no | `cd9fda573849` |
+| `list-supported-time-zones` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2465b95097ac` |
+| `list-todo-checklist-items` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4a3926510873` |
+| `list-todo-linked-resources` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b187f46e4b49` |
+| `list-todo-task-lists` | destructiveHint, openWorldHint, readOnlyHint | no | no | `7b8165e0815c` |
+| `list-todo-task-lists-delta` | destructiveHint, openWorldHint, readOnlyHint | no | no | `968c2ac92cc2` |
+| `list-todo-tasks` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `cb7c16c68d37` |
+| `login` | openWorldHint, readOnlyHint | no | yes | `5bb7b0d3264f` |
+| `logout` | openWorldHint, readOnlyHint | no | no | `bcc2a2d3bbe6` |
+| `merge-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `25b2900f871a` |
+| `move-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c90675ba164c` |
+| `move-rename-onedrive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6a98f361fffe` |
+| `parse-teams-url` | openWorldHint, readOnlyHint | yes | yes | `76a22870e278` |
+| `read-mail-text` | openWorldHint, readOnlyHint | no | yes | `db47fdaac3ad` |
+| `reauthorize-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `bb2ecbc5a68e` |
+| `remove-account` | openWorldHint, readOnlyHint | yes | yes | `63cbc7eccf53` |
+| `reply-all-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `aad8f2b84467` |
+| `reply-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9bbdcc865650` |
+| `search-onedrive-files` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `909dc3758fe8` |
+| `select-account` | openWorldHint, readOnlyHint | yes | yes | `7e8980efa5e4` |
+| `send-draft-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b63e07416231` |
+| `send-mail` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `917d2b362b2e` |
+| `share-drive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1f971703fed5` |
+| `snooze-calendar-event-reminder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1e55a8fd00fd` |
+| `sort-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `41d5d4747085` |
+| `tentatively-accept-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `55c8ba67abb7` |
+| `unmerge-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `584e97fc023a` |
+| `update-calendar` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4d8c643f36d1` |
+| `update-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `53678f71998c` |
+| `update-contact-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b891a97cc475` |
+| `update-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `fff198d853b2` |
+| `update-excel-table-row` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3d7c349ae65d` |
+| `update-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5d141947c05b` |
+| `update-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e591ee48b96a` |
+| `update-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0188fd55c787` |
+| `update-mail-rule` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2604cc1ad05c` |
+| `update-mailbox-settings` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d5c982057d7a` |
+| `update-my-calendar-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2cc5a9897b3f` |
+| `update-onenote-page-content` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ba7896eb1cc5` |
+| `update-outlook-contact` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f940b2f416b0` |
+| `update-planner-bucket` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e93384fb6667` |
+| `update-planner-plan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d1507054f148` |
+| `update-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8505affd7b9e` |
+| `update-planner-task-details` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `204cf634efed` |
+| `update-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `48f85fe9beeb` |
+| `update-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e7b17e368281` |
+| `update-todo-checklist-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `317cc322c462` |
+| `update-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3cd54a437f24` |
+| `update-todo-task-list` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4304e6791598` |
+| `upload-file-content` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6265fd0fe0e2` |
+| `upload-my-profile-photo` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `aa2dfcfb9ac6` |
+| `verify-login` | openWorldHint, readOnlyHint | no | no | `54f8f9f22b94` |
 
 
 
@@ -357,5 +357,212 @@
 | week 2026-48 | `0.185.0` → `0.190.5` | `update-contact-folder` | input_schema_changed (schema_other) | property 'confirm': type changed; property 'excludeResponse': type changed; property 'includeHeaders': type changed |
 | week 2026-48 | `0.185.0` → `0.190.5` | `update-mail-folder` | input_schema_changed (schema_other) | property 'confirm': type changed; property 'excludeResponse': type changed; property 'includeHeaders': type changed |
 | week 2026-48 | `0.185.0` → `0.190.5` | `update-planner-plan` | input_schema_changed (schema_other) | property 'confirm': type changed; property 'excludeResponse': type changed; property 'includeHeaders': type changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `accept-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `add-calendar-event-attachment` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `add-excel-table-rows` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `add-mail-attachment` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `cancel-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `clear-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `copy-drive-item` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `copy-mail-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-calendar` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-calendar-event-attachment-upload-session` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-contact-child-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-contact-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-contact-in-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-draft-email` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-drive-item-preview` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-drive-item-share-link` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-excel-chart` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-excel-table` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-focused-inbox-override` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-forward-draft` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-mail-attachment-upload-session` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-mail-child-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-mail-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-mail-rule` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-my-calendar-permission` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-onedrive-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-onenote-notebook` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-onenote-page` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-onenote-section` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-onenote-section-page` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-outlook-category` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-outlook-contact` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-planner-bucket` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-planner-plan` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-planner-task` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-planner-task-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-reply-all-draft` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-reply-draft` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-specific-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-subscription` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-todo-checklist-item` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-todo-linked-resource` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-todo-task` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-todo-task-list` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-upload-session` | description_changed | length 499 -&gt; 723 |
+| week 2026-49 | `0.190.5` → `0.195.0` | `create-upload-session` | input_schema_changed (schema_widened) | property 'If-Match' added (optional) |
+| week 2026-49 | `0.190.5` → `0.195.0` | `decline-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-calendar` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-contact-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-drive-item-permission` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-excel-table-row` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-focused-inbox-override` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-mail-attachment` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-mail-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-mail-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-mail-message-skip-deleted-items` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-mail-rule` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-my-calendar-permission` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-onedrive-file` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-onenote-page` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-outlook-contact` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-planner-bucket` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-planner-task-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-specific-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-subscription` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-todo-checklist-item` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-todo-linked-resource` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-todo-task` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `delete-todo-task-list` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `dismiss-calendar-event-reminder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `download-bytes` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `download-bytes-to-file` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `format-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `format-excel-range-border` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `format-excel-range-fill` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `format-excel-range-font` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `forward-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `forward-mail-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-calendar-view` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-current-user` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-download-url` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-drive-delta` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-drive-item` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-drive-root-item` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-excel-range-format` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-excel-table` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-excel-used-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-mail-attachment-content` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-mail-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-mail-message-mime` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-mail-tips` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-mailbox-settings` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-my-profile` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-onenote-page-content` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-outlook-contact` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-planner-bucket` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-planner-plan` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-planner-task` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-planner-task-details` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-specific-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-specific-calendar-view` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-subscription` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-todo-task` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `get-upload-url` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `graph-batch` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `insert-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-accounts` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-all-onenote-sections` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-calendar-event-instances` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-calendar-events` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-calendar-events-delta` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-calendar-view-delta` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-calendars` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-contact-folder-child-folders` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-contact-folder-contacts` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-contact-folders` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-drive-item-permissions` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-drive-item-thumbnails` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-drive-item-versions` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-drives` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-excel-table-rows` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-excel-tables` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-excel-worksheets` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-focused-inbox-overrides` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-folder-files` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-group-planner-plans` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-mail-attachments` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-mail-child-folders` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-mail-folder-messages` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-mail-folder-messages-delta` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-mail-folders` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-mail-messages` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-mail-rules` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-my-calendar-permissions` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-onenote-notebook-sections` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-onenote-notebooks` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-onenote-pages` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-onenote-section-groups` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-onenote-section-pages` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-outlook-categories` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-outlook-contacts` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-plan-buckets` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-plan-tasks` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-planner-task-messages` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-planner-tasks` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-specific-calendar-events` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-subscriptions` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-supported-languages` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-supported-time-zones` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-todo-checklist-items` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-todo-linked-resources` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-todo-task-lists` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-todo-task-lists-delta` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `list-todo-tasks` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `login` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `logout` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `merge-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `move-mail-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `move-rename-onedrive-item` | description_changed | length 207 -&gt; 380 |
+| week 2026-49 | `0.190.5` → `0.195.0` | `move-rename-onedrive-item` | input_schema_changed (schema_widened) | property 'If-Match' added (optional) |
+| week 2026-49 | `0.190.5` → `0.195.0` | `parse-teams-url` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `read-mail-text` | description_changed | length 1219 -&gt; 1419 |
+| week 2026-49 | `0.190.5` → `0.195.0` | `read-mail-text` | input_schema_changed (schema_other) | property 'filter' changed (annotations/descriptions) |
+| week 2026-49 | `0.190.5` → `0.195.0` | `reauthorize-subscription` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `remove-account` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `reply-all-mail-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `reply-mail-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `search-onedrive-files` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `select-account` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `send-draft-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `send-mail` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `share-drive-item` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `snooze-calendar-event-reminder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `sort-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `tentatively-accept-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `unmerge-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-calendar` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-contact-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-excel-range` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-excel-table-row` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-focused-inbox-override` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-mail-folder` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-mail-message` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-mail-rule` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-mailbox-settings` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-my-calendar-permission` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-onenote-page-content` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-outlook-contact` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-planner-bucket` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-planner-plan` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-planner-task` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-planner-task-details` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-specific-calendar-event` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-subscription` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-todo-checklist-item` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-todo-task` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `update-todo-task-list` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `upload-file-content` | description_changed | length 473 -&gt; 704 |
+| week 2026-49 | `0.190.5` → `0.195.0` | `upload-file-content` | input_schema_changed (schema_widened) | property 'If-Match' added (optional) |
+| week 2026-49 | `0.190.5` → `0.195.0` | `upload-my-profile-photo` | other_changed | title or other top-level field changed |
+| week 2026-49 | `0.190.5` → `0.195.0` | `verify-login` | other_changed | title or other top-level field changed |
 
 

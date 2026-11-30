@@ -2,16 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.83.2` |
-| Status | requires_configuration |
-| Weekly downloads | 38505 |
-| Protocol version | — |
+| Latest observed version | `0.85.2` |
+| Status | ok |
+| Weekly downloads | 13739 |
+| Protocol version | 2025-11-25 |
 | Registry entry | dev.endform/mcp |
-| Surface hash | `—` |
+| Surface hash | `sha256:42b657a27ad54fec` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
-    - The server did not start without configuration. Consider advertising tool definitions even when credentials are missing, so clients can inspect them before configuring.
+    - Consider `additionalProperties: false` on the input schema of 7 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -24,16 +24,26 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 18 |
+| `releases_last_90d` | 20 |
 | `median_days_between_releases` | 1.0 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
 
 
-## Tools (0)
+## Tools (7)
 
-No tools observed (server error -32603: No Endform credentials found. Run 'endform login', then reconnect the Endform MCP server, or set ENDFORM_API_KEY.).
+| Tool | Annotations | Required declared | additionalProperties false | Tool hash |
+|---|---|---|---|---|
+| `live_test_run` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6218ac079cfc` |
+| `live_test_start` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3c01be25eef8` |
+| `live_test_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e85b2a47b273` |
+| `live_test_stop` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `8ac62d87fe8b` |
+| `suite_run_start` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `02504f1c5475` |
+| `suite_run_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6489a8dcece4` |
+| `suite_run_stop` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c35997797003` |
+
+
 
 ## Change history
 

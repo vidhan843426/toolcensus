@@ -2,16 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.13.0` |
+| Latest observed version | `1.13.1` |
 | Status | ok |
-| Weekly downloads | 43622 |
+| Weekly downloads | 42717 |
 | Protocol version | 2025-11-25 |
-| Registry entry | not listed |
+| Registry entry | io.draw/mcp |
 | Surface hash | `sha256:87b99f54fb3710fa` |
 
 !!! tip "Improvement hints"
     - Consider whether the install-time script(s) (postinstall) are necessary; many users install with `--ignore-scripts`.
-    - Consider listing the server in the official MCP Registry.
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 8 of 8 tools.
     - Consider `additionalProperties: false` on the input schema of 8 tool(s) so unexpected arguments are rejected.
 
@@ -26,10 +25,10 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 2 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 12 |
-| `median_days_between_releases` | 3.94 |
+| `releases_last_90d` | 13 |
+| `median_days_between_releases` | 4.02 |
 | `repo_linked` | True |
-| `registry_listed` | False |
+| `registry_listed` | True |
 
 
 
