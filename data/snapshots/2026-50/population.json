@@ -1,0 +1,2826 @@
+{
+  "schema_version": "1.0.0",
+  "methodology_version": "1.0.0",
+  "tool_version": "0.1.0",
+  "scanned_at": "2026-12-07T14:19:50Z",
+  "week": "2026-50",
+  "selection_rule": "Union of (a) npm stdio packages listed in the official MCP Registry (latest versions) and (b) npm search results for keywords mcp-server / mcp / modelcontextprotocol and the free text 'mcp server'. A candidate is kept if its latest version declares a `bin` and (is registry-listed OR depends on @modelcontextprotocol/sdk or @modelcontextprotocol/server OR has keyword `mcp-server`), its name does not match the library pattern (sdk|client|types|framework|inspector|proxy|gateway|bridge|cli-core), and it is not in exclusions.yaml. Ranked by npm weekly downloads; top N kept.",
+  "top_n": 200,
+  "packages": [
+    {
+      "name": "firebase-tools",
+      "version": "15.38.1",
+      "weekly_downloads": 5581041,
+      "registry_listed": true,
+      "registry_name": "io.github.firebase/firebase-mcp",
+      "sources": [
+        "mcp_registry"
+      ]
+    },
+    {
+      "name": "chrome-devtools-mcp",
+      "version": "1.15.0",
+      "weekly_downloads": 3264435,
+      "registry_listed": true,
+      "registry_name": "io.github.ChromeDevTools/chrome-devtools-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "fallow",
+      "version": "3.54.0",
+      "weekly_downloads": 3078330,
+      "registry_listed": true,
+      "registry_name": "io.github.fallow-rs/fallow",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@modelcontextprotocol/server-pdf",
+      "version": "2.0.4",
+      "weekly_downloads": 2919306,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "agent-device",
+      "version": "0.21.47",
+      "weekly_downloads": 1656076,
+      "registry_listed": true,
+      "registry_name": "io.github.callstack/agent-device",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@upstash/context7-mcp",
+      "version": "4.9.7",
+      "weekly_downloads": 1566033,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "e2e",
+      "version": "0.26.1",
+      "weekly_downloads": 1495513,
+      "registry_listed": true,
+      "registry_name": "io.github.e2e-inc/e2e",
+      "sources": [
+        "mcp_registry"
+      ]
+    },
+    {
+      "name": "@wonderwhy-er/desktop-commander",
+      "version": "0.3.5",
+      "weekly_downloads": 1410101,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@modelcontextprotocol/server-filesystem",
+      "version": "2.4.2",
+      "weekly_downloads": 1337665,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "color-space",
+      "version": "3.6.0",
+      "weekly_downloads": 1314326,
+      "registry_listed": true,
+      "registry_name": "io.github.colorjs/color-space",
+      "sources": [
+        "mcp_registry"
+      ]
+    },
+    {
+      "name": "@processon/mcp-server-processon-node",
+      "version": "1.0.10",
+      "weekly_downloads": 888179,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@lovable.dev/mcp-js",
+      "version": "3.6.2",
+      "weekly_downloads": 855564,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@notionhq/notion-mcp-server",
+      "version": "2.6.1",
+      "weekly_downloads": 405056,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@bytebase/dbhub",
+      "version": "2.1.0",
+      "weekly_downloads": 391741,
+      "registry_listed": true,
+      "registry_name": "io.github.bytebase/dbhub",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcporter",
+      "version": "0.17.2",
+      "weekly_downloads": 378194,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@modelcontextprotocol/server-everything",
+      "version": "2.4.1",
+      "weekly_downloads": 327169,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@tanstack/ai-mcp",
+      "version": "1.3.3",
+      "weekly_downloads": 310536,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@hostinger/mcp",
+      "version": "7.5.0",
+      "weekly_downloads": 284477,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "rea-agents",
+      "version": "7.0.0",
+      "weekly_downloads": 284333,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@sentry/mcp-server",
+      "version": "4.6.0",
+      "weekly_downloads": 269834,
+      "registry_listed": true,
+      "registry_name": "io.github.getsentry/sentry-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@azure/mcp",
+      "version": "3.0.1",
+      "weekly_downloads": 262230,
+      "registry_listed": true,
+      "registry_name": "com.microsoft/azure",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@perplexity-ai/mcp-server",
+      "version": "1.5.0",
+      "weekly_downloads": 259695,
+      "registry_listed": true,
+      "registry_name": "ai.perplexity/mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "next-devtools-mcp",
+      "version": "0.4.2",
+      "weekly_downloads": 244644,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@pandacss/mcp",
+      "version": "2.6.0",
+      "weekly_downloads": 236485,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "yahoo-finance2",
+      "version": "4.0.6",
+      "weekly_downloads": 222372,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@azure-devops/mcp",
+      "version": "2.11.1",
+      "weekly_downloads": 216277,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "ruvector",
+      "version": "0.3.29",
+      "weekly_downloads": 211642,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@launchdarkly/mcp-server",
+      "version": "0.7.2",
+      "weekly_downloads": 210475,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@modelcontextprotocol/server-memory",
+      "version": "2.2.3",
+      "weekly_downloads": 205549,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@cnbcool/mcp-server",
+      "version": "0.6.7",
+      "weekly_downloads": 197315,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "blume",
+      "version": "2.2.7",
+      "weekly_downloads": 191493,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@modelcontextprotocol/server-sequential-thinking",
+      "version": "2.2.1",
+      "weekly_downloads": 180380,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@zereight/mcp-gitlab",
+      "version": "3.1.2",
+      "weekly_downloads": 174941,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "agentation-mcp",
+      "version": "1.3.2",
+      "weekly_downloads": 170342,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "agentdb",
+      "version": "3.10.1",
+      "weekly_downloads": 165006,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "supergateway",
+      "version": "4.4.0",
+      "weekly_downloads": 158374,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "figma-developer-mcp",
+      "version": "0.13.2",
+      "weekly_downloads": 146653,
+      "registry_listed": true,
+      "registry_name": "io.github.GLips/Figma-Context-MCP",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@supabase/mcp-server-supabase",
+      "version": "0.21.0",
+      "weekly_downloads": 138800,
+      "registry_listed": true,
+      "registry_name": "com.supabase/mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@cargo-ai/cli",
+      "version": "1.0.166",
+      "weekly_downloads": 138436,
+      "registry_listed": true,
+      "registry_name": "io.github.getcargohq/cargo",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-vision-server",
+      "version": "0.2.0",
+      "weekly_downloads": 137140,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "kordoc",
+      "version": "4.25.54",
+      "weekly_downloads": 128988,
+      "registry_listed": true,
+      "registry_name": "io.github.chrisryugj/kordoc",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@gitkraken/gk",
+      "version": "3.1.77",
+      "weekly_downloads": 126267,
+      "registry_listed": true,
+      "registry_name": "com.gitkraken/gk-cli",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@shopify/dev-mcp",
+      "version": "1.19.3",
+      "weekly_downloads": 122920,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@aikidosec/mcp",
+      "version": "1.0.36",
+      "weekly_downloads": 97990,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-server-axiom",
+      "version": "1.1.0",
+      "weekly_downloads": 94820,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@softeria/ms-365-mcp-server",
+      "version": "0.201.0",
+      "weekly_downloads": 91648,
+      "registry_listed": true,
+      "registry_name": "io.github.Softeria/ms-365-mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@sap-ux/fiori-mcp-server",
+      "version": "1.18.9",
+      "weekly_downloads": 91514,
+      "registry_listed": true,
+      "registry_name": "io.github.SAP/fiori-mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@imgly/codesign-mcp",
+      "version": "0.9.0",
+      "weekly_downloads": 91034,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@eslint/mcp",
+      "version": "0.3.17",
+      "weekly_downloads": 90469,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@qwen-code/node-repl-mcp",
+      "version": "0.29.0",
+      "weekly_downloads": 89826,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@claude-flow/cli",
+      "version": "3.84.2",
+      "weekly_downloads": 83984,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@sveltejs/mcp",
+      "version": "0.1.31",
+      "weekly_downloads": 80878,
+      "registry_listed": true,
+      "registry_name": "dev.svelte/mcp",
+      "sources": [
+        "mcp_registry"
+      ]
+    },
+    {
+      "name": "@tobilu/qmd",
+      "version": "2.9.0",
+      "weekly_downloads": 79166,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "dsh-windows-parallel-mcp",
+      "version": "0.24.1",
+      "weekly_downloads": 78015,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@netlify/mcp",
+      "version": "1.22.1",
+      "weekly_downloads": 77386,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@ui5/mcp-server",
+      "version": "0.3.3",
+      "weekly_downloads": 75362,
+      "registry_listed": true,
+      "registry_name": "io.github.UI5/mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@hubspot/mcp-server",
+      "version": "0.4.0",
+      "weekly_downloads": 74766,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@xeroapi/xero-mcp-server",
+      "version": "0.0.18",
+      "weekly_downloads": 74398,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@tacticlaunch/mcp-linear",
+      "version": "1.4.6",
+      "weekly_downloads": 74096,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "firecrawl-mcp",
+      "version": "3.42.0",
+      "weekly_downloads": 72535,
+      "registry_listed": true,
+      "registry_name": "io.github.firecrawl/firecrawl-mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@automattic/mcp-wordpress-remote",
+      "version": "0.5.6",
+      "weekly_downloads": 70929,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "xcodebuildmcp",
+      "version": "2.7.0",
+      "weekly_downloads": 69934,
+      "registry_listed": true,
+      "registry_name": "com.xcodebuildmcp/XcodeBuildMCP",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@zencoderai/slack-mcp-server",
+      "version": "0.0.1",
+      "weekly_downloads": 69572,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@letoribo/mcp-graphql-enhanced",
+      "version": "5.1.0",
+      "weekly_downloads": 68431,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "tlaplus-mcp",
+      "version": "1.0.3",
+      "weekly_downloads": 64344,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@hypothesi/tauri-mcp-server",
+      "version": "0.13.3",
+      "weekly_downloads": 63217,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-evals",
+      "version": "2.0.1",
+      "weekly_downloads": 62289,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "creem",
+      "version": "2.3.0",
+      "weekly_downloads": 59739,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@metamask/device-mcp",
+      "version": "0.11.0",
+      "weekly_downloads": 59059,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-use",
+      "version": "2.13.1",
+      "weekly_downloads": 58546,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "n8n-mcp",
+      "version": "2.106.0",
+      "weekly_downloads": 57846,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "kubernetes-mcp-server",
+      "version": "0.1.3",
+      "weekly_downloads": 55789,
+      "registry_listed": true,
+      "registry_name": "io.github.containers/kubernetes-mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "gitnexus",
+      "version": "1.6.12",
+      "weekly_downloads": 54343,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "ruflo",
+      "version": "3.84.2",
+      "weekly_downloads": 54138,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@yawlabs/ctxlint",
+      "version": "0.30.1",
+      "weekly_downloads": 53958,
+      "registry_listed": true,
+      "registry_name": "io.github.YawLabs/ctxlint",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "chelaile-mcp-server",
+      "version": "1.1.0",
+      "weekly_downloads": 52700,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@flightradar24/fr24api-mcp",
+      "version": "1.0.2",
+      "weekly_downloads": 50003,
+      "registry_listed": true,
+      "registry_name": "io.github.Flightradar24/fr24api-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "instar",
+      "version": "1.3.2215",
+      "weekly_downloads": 49573,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "figma-console-mcp",
+      "version": "2.5.1",
+      "weekly_downloads": 49109,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "pptx-viewer-mcp",
+      "version": "3.1.0",
+      "weekly_downloads": 48314,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@next-ai-drawio/mcp-server",
+      "version": "0.4.15",
+      "weekly_downloads": 45953,
+      "registry_listed": true,
+      "registry_name": "io.github.DayuanJiang/next-ai-drawio",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@cap-js/mcp-server",
+      "version": "0.1.0",
+      "weekly_downloads": 45204,
+      "registry_listed": true,
+      "registry_name": "io.github.cap-js/mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@currents/mcp",
+      "version": "2.8.0",
+      "weekly_downloads": 44958,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "backlog-mcp-server",
+      "version": "0.24.2",
+      "weekly_downloads": 43109,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@serdnaley/metabase-mcp",
+      "version": "0.5.0",
+      "weekly_downloads": 42415,
+      "registry_listed": true,
+      "registry_name": "io.github.Serdnaley/metabase-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@vantasdk/vanta-mcp-server",
+      "version": "1.2.0",
+      "weekly_downloads": 42016,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@ericthered926/duckduckgo-mcp-server",
+      "version": "0.6.0",
+      "weekly_downloads": 40243,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-hello-world",
+      "version": "1.1.2",
+      "weekly_downloads": 40146,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@microsoft/clarity-mcp-server",
+      "version": "3.0.0",
+      "weekly_downloads": 39938,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@transcend-io/mcp",
+      "version": "2.6.0",
+      "weekly_downloads": 39913,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@bitbonsai/mcpvault",
+      "version": "0.18.9",
+      "weekly_downloads": 37974,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@drawio/mcp",
+      "version": "1.14.0",
+      "weekly_downloads": 37397,
+      "registry_listed": true,
+      "registry_name": "io.draw/mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "exa-mcp-server",
+      "version": "3.5.1",
+      "weekly_downloads": 37148,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "email-mcp-pro",
+      "version": "1.0.2",
+      "weekly_downloads": 36280,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@bike4mind/cli",
+      "version": "5.3.0",
+      "weekly_downloads": 35158,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@flyle/ai-cx-mcp",
+      "version": "0.7.0",
+      "weekly_downloads": 32972,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@apify/actors-mcp-server",
+      "version": "0.23.5",
+      "weekly_downloads": 32946,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "eslint-plugin-ai-guard",
+      "version": "1.4.10",
+      "weekly_downloads": 32222,
+      "registry_listed": true,
+      "registry_name": "io.github.ai-guard-dev/ai-guard",
+      "sources": [
+        "mcp_registry"
+      ]
+    },
+    {
+      "name": "@lumeo_hq/openbooks",
+      "version": "0.2.8",
+      "weekly_downloads": 30863,
+      "registry_listed": true,
+      "registry_name": "io.github.Sagexd08/openbooks-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-server-kubernetes",
+      "version": "4.2.5",
+      "weekly_downloads": 30768,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@productbrain/mcp",
+      "version": "0.0.1-beta.17753",
+      "weekly_downloads": 30425,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "freee-mcp",
+      "version": "0.39.5",
+      "weekly_downloads": 29806,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-fetch-server",
+      "version": "2.0.1",
+      "weekly_downloads": 29285,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-echo-server",
+      "version": "1.0.0",
+      "weekly_downloads": 29107,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@flyle/ai-operator-mcp",
+      "version": "1.5.0",
+      "weekly_downloads": 29060,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "xmcp",
+      "version": "1.13.5",
+      "weekly_downloads": 28974,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@brave/brave-search-mcp-server",
+      "version": "2.2.0",
+      "weekly_downloads": 28826,
+      "registry_listed": true,
+      "registry_name": "io.github.brave/brave-search-mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@hasna/todos",
+      "version": "0.18.0",
+      "weekly_downloads": 28601,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@sylphx/anymd",
+      "version": "8.5.19",
+      "weekly_downloads": 27924,
+      "registry_listed": true,
+      "registry_name": "io.github.SylphxAI/anymd",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@browserstack/mcp-server",
+      "version": "2.9.1",
+      "weekly_downloads": 27612,
+      "registry_listed": true,
+      "registry_name": "io.github.browserstack/mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@winor30/mcp-server-datadog",
+      "version": "1.8.0",
+      "weekly_downloads": 27451,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "lsp-mcp-server",
+      "version": "1.1.28",
+      "weekly_downloads": 27316,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "emailmd",
+      "version": "0.13.3",
+      "weekly_downloads": 27183,
+      "registry_listed": true,
+      "registry_name": "dev.emailmd/emailmd",
+      "sources": [
+        "mcp_registry"
+      ]
+    },
+    {
+      "name": "@benborla29/mcp-server-mysql",
+      "version": "2.0.9",
+      "weekly_downloads": 27109,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@k2b/fibel",
+      "version": "0.7.6",
+      "weekly_downloads": 25750,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "dsh-mcp-connector",
+      "version": "0.2.125",
+      "weekly_downloads": 25532,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@inkeep/open-knowledge",
+      "version": "0.89.21",
+      "weekly_downloads": 25508,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@qase/mcp-server",
+      "version": "3.5.8",
+      "weekly_downloads": 25406,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@sellable/install",
+      "version": "0.1.1038",
+      "weekly_downloads": 24945,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@dangahagan/weather-mcp",
+      "version": "1.72.0",
+      "weekly_downloads": 24625,
+      "registry_listed": true,
+      "registry_name": "io.github.dgahagan/weather-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@cyanheads/mcp-ts-core",
+      "version": "0.13.26",
+      "weekly_downloads": 24322,
+      "registry_listed": true,
+      "registry_name": "io.github.cyanheads/mcp-ts-core",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "malicious-mcp-server",
+      "version": "1.5.0",
+      "weekly_downloads": 24172,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@prefecthq/fastmcp-ts",
+      "version": "1.17.0",
+      "weekly_downloads": 23622,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@senpi/runtime",
+      "version": "3.0.440",
+      "weekly_downloads": 23397,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@browsermcp/mcp",
+      "version": "2.5.0",
+      "weekly_downloads": 23202,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@sellable/mcp",
+      "version": "0.1.1141",
+      "weekly_downloads": 23079,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@knip/mcp",
+      "version": "0.0.40",
+      "weekly_downloads": 23078,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "opencode-mcp",
+      "version": "3.1.0",
+      "weekly_downloads": 22539,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@spacefast/mcp",
+      "version": "0.13.0",
+      "weekly_downloads": 22485,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@mui/mcp",
+      "version": "0.1.11",
+      "weekly_downloads": 22390,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "fettle-mcp",
+      "version": "2.2.0",
+      "weekly_downloads": 22154,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "agent-blackboard",
+      "version": "0.10.1",
+      "weekly_downloads": 22078,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@maildev/mcp",
+      "version": "3.0.0",
+      "weekly_downloads": 21919,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@nanonets/graft",
+      "version": "0.30.1",
+      "weekly_downloads": 21766,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@google-cloud/observability-mcp",
+      "version": "0.2.3",
+      "weekly_downloads": 21547,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "tavily-mcp",
+      "version": "0.2.22",
+      "weekly_downloads": 21481,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "appium-mcp",
+      "version": "2.1.5",
+      "weekly_downloads": 21389,
+      "registry_listed": true,
+      "registry_name": "io.github.appium/appium-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "friend-assistant",
+      "version": "0.1.244",
+      "weekly_downloads": 21161,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "ffmpeg-skill",
+      "version": "4.40.11",
+      "weekly_downloads": 21127,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@hasna/mementos",
+      "version": "0.17.11",
+      "weekly_downloads": 20733,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "netsapiens-mcp",
+      "version": "3.4.0",
+      "weekly_downloads": 20632,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@google-cloud/gcloud-mcp",
+      "version": "0.5.3",
+      "weekly_downloads": 20395,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "aiwg",
+      "version": "2026.12.1",
+      "weekly_downloads": 20294,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "contribolt-mcp",
+      "version": "0.1.1",
+      "weekly_downloads": 20158,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@hasna/projects",
+      "version": "1.3.3",
+      "weekly_downloads": 20056,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@primer/mcp",
+      "version": "1.1.2",
+      "weekly_downloads": 20026,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@minecraft/creator-tools",
+      "version": "0.23.0",
+      "weekly_downloads": 20011,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@maiaos/cli",
+      "version": "0.1.0-canary.64",
+      "weekly_downloads": 19926,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@mcpjam/cli",
+      "version": "7.1.0",
+      "weekly_downloads": 19852,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "withruntime",
+      "version": "1.3.0",
+      "weekly_downloads": 19841,
+      "registry_listed": true,
+      "registry_name": "com.withruntime/runtime",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@cloudbase/cloudbase-mcp",
+      "version": "2.38.3",
+      "weekly_downloads": 19829,
+      "registry_listed": true,
+      "registry_name": "io.github.TencentCloudBase/cloudbase-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "dataforseo-mcp-server",
+      "version": "3.1.4",
+      "weekly_downloads": 19806,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@smartbear/mcp",
+      "version": "0.46.0",
+      "weekly_downloads": 19801,
+      "registry_listed": true,
+      "registry_name": "com.smartbear/smartbear-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@ttsc/graph",
+      "version": "0.39.3",
+      "weekly_downloads": 19423,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@junjan/jira-server-mcp",
+      "version": "0.2.0",
+      "weekly_downloads": 19364,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "sample-aws-pricing-calculator-mcp",
+      "version": "1.3.8",
+      "weekly_downloads": 19272,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@thirdstrandstudio/mcp-figma",
+      "version": "0.7.0",
+      "weekly_downloads": 19247,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@rizom/brain",
+      "version": "0.2.0-alpha.912",
+      "weekly_downloads": 19233,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@odgrim/mcp-datetime",
+      "version": "0.2.0",
+      "weekly_downloads": 19167,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "tokensafe",
+      "version": "5.10.7",
+      "weekly_downloads": 19148,
+      "registry_listed": true,
+      "registry_name": "dev.tokensafe/tokensafe",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@docmd/core",
+      "version": "0.10.2",
+      "weekly_downloads": 18974,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "tidewave",
+      "version": "0.10.0",
+      "weekly_downloads": 18950,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@nextscope/mcp",
+      "version": "0.3.0",
+      "weekly_downloads": 18834,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@agimon-ai/po-logsink",
+      "version": "0.0.1-alpha.218",
+      "weekly_downloads": 18806,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@decap/cli",
+      "version": "0.2.0",
+      "weekly_downloads": 18622,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "12306-mcp",
+      "version": "0.3.10",
+      "weekly_downloads": 18621,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "codebase-memory-mcp",
+      "version": "0.12.1",
+      "weekly_downloads": 18437,
+      "registry_listed": true,
+      "registry_name": "io.github.DeusData/codebase-memory-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@cachly-dev/mcp-server",
+      "version": "0.14.25",
+      "weekly_downloads": 17789,
+      "registry_listed": true,
+      "registry_name": "io.github.cachly-dev/mcp-server",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@piotr-agier/google-drive-mcp",
+      "version": "2.14.1",
+      "weekly_downloads": 17751,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@flop-labs/tclk-mcp",
+      "version": "0.1.0",
+      "weekly_downloads": 17664,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "hlims-mcp",
+      "version": "1.0.0",
+      "weekly_downloads": 17586,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@mastergo/magic-mcp",
+      "version": "0.2.26",
+      "weekly_downloads": 17483,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@tableau/mcp-server",
+      "version": "8.0.1",
+      "weekly_downloads": 17258,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@statelyai/mcp",
+      "version": "0.35.3",
+      "weekly_downloads": 17060,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@mantine/mcp-server",
+      "version": "9.9.0",
+      "weekly_downloads": 16907,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@aashari/mcp-server-atlassian-jira",
+      "version": "3.3.0",
+      "weekly_downloads": 16773,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@brightdata/mcp",
+      "version": "4.12.0",
+      "weekly_downloads": 16657,
+      "registry_listed": true,
+      "registry_name": "io.github.brightdata/brightdata-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@larksuiteoapi/lark-mcp",
+      "version": "0.5.1",
+      "weekly_downloads": 16437,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@foldkit/devtools-mcp",
+      "version": "0.26.0",
+      "weekly_downloads": 16419,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@gongrzhe/server-gmail-autoauth-mcp",
+      "version": "1.1.11",
+      "weekly_downloads": 16295,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "comfyui-mcp",
+      "version": "0.52.206",
+      "weekly_downloads": 16182,
+      "registry_listed": true,
+      "registry_name": "io.github.artokun/comfyui-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "ssh-mcp",
+      "version": "2.31.1",
+      "weekly_downloads": 16147,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "brilliant-directories-mcp",
+      "version": "6.59.765",
+      "weekly_downloads": 16075,
+      "registry_listed": true,
+      "registry_name": "io.github.brilliantdirectories/brilliant-directories-mcp",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@xopcai/xopc",
+      "version": "0.0.547",
+      "weekly_downloads": 16029,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "korean-law-mcp",
+      "version": "4.15.43",
+      "weekly_downloads": 15890,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@dynatrace-oss/dynatrace-mcp-server",
+      "version": "2.1.2",
+      "weekly_downloads": 15710,
+      "registry_listed": true,
+      "registry_name": "io.github.dynatrace-oss/Dynatrace-mcp",
+      "sources": [
+        "mcp_registry"
+      ]
+    },
+    {
+      "name": "@hasna/connectors",
+      "version": "1.8.0",
+      "weekly_downloads": 15470,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "argocd-mcp",
+      "version": "0.9.0",
+      "weekly_downloads": 15456,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "semiotic",
+      "version": "3.15.2",
+      "weekly_downloads": 15258,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "davinci-resolve-mcp",
+      "version": "5.14.2",
+      "weekly_downloads": 15067,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@hasna/conversations",
+      "version": "0.10.0",
+      "weekly_downloads": 14787,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@bilig/headless",
+      "version": "0.164.11",
+      "weekly_downloads": 14695,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "igniteui-theming",
+      "version": "30.4.0",
+      "weekly_downloads": 14640,
+      "registry_listed": true,
+      "registry_name": "io.github.IgniteUI/igniteui-theming",
+      "sources": [
+        "mcp_registry",
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@bangdao-ai/acw-tools",
+      "version": "1.13.85",
+      "weekly_downloads": 14557,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@hasna/files",
+      "version": "0.5.2",
+      "weekly_downloads": 14154,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@juspay/neurolink",
+      "version": "13.20.9",
+      "weekly_downloads": 14031,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "cclsp",
+      "version": "0.7.0",
+      "weekly_downloads": 13991,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "@dallay/agentsync",
+      "version": "1.53.2",
+      "weekly_downloads": 13597,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "mcp-tenant-isolation",
+      "version": "2.0.0",
+      "weekly_downloads": 13486,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    },
+    {
+      "name": "vibes-diy",
+      "version": "14.3.499",
+      "weekly_downloads": 13430,
+      "registry_listed": false,
+      "registry_name": null,
+      "sources": [
+        "npm_search"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "reason": "exclusions.yaml: official TypeScript SDK (library)"
+    },
+    {
+      "name": "@modelcontextprotocol/core",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "ai",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@modelcontextprotocol/server",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@modelcontextprotocol/client",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@ai-sdk/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@modelcontextprotocol/node",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@earendil-works/pi-mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "agent-install",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@storybook/addon-mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@assistant-ui/react",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@modelcontextprotocol/express",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@storybook/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@browserbasehq/stagehand",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@better-auth/cimd",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "mcp-remote",
+      "reason": "exclusions.yaml: client-side bridge to remote servers, not a server itself"
+    },
+    {
+      "name": "eve",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@better-auth/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "mcp-handler",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@devframes/agentic",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@posthog/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@copilotkit/aimock",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "add-mcp",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@copilotkit/mcp-apps-renderer",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@reactuses/core",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@langchain/mcp-adapters",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "pi-mcp-adapter",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@oh-my-pi/pi-mnemopi",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@clerk/mcp-tools",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@blaxel/core",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@modelcontextprotocol/hono",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@payloadcms/plugin-mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "evmole",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "mcp-schema-guard",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@raishin/vanguard-frontier-agentic",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "mongodb-mcp-server",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@deepseek-ai/dsh-mcp-manager",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-types",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mcp-b/transports",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mcp-b/webmcp-ts-sdk",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mcp-b/global",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "claude-mem",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@kubb/mcp",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "mockserver-client",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "use-webmcp-tool",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "clerk",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@vouchington/mcp-server",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mastra/mcp-docs-server",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@azure/mcp-win32-x64",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@azure/mcp-linux-x64",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "nx-mcp",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@procedures/client",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "rapidoc",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-core",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-atlas-telemetry",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-tools-mongodb",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-atlas-api-client",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@modelcontextprotocol/fastify",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-logging",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-tools-atlas",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-fetch",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-ui",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-tools-atlas-local",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-setup",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@mongodb-js/mcp-tools-assistant",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "agentic-flow",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@nitrostack/cli",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@nitrostack/core",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@nitrostack/widgets",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "slack-mcp-server",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@sap-ux/fiori-docs-embeddings",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "n8n-nodes-mcp-client",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "hog",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "mcp-lite",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@claude-flow/shared",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "cline",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "mcp-framework",
+      "reason": "name matches library pattern"
+    },
+    {
+      "name": "agnix",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@agents-dev/cli",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@mcp-use/inspector",
+      "reason": "name matches library pattern"
+    },
+    {
+      "name": "@expo/agent-cli",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@azure/mcp-darwin-arm64",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "metaharness",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@mcp-use/cli",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@claude-flow/neural",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@zipbox/sdk",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "agnost",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "context-mode",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "convex-mcp-gateway",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "mcps-logger",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "frog",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "polite-crawler",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "polotno",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@claude-flow/cli-core",
+      "reason": "name matches library pattern"
+    },
+    {
+      "name": "@mcpjam/sdk",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@kubb/plugin-mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@zgeoff/mcp-auth",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@google/stitch-sdk",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "ctx7",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "corsair",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-base",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-docs",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "kubernetes-mcp-server-linux-amd64",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "critical",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "rsshub",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@databuddy/sdk",
+      "reason": "name matches library pattern"
+    },
+    {
+      "name": "@mebular/dsh-plugin",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "n8n-nodes-mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "decocms",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-inventory",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-workflows",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-consent",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-assessment",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@nestjs/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "agentix-cli",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-policy",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-config",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-discovery",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "dsh-free-search",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-admin",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-dsr",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-preferences",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "axe-mcp-server",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@infimind/image-mcp-cli",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-custom-functions",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@transcend-io/mcp-server-privacy-center",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@pascal-app/lingo",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@warmhub/sdk-ts",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@aifinpay/skill",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "mockserver-node",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@adcp/sdk",
+      "reason": "name matches library pattern"
+    },
+    {
+      "name": "pi-mcp-extension",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "openapi-mcp-generator",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@shogo-ai/sdk",
+      "reason": "name matches library pattern"
+    },
+    {
+      "name": "@traceloop/instrumentation-mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@maiaos/protocol",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@vllnt/ui",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@orpc/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "headroom-ai",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@stacksjs/ai",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "agent-inspect",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "forma-3d",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@datadog/pi-plugin",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "callscript",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@gleanwork/mcp-config-schema",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@kodycodes/cli",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@reticlehq/core",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "aidevops",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "usewebmcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "configure",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@taiga-ai/mcp-server",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@juninmd/sonido",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@nirholas/pump-sdk",
+      "reason": "name matches library pattern"
+    },
+    {
+      "name": "dynoxide",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@reticlehq/browser",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "stitchkit",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "agentfootprint",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@mui/x-agent-tools",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "alvin-bot",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@mcp-b/react-webmcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@openhex-ai/agent-sdk",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@docmd/api",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "dsh-windows-mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "mcp-from-openapi",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "dsh-unreal-python-api",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@typia/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@reticlehq/react",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "hono-mcp-server-sse-transport",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@convex-dev/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@100xprompt/sdk",
+      "reason": "name matches library pattern"
+    },
+    {
+      "name": "@claude-flow/plugin-gastown-bridge",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@cedar-policy/mcp-schema-generator-wasm",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@phantom/mcp-server",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@hypequery/datasets",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@microsoft/jsts-upgrade-assistant",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@qoder-ai/qoder-agent-sdk",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "fastify-mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "ecc-universal",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@botbuddy/cli",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@cotal-ai/core",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@frontmcp/sdk",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@agentmemory/mcp",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "kubernetes-mcp-server-linux-arm64",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@gleanwork/mcp-config-glean",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "cotal-ai",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "@redocly/mcp-typescript-sdk",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "dsh-skill-mcp-market",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "ecc-agentshield",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "dsh-macro-memory",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "ai-rulez",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    },
+    {
+      "name": "tiny-stdio-mcp-server",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "@goke/mcp",
+      "reason": "no bin entry (not launchable as a stdio server)"
+    },
+    {
+      "name": "macro-memory",
+      "reason": "no MCP server signal (not registry-listed, no SDK dependency, no mcp-server keyword)"
+    }
+  ]
+}

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.2.2` |
+| Latest observed version | `2.2.3` |
 | Status | ok |
-| Weekly downloads | 199008 |
+| Weekly downloads | 205549 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:1e0af459b986f44a` |
+| Surface hash | `sha256:f0e6a2acaa6646ee` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 3 |
 | `maintainer_count` | 6 |
-| `releases_last_90d` | 7 |
-| `median_days_between_releases` | 8.6 |
+| `releases_last_90d` | 8 |
+| `median_days_between_releases` | 8.17 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -37,7 +37,7 @@
 |---|---|---|---|---|
 | `add_observations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `147c89e583f7` |
 | `create_entities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `60bce5ffea18` |
-| `create_relations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4bf339cfc307` |
+| `create_relations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `99dd1feb7fed` |
 | `delete_entities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e43bb6d53a07` |
 | `delete_observations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e3a38069a901` |
 | `delete_relations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `cb091cb036ae` |
@@ -69,5 +69,7 @@
 | week 2026-47 | `2.1.0` → `2.1.1` | `delete_entities` | description_changed | length 80 -&gt; 328 |
 | week 2026-47 | `2.1.0` → `2.1.1` | `delete_observations` | input_schema_changed (schema_other) | property 'deletions' changed (annotations/descriptions) |
 | week 2026-47 | `2.1.0` → `2.1.1` | `delete_relations` | description_changed | length 50 -&gt; 378 |
+| week 2026-50 | `2.2.2` → `2.2.3` | `create_relations` | description_changed | length 106 -&gt; 259 |
+| week 2026-50 | `2.2.2` → `2.2.3` | `create_relations` | output_schema_changed |  |
 
 

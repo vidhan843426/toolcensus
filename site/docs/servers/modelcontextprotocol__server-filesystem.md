@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.4.1` |
+| Latest observed version | `2.4.2` |
 | Status | ok |
-| Weekly downloads | 1177031 |
+| Weekly downloads | 1337665 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:323c203d33aeea40` |
+| Surface hash | `sha256:b74fa86216afd5cb` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 6 |
-| `releases_last_90d` | 8 |
-| `median_days_between_releases` | 7.98 |
+| `releases_last_90d` | 9 |
+| `median_days_between_releases` | 7.97 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -39,7 +39,7 @@
 | `copy_file` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `9acfaef32ae2` |
 | `create_directory` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fd9b667e92be` |
 | `directory_tree` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `16c06e9c19fb` |
-| `edit_file` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `91a68ef5f096` |
+| `edit_file` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bd546fd069d2` |
 | `get_file_info` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0e61fbcad27f` |
 | `list_allowed_directories` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f3b56bff4ea4` |
 | `list_directory` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `9e3faf2d47e2` |
@@ -92,5 +92,6 @@
 | week 2026-47 | `2.2.0` → `2.3.0` | `read_text_file` | input_schema_changed (schema_other) | property 'path' changed (annotations/descriptions) |
 | week 2026-47 | `2.2.0` → `2.3.0` | `search_files` | input_schema_changed (schema_other) | property 'excludePatterns' changed (annotations/descriptions) |
 | week 2026-47 | `2.2.0` → `2.3.0` | `write_file` | input_schema_changed (schema_other) | property 'content' changed (annotations/descriptions) |
+| week 2026-50 | `2.4.1` → `2.4.2` | `edit_file` | input_schema_changed (schema_other) | property 'edits' changed (annotations/descriptions) |
 
 

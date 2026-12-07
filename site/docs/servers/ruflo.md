@@ -2,17 +2,17 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.80.12` |
+| Latest observed version | `3.84.2` |
 | Status | ok |
-| Weekly downloads | 73665 |
+| Weekly downloads | 54138 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:e9a513b66f9db28e` |
+| Surface hash | `sha256:85aab232e3fe620d` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 394 of 394 tools.
-    - Consider `additionalProperties: false` on the input schema of 357 tool(s) so unexpected arguments are rejected.
+    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 400 of 400 tools.
+    - Consider `additionalProperties: false` on the input schema of 361 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -25,14 +25,14 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 1 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 133 |
+| `releases_last_90d` | 137 |
 | `median_days_between_releases` | 0.09 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
 
 
-## Tools (394)
+## Tools (400)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
@@ -298,6 +298,12 @@
 | `performance_optimize` | — | no | no | `dae3ec52ff5e` |
 | `performance_profile` | — | no | no | `63edefd19268` |
 | `performance_report` | — | no | no | `08d6e9036900` |
+| `phone_daemon` | — | yes | no | `170202c9218a` |
+| `phone_devices` | — | no | no | `af551db72dc4` |
+| `phone_pair` | — | no | no | `caca6a988506` |
+| `phone_revoke` | — | yes | no | `5a7dbf66cae5` |
+| `phone_setup` | — | no | no | `be1c43f41275` |
+| `phone_status` | — | no | no | `d06e91b26aae` |
 | `policy_evaluate` | — | yes | no | `73b4732410f8` |
 | `policy_status` | — | no | no | `ccbf76606008` |
 | `progress_check` | — | no | no | `d3c4de10a552` |
@@ -440,5 +446,11 @@
 | week 2026-49 | `3.80.1` → `3.80.12` | `memory_export` | description_changed | length 307 -&gt; 314 |
 | week 2026-49 | `3.80.1` → `3.80.12` | `memory_export` | input_schema_changed (schema_widened) | property 'format': enum values added |
 | week 2026-49 | `3.80.1` → `3.80.12` | `task_create` | input_schema_changed (schema_widened) | property 'swarmId' added (optional) |
+| week 2026-50 | `3.80.12` → `3.84.2` | `phone_daemon` | tool_added |  |
+| week 2026-50 | `3.80.12` → `3.84.2` | `phone_devices` | tool_added |  |
+| week 2026-50 | `3.80.12` → `3.84.2` | `phone_pair` | tool_added |  |
+| week 2026-50 | `3.80.12` → `3.84.2` | `phone_revoke` | tool_added |  |
+| week 2026-50 | `3.80.12` → `3.84.2` | `phone_setup` | tool_added |  |
+| week 2026-50 | `3.80.12` → `3.84.2` | `phone_status` | tool_added |  |
 
 

@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `8.5.19` |
 | Status | ok |
-| Weekly downloads | 17182 |
+| Weekly downloads | 27924 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.SylphxAI/anymd |
 | Surface hash | `sha256:73d64d10f887d921` |

@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.30.0` |
+| Latest observed version | `0.30.1` |
 | Status | ok |
-| Weekly downloads | 36566 |
+| Weekly downloads | 53958 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.YawLabs/ctxlint |
 | Surface hash | `sha256:e259f94b5a101b42` |
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 20 |
-| `median_days_between_releases` | 0.64 |
+| `releases_last_90d` | 21 |
+| `median_days_between_releases` | 0.66 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.1.2` |
+| Latest observed version | `2.1.5` |
 | Status | ok |
-| Weekly downloads | 17237 |
+| Weekly downloads | 21389 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.appium/appium-mcp |
 | Surface hash | `sha256:1f23bbf8a0d50e31` |
@@ -21,7 +21,7 @@
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 5 |
 | `releases_last_90d` | 32 |
-| `median_days_between_releases` | 0.69 |
+| `median_days_between_releases` | 0.73 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

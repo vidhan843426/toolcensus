@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.21.44` |
+| Latest observed version | `0.21.47` |
 | Status | ok |
-| Weekly downloads | 1072339 |
+| Weekly downloads | 1656076 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.callstack/agent-device |
-| Surface hash | `sha256:f0d3e63323c39a42` |
+| Surface hash | `sha256:c4f3f452bccbd022` |
 
 
 
@@ -20,8 +20,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 103 |
-| `median_days_between_releases` | 0.71 |
+| `releases_last_90d` | 117 |
+| `median_days_between_releases` | 0.68 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -43,9 +43,9 @@
 | `batch` | destructiveHint, readOnlyHint | yes | yes | `87f3cd881d43` |
 | `boot` | destructiveHint, readOnlyHint | no | yes | `dea66d841d9f` |
 | `capabilities` | destructiveHint, readOnlyHint | no | yes | `8d75523d6c30` |
-| `click` | destructiveHint, readOnlyHint | no | yes | `1c8597aa5235` |
+| `click` | destructiveHint, readOnlyHint | no | yes | `72dac4369e12` |
 | `clipboard` | destructiveHint, readOnlyHint | yes | yes | `18e57c3d4d3a` |
-| `close` | destructiveHint, readOnlyHint | no | yes | `989b7308cd1c` |
+| `close` | destructiveHint, readOnlyHint | no | yes | `8466d04d15e8` |
 | `debug` | destructiveHint, readOnlyHint | yes | yes | `e118c9c44cd7` |
 | `devices` | destructiveHint, readOnlyHint | no | yes | `d718e31706fb` |
 | `diff` | destructiveHint, readOnlyHint | yes | yes | `a5027a60103f` |
@@ -55,7 +55,7 @@
 | `find` | destructiveHint, readOnlyHint | yes | yes | `a6a4ac841037` |
 | `focus` | destructiveHint, readOnlyHint | yes | yes | `e95ce644b334` |
 | `fold` | destructiveHint, readOnlyHint | no | yes | `b0e38f2e608e` |
-| `gesture` | destructiveHint, readOnlyHint | yes | yes | `add3ba0e118f` |
+| `gesture` | destructiveHint, readOnlyHint | yes | yes | `5173d51163a3` |
 | `get` | destructiveHint, readOnlyHint | yes | yes | `79004170ed69` |
 | `hardware-button` | destructiveHint, readOnlyHint | yes | yes | `8a923054b941` |
 | `help` | destructiveHint, readOnlyHint | no | yes | `88c7cd9d74ce` |
@@ -64,24 +64,24 @@
 | `install` | destructiveHint, readOnlyHint | yes | yes | `f019a875fee5` |
 | `install-from-source` | destructiveHint, readOnlyHint | yes | yes | `58dcc4dda40a` |
 | `is` | destructiveHint, readOnlyHint | yes | yes | `b36c3970f6f4` |
-| `keyboard` | destructiveHint, readOnlyHint | no | yes | `97f7c34129f7` |
-| `lock-screen` | destructiveHint, readOnlyHint | yes | yes | `7f60a4aa9e36` |
+| `keyboard` | destructiveHint, readOnlyHint | no | yes | `7fb800317925` |
+| `lock-screen` | destructiveHint, readOnlyHint | yes | yes | `fd6cafb6a2da` |
 | `logs` | destructiveHint, readOnlyHint | no | yes | `a9d40749a7f9` |
 | `longpress` | destructiveHint, readOnlyHint | no | yes | `e6c266e39468` |
 | `network` | destructiveHint, readOnlyHint | no | yes | `e8f3abc2abff` |
-| `open` | destructiveHint, readOnlyHint | no | yes | `b035d7b97fed` |
+| `open` | destructiveHint, readOnlyHint | no | yes | `78427512181c` |
 | `orientation` | destructiveHint, readOnlyHint | yes | yes | `34645a14b806` |
 | `perf` | destructiveHint, readOnlyHint | yes | yes | `cb665327e82c` |
-| `press` | destructiveHint, readOnlyHint | no | yes | `2151521fb253` |
+| `press` | destructiveHint, readOnlyHint | no | yes | `dec0bd4ec15b` |
 | `push` | destructiveHint, readOnlyHint | yes | yes | `6e1ef9255339` |
 | `react-native` | destructiveHint, readOnlyHint | yes | yes | `4fc21b8ab469` |
 | `record` | destructiveHint, readOnlyHint | yes | yes | `771caad2a17b` |
 | `reinstall` | destructiveHint, readOnlyHint | yes | yes | `54e05a74e808` |
 | `replay` | destructiveHint, readOnlyHint | yes | yes | `3d7bab66f10a` |
 | `screenshot` | destructiveHint, readOnlyHint | no | yes | `735e80eefee2` |
-| `scroll` | destructiveHint, readOnlyHint | yes | yes | `b289318b90ad` |
+| `scroll` | destructiveHint, readOnlyHint | yes | yes | `5cfdf0b84cba` |
 | `session` | destructiveHint, readOnlyHint | no | yes | `f2d456d297c5` |
-| `settings` | destructiveHint, readOnlyHint | yes | yes | `59c5b9be4b3f` |
+| `settings` | destructiveHint, readOnlyHint | yes | yes | `37ca0d63e8c8` |
 | `shake` | destructiveHint, readOnlyHint | no | yes | `e63d52b554b4` |
 | `shutdown` | destructiveHint, readOnlyHint | no | yes | `6b6a87af3d23` |
 | `snapshot` | destructiveHint, readOnlyHint | no | yes | `1fada285bec9` |
@@ -408,5 +408,17 @@
 | week 2026-49 | `0.21.42` → `0.21.44` | `settings` | input_schema_changed (schema_other) | property 'setting': enum values added; property 'app' changed (annotations/descriptions) |
 | week 2026-49 | `0.21.42` → `0.21.44` | `swipe` | description_changed | length 146 -&gt; 274 |
 | week 2026-49 | `0.21.42` → `0.21.44` | `swipe` | input_schema_changed (schema_widened) | property 'settle' added (optional); property 'settleQuietMs' added (optional); property 'timeoutMs' added (optional) |
+| week 2026-50 | `0.21.44` → `0.21.47` | `click` | input_schema_changed (schema_other) | property 'jitterPx': type changed |
+| week 2026-50 | `0.21.44` → `0.21.47` | `close` | description_changed | length 791 -&gt; 968 |
+| week 2026-50 | `0.21.44` → `0.21.47` | `gesture` | description_changed | length 550 -&gt; 667 |
+| week 2026-50 | `0.21.44` → `0.21.47` | `gesture` | input_schema_changed (schema_other) | property 'samples' added (optional); property 'kind': enum values added; property 'distance': type changed |
+| week 2026-50 | `0.21.44` → `0.21.47` | `keyboard` | description_changed | length 869 -&gt; 953 |
+| week 2026-50 | `0.21.44` → `0.21.47` | `lock-screen` | description_changed | length 1139 -&gt; 1539 |
+| week 2026-50 | `0.21.44` → `0.21.47` | `lock-screen` | input_schema_changed (schema_widened) | property 'action': enum values added |
+| week 2026-50 | `0.21.44` → `0.21.47` | `open` | input_schema_changed (schema_other) | property 'launchArgs' changed (annotations/descriptions) |
+| week 2026-50 | `0.21.44` → `0.21.47` | `press` | input_schema_changed (schema_other) | property 'jitterPx': type changed |
+| week 2026-50 | `0.21.44` → `0.21.47` | `scroll` | input_schema_changed (schema_other) | property 'pixels': type changed |
+| week 2026-50 | `0.21.44` → `0.21.47` | `settings` | description_changed | length 203 -&gt; 211 |
+| week 2026-50 | `0.21.44` → `0.21.47` | `settings` | input_schema_changed (schema_other) | property 'setting': enum values added; property 'app' changed (annotations/descriptions) |
 
 

@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.2.124` |
+| Latest observed version | `0.2.125` |
 | Status | install_failed |
-| Weekly downloads | 13218 |
+| Weekly downloads | 25532 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 3 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 93 |
-| `median_days_between_releases` | 0.44 |
+| `releases_last_90d` | 87 |
+| `median_days_between_releases` | 0.48 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -32,7 +32,7 @@
 
 ## Tools (0)
 
-No tools observed (ncorrect (and potentially broken) dependency resolution. npm error npm error npm error For a full report see: npm error /app/.npm-cache/_logs/2026-11-30T14_53_42_379Z-eresolve-report.txt npm error A …).
+No tools observed (ncorrect (and potentially broken) dependency resolution. npm error npm error npm error For a full report see: npm error /app/.npm-cache/_logs/2026-12-07T14_29_00_708Z-eresolve-report.txt npm error A …).
 
 ## Change history
 

@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.13.3` |
+| Latest observed version | `5.10.7` |
 | Status | crashed |
-| Weekly downloads | 11935 |
+| Weekly downloads | 19148 |
 | Protocol version | — |
 | Registry entry | dev.tokensafe/tokensafe |
 | Surface hash | `—` |
@@ -23,7 +23,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 163 |
+| `releases_last_90d` | 234 |
 | `median_days_between_releases` | 0.06 |
 | `repo_linked` | True |
 | `registry_listed` | True |

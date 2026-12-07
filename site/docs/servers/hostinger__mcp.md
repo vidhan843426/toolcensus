@@ -2,14 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `6.6.0` |
+| Latest observed version | `7.5.0` |
 | Status | ok |
-| Weekly downloads | 269348 |
+| Weekly downloads | 284477 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.hostinger/hostinger-api-mcp |
+| Registry entry | not listed |
 | Surface hash | `sha256:a56db669e2374bb8` |
 
 !!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
     - Consider `additionalProperties: false` on the input schema of 3 tool(s) so unexpected arguments are rejected.
 
 
@@ -23,10 +24,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 8 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 220 |
+| `releases_last_90d` | 232 |
 | `median_days_between_releases` | 0.06 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

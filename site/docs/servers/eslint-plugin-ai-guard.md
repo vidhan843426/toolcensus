@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.4.7` |
+| Latest observed version | `1.4.10` |
 | Status | crashed |
-| Weekly downloads | 16685 |
+| Weekly downloads | 32222 |
 | Protocol version | — |
 | Registry entry | io.github.ai-guard-dev/ai-guard |
 | Surface hash | `—` |
@@ -21,10 +21,10 @@
 | `has_provenance` | False |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 1 |
+| `direct_dependency_count` | 2 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 9 |
-| `median_days_between_releases` | 0.82 |
+| `releases_last_90d` | 12 |
+| `median_days_between_releases` | 0.93 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

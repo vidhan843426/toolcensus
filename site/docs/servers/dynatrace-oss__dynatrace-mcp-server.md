@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `2.1.2` |
 | Status | requires_configuration |
-| Weekly downloads | 15498 |
+| Weekly downloads | 15710 |
 | Protocol version | — |
 | Registry entry | io.github.dynatrace-oss/Dynatrace-mcp |
 | Surface hash | `—` |

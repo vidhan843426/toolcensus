@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `1.3.3` |
 | Status | install_failed |
-| Weekly downloads | 24875 |
+| Weekly downloads | 20056 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -25,7 +25,7 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 12 |
+| `releases_last_90d` | 10 |
 | `median_days_between_releases` | 0.13 |
 | `repo_linked` | True |
 | `registry_listed` | False |

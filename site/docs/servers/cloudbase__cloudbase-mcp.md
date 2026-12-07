@@ -2,15 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.37.9` |
+| Latest observed version | `2.38.3` |
 | Status | ok |
-| Weekly downloads | 26231 |
+| Weekly downloads | 19829 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.TencentCloudBase/cloudbase-mcp |
-| Surface hash | `sha256:9da3d6577f029f31` |
+| Surface hash | `sha256:981cb909d0ccc44f` |
 
 !!! tip "Improvement hints"
-    - Consider `additionalProperties: false` on the input schema of 42 tool(s) so unexpected arguments are rejected.
+    - Consider `additionalProperties: false` on the input schema of 40 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -23,59 +23,57 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 16 |
-| `releases_last_90d` | 30 |
+| `releases_last_90d` | 29 |
 | `median_days_between_releases` | 1.05 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
 
 
-## Tools (42)
+## Tools (40)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `auth` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `1adf82384d3b` |
-| `callCloudApi` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5f5747fd51cc` |
-| `deployApply` | destructiveHint, openWorldHint, readOnlyHint | no | no | `9a6c25bbee69` |
-| `deployBuild` | destructiveHint, openWorldHint, readOnlyHint | no | no | `8b9c232cfa87` |
-| `deployPlan` | destructiveHint, openWorldHint, readOnlyHint | no | no | `875943fe12d8` |
-| `downloadTemplate` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `959663bb7224` |
-| `envDomainManagement` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bb66fefce02a` |
-| `manageAgents` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `90fbd45ba797` |
-| `manageAppAuth` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5d33ed2e8bfb` |
-| `manageApps` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f8f004cb28e1` |
-| `manageCloudRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6ec7f2d25d76` |
-| `manageDataModel` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6665454c4f61` |
+| `auth` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `bc69e2a26b75` |
+| `callCloudApi` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e8727ddf4cab` |
+| `deployApply` | destructiveHint, openWorldHint, readOnlyHint | no | no | `2cbfbe197125` |
+| `deployBuild` | destructiveHint, openWorldHint, readOnlyHint | no | no | `6aafb1f30e27` |
+| `deployPlan` | destructiveHint, openWorldHint, readOnlyHint | no | no | `df7e9861a393` |
+| `downloadTemplate` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a94a8a2bfe76` |
+| `envDomainManagement` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c97a301ff342` |
+| `manageAppAuth` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `89ccd47d33cf` |
+| `manageApps` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `65500d97e8ed` |
+| `manageCloudRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `926858b157da` |
+| `manageDataModel` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b88824712378` |
 | `manageEnv` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e86d3550b1ca` |
-| `manageFunctions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f7735c4938a2` |
-| `manageGateway` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2ccdfae6087b` |
-| `manageHosting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `552930f6e5c1` |
-| `manageLogs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e088f6d5b2e7` |
-| `manageMysqlDatabase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fe9c647334e8` |
-| `managePermissions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e97144abe876` |
-| `managePgDatabase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0c919286fbe0` |
-| `manageStorage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6e9d4d568e26` |
-| `modifyDataModel` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `207153c9c3dd` |
-| `prepareFeedback` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1ecebec2aaea` |
-| `queryAgents` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f484f85bb9a4` |
-| `queryAppAuth` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1b8e54c273f1` |
-| `queryApps` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1004a472d329` |
-| `queryCloudRun` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8ae74afd3607` |
-| `queryEnv` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b9101acca8e8` |
-| `queryFunctions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c98d5a8b7621` |
-| `queryGateway` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ff60933a5878` |
-| `queryHosting` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ccb8a93dbd0b` |
-| `queryLogs` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ddc7920b7675` |
-| `queryMysqlDatabase` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `315cb72980c7` |
-| `queryPermissions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `023bf9bd1dec` |
-| `queryPgDatabase` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a03f03793a21` |
-| `queryPgStorage` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a65882dc5bb8` |
-| `queryStorage` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7d397a6100a1` |
-| `readNoSqlDatabaseContent` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b3959320cb2b` |
-| `readNoSqlDatabaseStructure` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9f2a71d3584a` |
-| `searchKnowledgeBase` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5e21b6ab7d8d` |
-| `writeNoSqlDatabaseContent` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7d830a20bf9c` |
-| `writeNoSqlDatabaseStructure` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `001700bce624` |
+| `manageFunctions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a3e4df633895` |
+| `manageGateway` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `50ccc1740573` |
+| `manageHosting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e275937f6a1b` |
+| `manageLogs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d602125140b2` |
+| `manageMysqlDatabase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `b07cf3e910a1` |
+| `managePermissions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `745a70749565` |
+| `managePgDatabase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `78af8bc51aef` |
+| `manageStorage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6c8af8060cb1` |
+| `modifyDataModel` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6f2b12bba1e8` |
+| `prepareFeedback` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `589c283106a8` |
+| `queryAppAuth` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e2c2a45dd0e1` |
+| `queryApps` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a5703f1eccba` |
+| `queryCloudRun` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `16d473a1d51c` |
+| `queryEnv` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8b7cb5763ccd` |
+| `queryFunctions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7bd47bb50af5` |
+| `queryGateway` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7900b38e0e75` |
+| `queryHosting` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b4d755024ed8` |
+| `queryLogs` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9fe5fdff418f` |
+| `queryMysqlDatabase` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1e8c8926328a` |
+| `queryPermissions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `29c3c08e8cb5` |
+| `queryPgDatabase` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1a652d530be2` |
+| `queryPgStorage` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3ffed9bfb050` |
+| `queryStorage` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9772e71e16b1` |
+| `readNoSqlDatabaseContent` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4b01827c6431` |
+| `readNoSqlDatabaseStructure` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `cffc3af999ef` |
+| `searchKnowledgeBase` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5e49dff59b3f` |
+| `writeNoSqlDatabaseContent` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `cc439e6b3632` |
+| `writeNoSqlDatabaseStructure` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `926c2fa53c02` |
 
 
 

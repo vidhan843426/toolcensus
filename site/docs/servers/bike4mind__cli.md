@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.0.0` |
+| Latest observed version | `5.3.0` |
 | Status | not_mcp |
-| Weekly downloads | 99654 |
+| Weekly downloads | 35158 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -22,9 +22,9 @@
 | `has_provenance` | True |
 | `has_install_scripts` | True |
 | `install_scripts` | ['postinstall'] |
-| `direct_dependency_count` | 75 |
-| `maintainer_count` | 32 |
-| `releases_last_90d` | 5922 |
+| `direct_dependency_count` | 44 |
+| `maintainer_count` | 31 |
+| `releases_last_90d` | 4933 |
 | `median_days_between_releases` | 0.01 |
 | `repo_linked` | True |
 | `registry_listed` | False |

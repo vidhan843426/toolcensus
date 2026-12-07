@@ -2,12 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.37.2` |
+| Latest observed version | `4.40.11` |
 | Status | crashed |
-| Weekly downloads | 24871 |
+| Weekly downloads | 21127 |
 | Protocol version | — |
-| Registry entry | io.github.kajisho5/ffmpeg-skill |
+| Registry entry | not listed |
 | Surface hash | `—` |
+
+!!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
 
 
 
@@ -23,7 +26,7 @@
 | `releases_last_90d` | 316 |
 | `median_days_between_releases` | 0.08 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

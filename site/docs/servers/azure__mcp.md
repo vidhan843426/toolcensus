@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.0.0-beta.11` |
+| Latest observed version | `3.0.1` |
 | Status | crashed |
-| Weekly downloads | 172152 |
+| Weekly downloads | 262230 |
 | Protocol version | — |
 | Registry entry | com.microsoft/azure |
 | Surface hash | `—` |
@@ -24,8 +24,8 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 6 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 23 |
-| `median_days_between_releases` | 2.22 |
+| `releases_last_90d` | 24 |
+| `median_days_between_releases` | 2.21 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

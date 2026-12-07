@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `7.0.0` |
+| Latest observed version | `7.1.0` |
 | Status | not_mcp |
-| Weekly downloads | 17452 |
+| Weekly downloads | 19852 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 7 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 44 |
-| `median_days_between_releases` | 1.1 |
+| `releases_last_90d` | 41 |
+| `median_days_between_releases` | 1.13 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 

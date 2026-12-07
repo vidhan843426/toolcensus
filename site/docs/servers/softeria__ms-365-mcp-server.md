@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.195.0` |
+| Latest observed version | `0.201.0` |
 | Status | ok |
-| Weekly downloads | 86696 |
+| Weekly downloads | 91648 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.Softeria/ms-365-mcp-server |
-| Surface hash | `sha256:038ee9b7016ac698` |
+| Surface hash | `sha256:26de4045a679df41` |
 
 !!! tip "Improvement hints"
     - Consider `additionalProperties: false` on the input schema of 191 tool(s) so unexpected arguments are rejected.
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 105 |
-| `median_days_between_releases` | 0.38 |
+| `releases_last_90d` | 104 |
+| `median_days_between_releases` | 0.39 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -48,13 +48,13 @@
 | `create-contact-child-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `311473753533` |
 | `create-contact-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `44eb21e97c0f` |
 | `create-contact-in-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4efe3dd787c5` |
-| `create-draft-email` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `10ac0ac95d80` |
+| `create-draft-email` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `70fe626138bc` |
 | `create-drive-item-preview` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8a7e6d05af73` |
 | `create-drive-item-share-link` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `35fefae2e0f7` |
 | `create-excel-chart` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e1c9e632dc05` |
 | `create-excel-table` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `91b22346ff33` |
 | `create-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6519e14e85a4` |
-| `create-forward-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2e90ff29fd51` |
+| `create-forward-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b8ab53d1be60` |
 | `create-mail-attachment-upload-session` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4a9aa431a8b6` |
 | `create-mail-child-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e41f8ebcac41` |
 | `create-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4deac755d929` |
@@ -71,8 +71,8 @@
 | `create-planner-plan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9f34aa8f2d18` |
 | `create-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5b6132b7e097` |
 | `create-planner-task-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e5f1b0118e85` |
-| `create-reply-all-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `be7d5aae071e` |
-| `create-reply-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7763de68f4aa` |
+| `create-reply-all-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3de47f62c273` |
+| `create-reply-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `86e077fe7a52` |
 | `create-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `efac87cd3164` |
 | `create-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d30266fde616` |
 | `create-todo-checklist-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4325ef1fbe27` |
@@ -115,7 +115,7 @@
 | `forward-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8458d44e4f61` |
 | `forward-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `eb44c20081c2` |
 | `get-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `cfe3960d2c24` |
-| `get-calendar-view` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `be21392a80ab` |
+| `get-calendar-view` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ee59bad29515` |
 | `get-current-user` | destructiveHint, openWorldHint, readOnlyHint | no | no | `071748d64750` |
 | `get-download-url` | openWorldHint, readOnlyHint | no | yes | `72aed00d72a5` |
 | `get-drive-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `91ea9b603f0f` |
@@ -138,7 +138,7 @@
 | `get-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `797af97bff89` |
 | `get-planner-task-details` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `af7ac8f9a96a` |
 | `get-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b5bc7af3a865` |
-| `get-specific-calendar-view` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3454f1daadc7` |
+| `get-specific-calendar-view` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7852d238a1b3` |
 | `get-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d554613810ad` |
 | `get-todo-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2805750baffb` |
 | `get-upload-url` | openWorldHint, readOnlyHint | no | yes | `e6aed51397c8` |
@@ -166,7 +166,7 @@
 | `list-group-planner-plans` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `00b1cf055bbe` |
 | `list-mail-attachments` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f8a8bf05f017` |
 | `list-mail-child-folders` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c03383c79f49` |
-| `list-mail-folder-messages` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `95e3c7a46b59` |
+| `list-mail-folder-messages` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ef5e0451aa94` |
 | `list-mail-folder-messages-delta` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `eb31c169d801` |
 | `list-mail-folders` | destructiveHint, openWorldHint, readOnlyHint | no | no | `37bd82eb89d6` |
 | `list-mail-messages` | destructiveHint, openWorldHint, readOnlyHint | no | no | `01915229331d` |
@@ -198,7 +198,7 @@
 | `move-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `c90675ba164c` |
 | `move-rename-onedrive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6a98f361fffe` |
 | `parse-teams-url` | openWorldHint, readOnlyHint | yes | yes | `76a22870e278` |
-| `read-mail-text` | openWorldHint, readOnlyHint | no | yes | `db47fdaac3ad` |
+| `read-mail-text` | openWorldHint, readOnlyHint | no | yes | `2631b28f3fa8` |
 | `reauthorize-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `bb2ecbc5a68e` |
 | `remove-account` | openWorldHint, readOnlyHint | yes | yes | `63cbc7eccf53` |
 | `reply-all-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `aad8f2b84467` |
@@ -219,7 +219,7 @@
 | `update-excel-table-row` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3d7c349ae65d` |
 | `update-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5d141947c05b` |
 | `update-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e591ee48b96a` |
-| `update-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0188fd55c787` |
+| `update-mail-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f5a196d1528d` |
 | `update-mail-rule` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2604cc1ad05c` |
 | `update-mailbox-settings` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d5c982057d7a` |
 | `update-my-calendar-permission` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2cc5a9897b3f` |
@@ -564,5 +564,15 @@
 | week 2026-49 | `0.190.5` → `0.195.0` | `upload-file-content` | input_schema_changed (schema_widened) | property 'If-Match' added (optional) |
 | week 2026-49 | `0.190.5` → `0.195.0` | `upload-my-profile-photo` | other_changed | title or other top-level field changed |
 | week 2026-49 | `0.190.5` → `0.195.0` | `verify-login` | other_changed | title or other top-level field changed |
+| week 2026-50 | `0.195.0` → `0.201.0` | `create-draft-email` | input_schema_changed (schema_widened) | property 'select' added (optional) |
+| week 2026-50 | `0.195.0` → `0.201.0` | `create-forward-draft` | input_schema_changed (schema_widened) | property 'select' added (optional) |
+| week 2026-50 | `0.195.0` → `0.201.0` | `create-reply-all-draft` | input_schema_changed (schema_widened) | property 'select' added (optional) |
+| week 2026-50 | `0.195.0` → `0.201.0` | `create-reply-draft` | input_schema_changed (schema_widened) | property 'select' added (optional) |
+| week 2026-50 | `0.195.0` → `0.201.0` | `get-calendar-view` | description_changed | length 1021 -&gt; 1160 |
+| week 2026-50 | `0.195.0` → `0.201.0` | `get-specific-calendar-view` | description_changed | length 1041 -&gt; 1226 |
+| week 2026-50 | `0.195.0` → `0.201.0` | `list-mail-folder-messages` | description_changed | length 1158 -&gt; 1153 |
+| week 2026-50 | `0.195.0` → `0.201.0` | `read-mail-text` | description_changed | length 1419 -&gt; 1831 |
+| week 2026-50 | `0.195.0` → `0.201.0` | `read-mail-text` | input_schema_changed (schema_other) | property 'maxRecipients' added (optional); property 'orderby' added (optional); property 'skiptoken' added (optional); property 'filter' changed (annotations/descriptions) |
+| week 2026-50 | `0.195.0` → `0.201.0` | `update-mail-message` | input_schema_changed (schema_widened) | property 'select' added (optional) |
 
 

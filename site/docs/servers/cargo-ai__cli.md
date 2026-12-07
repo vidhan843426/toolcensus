@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.0.160` |
+| Latest observed version | `1.0.166` |
 | Status | crashed |
-| Weekly downloads | 124626 |
+| Weekly downloads | 138436 |
 | Protocol version | — |
 | Registry entry | io.github.getcargohq/cargo |
 | Surface hash | `—` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 76 |
-| `median_days_between_releases` | 0.76 |
+| `releases_last_90d` | 70 |
+| `median_days_between_releases` | 0.77 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

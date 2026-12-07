@@ -2,17 +2,17 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.13.1` |
+| Latest observed version | `1.14.0` |
 | Status | ok |
-| Weekly downloads | 42717 |
+| Weekly downloads | 37397 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.draw/mcp |
-| Surface hash | `sha256:87b99f54fb3710fa` |
+| Surface hash | `sha256:b4fc60285deaceb4` |
 
 !!! tip "Improvement hints"
     - Consider whether the install-time script(s) (postinstall) are necessary; many users install with `--ignore-scripts`.
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 8 of 8 tools.
-    - Consider `additionalProperties: false` on the input schema of 8 tool(s) so unexpected arguments are rejected.
+    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 9 of 9 tools.
+    - Consider `additionalProperties: false` on the input schema of 9 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -23,19 +23,20 @@
 | `has_provenance` | True |
 | `has_install_scripts` | True |
 | `install_scripts` | ['postinstall'] |
-| `direct_dependency_count` | 2 |
+| `direct_dependency_count` | 5 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 13 |
+| `releases_last_90d` | 15 |
 | `median_days_between_releases` | 4.02 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
 
 
-## Tools (8)
+## Tools (9)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
+| `create_drawio_file` | — | yes | no | `0212811cfcf0` |
 | `get_drawio_reference` | — | yes | no | `4b02b54b7f13` |
 | `get_page` | — | yes | no | `297bb916e92d` |
 | `list_pages` | — | yes | no | `e93d87ebb8e1` |
@@ -52,5 +53,6 @@
 | Observed | Version | Tool | Change | Details |
 |---|---|---|---|---|
 | week 2026-48 | `1.12.0` → `1.13.0` | `open_drawio_xml` | description_changed | length 2036 -&gt; 2046 |
+| week 2026-50 | `1.13.1` → `1.14.0` | `create_drawio_file` | tool_added |  |
 
 

@@ -2,15 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.13.3` |
+| Latest observed version | `3.15.2` |
 | Status | ok |
-| Weekly downloads | 16269 |
+| Weekly downloads | 15258 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.nteract/semiotic |
-| Surface hash | `sha256:e5463e94b5a8427b` |
+| Registry entry | not listed |
+| Surface hash | `sha256:654261f4b42f16c9` |
 
 !!! tip "Improvement hints"
-    - Consider `additionalProperties: false` on the input schema of 24 tool(s) so unexpected arguments are rejected.
+    - Consider listing the server in the official MCP Registry.
+    - Consider `additionalProperties: false` on the input schema of 26 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -24,13 +25,13 @@
 | `direct_dependency_count` | 13 |
 | `maintainer_count` | 2 |
 | `releases_last_90d` | 19 |
-| `median_days_between_releases` | 3.81 |
+| `median_days_between_releases` | 3.76 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (24)
+## Tools (26)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
@@ -38,6 +39,8 @@
 | `auditAccessibility` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6b093942fcc3` |
 | `auditArtifact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `b02bdd31cde2` |
 | `auditMobileVisualization` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `727f155677da` |
+| `convertVegaLite` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `723d7b6ac7bb` |
+| `critiqueChart` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3051a9ef76ec` |
 | `diagnoseConfig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a23cda601329` |
 | `evaluateChart` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `aef8ba64737b` |
 | `explainRefusal` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3bc4fee02b26` |
@@ -46,8 +49,8 @@
 | `interrogateChart` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c408be4204be` |
 | `proposeChartVariants` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `70f817b39043` |
 | `recommendRepresentation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f8e1d7363500` |
-| `renderChart` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d6e593cbd0db` |
-| `renderInteractiveChart` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0a34858a1008` |
+| `renderChart` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `109acfdc5e69` |
+| `renderInteractiveChart` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2736b916bf3c` |
 | `repairArtifact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2211207956f0` |
 | `repairChartConfig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `66ceca96302e` |
 | `reportIssue` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f70d946907a9` |

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.52.0` |
+| Latest observed version | `1.72.0` |
 | Status | ok |
-| Weekly downloads | 12631 |
+| Weekly downloads | 24625 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.dgahagan/weather-mcp |
-| Surface hash | `sha256:848f3b8acf97d2ec` |
+| Surface hash | `sha256:e166ee431ba6b279` |
 
 !!! tip "Improvement hints"
     - Consider `additionalProperties: false` on the input schema of 5 tool(s) so unexpected arguments are rejected.
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 11 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 129 |
-| `median_days_between_releases` | 0.27 |
+| `releases_last_90d` | 200 |
+| `median_days_between_releases` | 0.12 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -35,7 +35,7 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `check_service_status` | openWorldHint, readOnlyHint | no | no | `68237c7a2522` |
-| `get_alerts` | openWorldHint, readOnlyHint | no | no | `c3b468ac8d4a` |
+| `get_alerts` | openWorldHint, readOnlyHint | no | no | `8fe67f1439e6` |
 | `get_current_conditions` | openWorldHint, readOnlyHint | no | no | `386a3a3266c1` |
 | `get_forecast` | openWorldHint, readOnlyHint | no | no | `46742d7d49b8` |
 | `get_weather_summary` | openWorldHint, readOnlyHint | no | no | `505245b10b7e` |
@@ -45,4 +45,8 @@
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-50 | `1.52.0` → `1.72.0` | `get_alerts` | description_changed | length 727 -&gt; 900 |
+
+

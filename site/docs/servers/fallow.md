@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.51.0` |
+| Latest observed version | `3.54.0` |
 | Status | ok |
-| Weekly downloads | 2685278 |
+| Weekly downloads | 3078330 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.fallow-rs/fallow |
-| Surface hash | `sha256:76c4d55413a4925d` |
+| Surface hash | `sha256:4c411c177fcb648f` |
 
 !!! tip "Improvement hints"
     - Consider `additionalProperties: false` on the input schema of 44 tool(s) so unexpected arguments are rejected.
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 1 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 36 |
-| `median_days_between_releases` | 0.45 |
+| `releases_last_90d` | 37 |
+| `median_days_between_releases` | 0.46 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -34,17 +34,17 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `analyze` | destructiveHint, openWorldHint, readOnlyHint | no | no | `dc36bc71441f` |
-| `audit` | openWorldHint, readOnlyHint | no | no | `7fa7f0ccef1d` |
-| `check_architecture` | openWorldHint, readOnlyHint | no | no | `2798a6eb9829` |
-| `check_changed` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8bd9b7fb81a9` |
-| `check_health` | destructiveHint, openWorldHint, readOnlyHint | no | no | `68e58016a711` |
+| `analyze` | destructiveHint, openWorldHint, readOnlyHint | no | no | `fcd209d7ff7f` |
+| `audit` | openWorldHint, readOnlyHint | no | no | `bc7914a8fdc9` |
+| `check_architecture` | openWorldHint, readOnlyHint | no | no | `96b92f39700b` |
+| `check_changed` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `62f923fb33b6` |
+| `check_health` | destructiveHint, openWorldHint, readOnlyHint | no | no | `8d756f56caa1` |
 | `check_runtime_coverage` | openWorldHint, readOnlyHint | yes | no | `f4cdd1a346c8` |
 | `code_execute` | openWorldHint, readOnlyHint | yes | no | `3f0a7be71be3` |
 | `decision_surface` | openWorldHint, readOnlyHint | no | no | `7c414694c0ea` |
 | `fallow_explain` | openWorldHint, readOnlyHint | yes | no | `1751e13cd2dc` |
 | `feature_flags` | openWorldHint, readOnlyHint | no | no | `c9a0ae83f518` |
-| `find_dupes` | destructiveHint, openWorldHint, readOnlyHint | no | no | `407bc7f26c7a` |
+| `find_dupes` | destructiveHint, openWorldHint, readOnlyHint | no | no | `85f96288c116` |
 | `find_similar_code` | openWorldHint, readOnlyHint | no | no | `d12d8b9317b9` |
 | `fix_apply` | destructiveHint, readOnlyHint | no | no | `afb66c7fd6ea` |
 | `fix_preview` | openWorldHint, readOnlyHint | no | no | `6df75b932aca` |
@@ -113,5 +113,11 @@
 | week 2026-49 | `3.47.0` → `3.51.0` | `security_candidates` | other_changed | title or other top-level field changed |
 | week 2026-49 | `3.47.0` → `3.51.0` | `trace_clone` | input_schema_changed (schema_other) | property 'threshold' changed (annotations/descriptions) |
 | week 2026-49 | `3.47.0` → `3.51.0` | `trace_file` | other_changed | title or other top-level field changed |
+| week 2026-50 | `3.51.0` → `3.54.0` | `analyze` | input_schema_changed (schema_widened) | property 'no_baseline' added (optional) |
+| week 2026-50 | `3.51.0` → `3.54.0` | `audit` | input_schema_changed (schema_widened) | property 'fail_on_warnings' added (optional); property 'no_baseline' added (optional) |
+| week 2026-50 | `3.51.0` → `3.54.0` | `check_architecture` | input_schema_changed (schema_widened) | property 'no_baseline' added (optional) |
+| week 2026-50 | `3.51.0` → `3.54.0` | `check_changed` | input_schema_changed (schema_widened) | property 'no_baseline' added (optional) |
+| week 2026-50 | `3.51.0` → `3.54.0` | `check_health` | input_schema_changed (schema_widened) | property 'no_baseline' added (optional) |
+| week 2026-50 | `3.51.0` → `3.54.0` | `find_dupes` | input_schema_changed (schema_widened) | property 'no_baseline' added (optional) |
 
 

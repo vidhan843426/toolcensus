@@ -4,10 +4,10 @@
 |---|---|
 | Latest observed version | `2.6.0` |
 | Status | ok |
-| Weekly downloads | 12495 |
+| Weekly downloads | 39913 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:826b773a54d8af73` |
+| Surface hash | `sha256:9750c5fa54dcaee1` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -24,7 +24,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 9 |
-| `releases_last_90d` | 43 |
+| `releases_last_90d` | 40 |
 | `median_days_between_releases` | 0.8 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -77,8 +77,8 @@
 | `consent_get_preferences` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5c25b9913586` |
 | `consent_get_timeseries_analytics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `31912d5f7c83` |
 | `consent_list_airgap_bundles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `171a78faa07c` |
-| `consent_list_cookies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `521a7fbda148` |
-| `consent_list_data_flows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `096a0e954665` |
+| `consent_list_cookies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `40c8fe191fc1` |
+| `consent_list_data_flows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fd23f121c267` |
 | `consent_list_purposes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e60201474aef` |
 | `consent_list_regimes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `205b9f38f324` |
 | `consent_list_roc_records` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3b349af03290` |
@@ -131,7 +131,7 @@
 | `inventory_list_processing_purposes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `55ab95c232df` |
 | `inventory_list_sub_data_points` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `eca5ace0e805` |
 | `inventory_list_vendors` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `21416c271b51` |
-| `inventory_update_or_create_data_point` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `59a399b4da3a` |
+| `inventory_update_or_create_data_point` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f7be82bfb910` |
 | `inventory_write_business_entities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `21df8b4e14ed` |
 | `inventory_write_category` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `afdf98a74832` |
 | `inventory_write_custom_fields` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `90a4b716b255` |
@@ -173,4 +173,10 @@
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-50 | `2.6.0` → `2.6.0` | `consent_list_cookies` | input_schema_changed (schema_widened) | property 'orderField': enum values added |
+| week 2026-50 | `2.6.0` → `2.6.0` | `consent_list_data_flows` | input_schema_changed (schema_widened) | property 'orderField': enum values added |
+| week 2026-50 | `2.6.0` → `2.6.0` | `inventory_update_or_create_data_point` | input_schema_changed (schema_other) | property 'subDataPoints' changed (annotations/descriptions) |
+
+

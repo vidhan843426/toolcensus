@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.51.0` |
+| Latest observed version | `4.6.0` |
 | Status | crashed |
-| Weekly downloads | 207506 |
+| Weekly downloads | 269834 |
 | Protocol version | — |
 | Registry entry | io.github.getsentry/sentry-mcp |
 | Surface hash | `—` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 7 |
-| `median_days_between_releases` | 5.13 |
+| `releases_last_90d` | 15 |
+| `median_days_between_releases` | 3.93 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

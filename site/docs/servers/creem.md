@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.1.0` |
+| Latest observed version | `2.3.0` |
 | Status | not_mcp |
-| Weekly downloads | 54983 |
+| Weekly downloads | 59739 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |

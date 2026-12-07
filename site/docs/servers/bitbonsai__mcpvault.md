@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.18.4` |
+| Latest observed version | `0.18.9` |
 | Status | ok |
-| Weekly downloads | 18403 |
+| Weekly downloads | 37974 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:c089d9ce07cea7e6` |
+| Surface hash | `sha256:33f8631ee582744d` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -25,8 +25,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 4 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 10 |
-| `median_days_between_releases` | 1.02 |
+| `releases_last_90d` | 15 |
+| `median_days_between_releases` | 0.93 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -39,9 +39,9 @@
 | `delete_note` | — | yes | no | `dec605ec7bfe` |
 | `get_frontmatter` | — | yes | no | `2f580aff87ff` |
 | `get_note_outline` | — | yes | no | `fda9591a3d6b` |
-| `get_notes_info` | — | yes | no | `fc224413dcf7` |
+| `get_notes_info` | — | yes | no | `ac2ab5ae47b2` |
 | `get_vault_stats` | — | no | no | `e4435965938c` |
-| `list_all_tags` | — | no | no | `40906a995c40` |
+| `list_all_tags` | — | no | no | `9e3a176d04ba` |
 | `list_directory` | — | no | no | `d7dbe5d72d07` |
 | `manage_tags` | — | yes | no | `143e29c6a0e8` |
 | `move_file` | — | yes | no | `eec39a6fafef` |

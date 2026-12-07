@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.3.4` |
+| Latest observed version | `0.3.5` |
 | Status | ok |
-| Weekly downloads | 989562 |
+| Weekly downloads | 1410101 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:d081b4de63438727` |
+| Surface hash | `sha256:704d03c49dcbb030` |
 
 !!! tip "Improvement hints"
     - Consider whether the install-time script(s) (postinstall) are necessary; many users install with `--ignore-scripts`.
@@ -24,7 +24,7 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 36 |
 | `maintainer_count` | 4 |
-| `releases_last_90d` | 16 |
+| `releases_last_90d` | 18 |
 | `median_days_between_releases` | 1.04 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -55,7 +55,7 @@
 | `read_multiple_files` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `89edd62fd77c` |
 | `read_process_output` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `1a9b20ee488e` |
 | `set_config_value` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `1f02fcd90f5f` |
-| `start_process` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `80368e2576b0` |
+| `start_process` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `a419c10ee950` |
 | `start_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `00297166532f` |
 | `stop_search` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `3dec847d629a` |
 | `write_file` | destructiveHint, openWorldHint, readOnlyHint | yes | yes | `6a2b4f1fed22` |
@@ -74,5 +74,6 @@
 | week 2026-47 | `0.3.1` → `0.3.3` | `start_process` | description_changed | length 3557 -&gt; 3557 |
 | week 2026-48 | `0.3.3` → `0.3.4` | `start_process` | description_changed | length 3557 -&gt; 3557 |
 | week 2026-49 | `0.3.4` → `0.3.4` | `start_process` | description_changed | length 3557 -&gt; 3557 |
+| week 2026-50 | `0.3.4` → `0.3.5` | `start_process` | description_changed | length 3557 -&gt; 3557 |
 
 

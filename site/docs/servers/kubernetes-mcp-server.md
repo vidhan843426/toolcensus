@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.1.3` |
 | Status | crashed |
-| Weekly downloads | 53247 |
+| Weekly downloads | 55789 |
 | Protocol version | — |
 | Registry entry | io.github.containers/kubernetes-mcp-server |
 | Surface hash | `—` |

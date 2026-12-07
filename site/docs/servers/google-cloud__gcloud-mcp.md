@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.5.3` |
 | Status | crashed |
-| Weekly downloads | 21763 |
+| Weekly downloads | 20395 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |

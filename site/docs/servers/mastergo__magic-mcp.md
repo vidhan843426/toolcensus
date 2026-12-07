@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.2.24` |
+| Latest observed version | `0.2.26` |
 | Status | ok |
-| Weekly downloads | 12466 |
+| Weekly downloads | 17483 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:844038e507cb03b8` |
+| Surface hash | `sha256:ccd5f0bcbbc516a5` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -26,8 +26,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 8 |
-| `releases_last_90d` | 15 |
-| `median_days_between_releases` | 3.68 |
+| `releases_last_90d` | 17 |
+| `median_days_between_releases` | 3.63 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -51,7 +51,7 @@
 | `mcp__getMeta` | — | yes | no | `05381ddce79d` |
 | `mcp__getPageLayers` | — | no | no | `55eb080204ef` |
 | `mcp__renderLayers` | — | no | no | `f2393166ee0d` |
-| `version_0_2_24` | — | no | no | `9260ca8b97e8` |
+| `version_0_2_26` | — | no | no | `95e42ec73828` |
 
 
 
@@ -86,5 +86,7 @@
 | week 2026-49 | `0.2.22` → `0.2.24` | `version_0_2_24` | tool_added |  |
 | week 2026-49 | `0.2.22` → `0.2.24` | `version_0_2_22` | tool_removed |  |
 | week 2026-49 | `0.2.22` → `0.2.24` | `mcp__getComponentLink` | description_changed | length 310 -&gt; 457 |
+| week 2026-50 | `0.2.24` → `0.2.26` | `version_0_2_26` | tool_added |  |
+| week 2026-50 | `0.2.24` → `0.2.26` | `version_0_2_24` | tool_removed |  |
 
 

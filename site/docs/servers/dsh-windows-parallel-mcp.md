@@ -2,15 +2,14 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.17.0` |
+| Latest observed version | `0.24.1` |
 | Status | ok |
-| Weekly downloads | 23660 |
+| Weekly downloads | 78015 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:f0b92ce00ef92b5d` |
+| Surface hash | `sha256:c77d9bfe8eece29a` |
 
 !!! tip "Improvement hints"
-    - Consider publishing from CI with npm provenance (`npm publish --provenance`).
     - Consider listing the server in the official MCP Registry.
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 1 of 1 tools.
     - Consider `additionalProperties: false` on the input schema of 1 tool(s) so unexpected arguments are rejected.
@@ -21,12 +20,12 @@
 
 | Signal | Value |
 |---|---|
-| `has_provenance` | False |
+| `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 59 |
+| `releases_last_90d` | 77 |
 | `median_days_between_releases` | 0.01 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -37,10 +36,14 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `wpm` | — | yes | no | `d401003a8c2b` |
+| `wpm` | — | yes | no | `36f5056fd321` |
 
 
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-50 | `0.17.0` → `0.24.1` | `wpm` | input_schema_changed (schema_other) | schema changed |
+
+

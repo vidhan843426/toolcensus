@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `6.59.694` |
+| Latest observed version | `6.59.765` |
 | Status | requires_configuration |
-| Weekly downloads | 13491 |
+| Weekly downloads | 16075 |
 | Protocol version | — |
 | Registry entry | io.github.brilliantdirectories/brilliant-directories-mcp |
 | Surface hash | `—` |
@@ -21,9 +21,9 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 1 |
+| `direct_dependency_count` | 2 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 85 |
+| `releases_last_90d` | 153 |
 | `median_days_between_releases` | 0.01 |
 | `repo_linked` | True |
 | `registry_listed` | True |

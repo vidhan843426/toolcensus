@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `15.37.0` |
+| Latest observed version | `15.38.1` |
 | Status | crashed |
-| Weekly downloads | 4639760 |
+| Weekly downloads | 5581041 |
 | Protocol version | — |
 | Registry entry | io.github.firebase/firebase-mcp |
 | Surface hash | `—` |

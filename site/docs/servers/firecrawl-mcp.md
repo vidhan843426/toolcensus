@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `3.42.0` |
 | Status | ok |
-| Weekly downloads | 95517 |
+| Weekly downloads | 72535 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.firecrawl/firecrawl-mcp-server |
 | Surface hash | `sha256:1c645c8b90a3cb8a` |

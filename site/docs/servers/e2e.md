@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.25.0` |
+| Latest observed version | `0.26.1` |
 | Status | ok |
-| Weekly downloads | 1371900 |
+| Weekly downloads | 1495513 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.e2e-inc/e2e |
-| Surface hash | `sha256:c7c015e5483f288d` |
+| Surface hash | `sha256:f7ba0033198acea3` |
 
 !!! tip "Improvement hints"
     - Consider `additionalProperties: false` on the input schema of 1 tool(s) so unexpected arguments are rejected.
@@ -21,9 +21,9 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 16 |
+| `direct_dependency_count` | 18 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 82 |
+| `releases_last_90d` | 88 |
 | `median_days_between_releases` | 1.0 |
 | `repo_linked` | True |
 | `registry_listed` | True |
@@ -34,10 +34,10 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `call` | openWorldHint, readOnlyHint | yes | no | `92b291f45a19` |
-| `close_session` | openWorldHint, readOnlyHint | no | yes | `3f4bc1be1ea3` |
-| `open_session` | openWorldHint, readOnlyHint | no | yes | `d94307b3531c` |
-| `tools` | openWorldHint, readOnlyHint | no | yes | `bdfa1ffb88d6` |
+| `call` | openWorldHint, readOnlyHint | yes | no | `c1925a7ad70a` |
+| `close_session` | openWorldHint, readOnlyHint | no | yes | `0cb2bf751b99` |
+| `open_session` | openWorldHint, readOnlyHint | no | yes | `a3a1455d77fa` |
+| `tools` | openWorldHint, readOnlyHint | no | yes | `4bd32b4a429a` |
 
 
 
@@ -52,5 +52,13 @@
 | week 2026-49 | `0.24.0` → `0.25.0` | `open_session` | description_changed | length 795 -&gt; 685 |
 | week 2026-49 | `0.24.0` → `0.25.0` | `open_session` | input_schema_changed (schema_widened) | property 'attach' added (optional); property 'path' added (optional) |
 | week 2026-49 | `0.24.0` → `0.25.0` | `tools` | description_changed | length 545 -&gt; 557 |
+| week 2026-50 | `0.25.0` → `0.26.1` | `call` | description_changed | length 417 -&gt; 261 |
+| week 2026-50 | `0.25.0` → `0.26.1` | `call` | input_schema_changed (schema_other) | property 'session' changed (annotations/descriptions) |
+| week 2026-50 | `0.25.0` → `0.26.1` | `close_session` | description_changed | length 202 -&gt; 156 |
+| week 2026-50 | `0.25.0` → `0.26.1` | `close_session` | input_schema_changed (schema_other) | property 'session' changed (annotations/descriptions) |
+| week 2026-50 | `0.25.0` → `0.26.1` | `open_session` | description_changed | length 685 -&gt; 500 |
+| week 2026-50 | `0.25.0` → `0.26.1` | `open_session` | input_schema_changed (schema_other) | property 'app' changed (annotations/descriptions) |
+| week 2026-50 | `0.25.0` → `0.26.1` | `tools` | description_changed | length 557 -&gt; 142 |
+| week 2026-50 | `0.25.0` → `0.26.1` | `tools` | input_schema_changed (schema_other) | property 'session' changed (annotations/descriptions) |
 
 
