@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `2.8.0` |
 | Status | requires_configuration |
-| Weekly downloads | 44958 |
+| Weekly downloads | 59649 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -24,7 +24,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 4 |
-| `releases_last_90d` | 5 |
+| `releases_last_90d` | 4 |
 | `median_days_between_releases` | 8.16 |
 | `repo_linked` | True |
 | `registry_listed` | False |

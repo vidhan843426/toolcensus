@@ -2,16 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.18.9` |
+| Latest observed version | `0.19.1` |
 | Status | ok |
-| Weekly downloads | 37974 |
+| Weekly downloads | 13473 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:33f8631ee582744d` |
+| Surface hash | `sha256:07f589e086f31658` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 18 of 18 tools.
     - Consider `additionalProperties: false` on the input schema of 18 tool(s) so unexpected arguments are rejected.
 
 
@@ -25,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 4 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 15 |
-| `median_days_between_releases` | 0.93 |
+| `releases_last_90d` | 17 |
+| `median_days_between_releases` | 1.11 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -36,27 +35,48 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `delete_note` | — | yes | no | `dec605ec7bfe` |
-| `get_frontmatter` | — | yes | no | `2f580aff87ff` |
-| `get_note_outline` | — | yes | no | `fda9591a3d6b` |
-| `get_notes_info` | — | yes | no | `ac2ab5ae47b2` |
-| `get_vault_stats` | — | no | no | `e4435965938c` |
-| `list_all_tags` | — | no | no | `9e3a176d04ba` |
-| `list_directory` | — | no | no | `d7dbe5d72d07` |
-| `manage_tags` | — | yes | no | `143e29c6a0e8` |
-| `move_file` | — | yes | no | `eec39a6fafef` |
-| `move_note` | — | yes | no | `a7e8949b5774` |
-| `patch_note` | — | yes | no | `8e4a846d88aa` |
-| `read_multiple_notes` | — | yes | no | `c0d88d18af4c` |
-| `read_note` | — | yes | no | `041db4d9a01c` |
-| `read_note_lines` | — | yes | no | `08af5f5e1c32` |
-| `search_notes` | — | yes | no | `fa8f22f202b2` |
-| `update_frontmatter` | — | yes | no | `d311cb44ed24` |
-| `wiki_link` | — | yes | no | `014388936820` |
-| `write_note` | — | yes | no | `b6cc9eb033ce` |
+| `delete_note` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3f42b6a75532` |
+| `get_frontmatter` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `44a5321475da` |
+| `get_note_outline` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `21afe9f77fb4` |
+| `get_notes_info` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `48844b155e7e` |
+| `get_vault_stats` | destructiveHint, openWorldHint, readOnlyHint | no | no | `3d91d743e1fd` |
+| `list_all_tags` | destructiveHint, openWorldHint, readOnlyHint | no | no | `eb41886b5707` |
+| `list_directory` | destructiveHint, openWorldHint, readOnlyHint | no | no | `4a5f6780817f` |
+| `manage_tags` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `1d646efd7353` |
+| `move_file` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a30240f9ca03` |
+| `move_note` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `073d6c20459d` |
+| `patch_note` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4dc168faf07f` |
+| `read_multiple_notes` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `bc8356386b04` |
+| `read_note` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8b14ee364736` |
+| `read_note_lines` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `3765b5f16227` |
+| `search_notes` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f62b2b93fb92` |
+| `update_frontmatter` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b97ce9a2ef4c` |
+| `wiki_link` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `36882c79fa5d` |
+| `write_note` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6e0d39b3d2ce` |
 
 
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-51 | `0.18.9` → `0.19.1` | `delete_note` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `get_frontmatter` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `get_note_outline` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `get_notes_info` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `get_vault_stats` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `list_all_tags` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `list_directory` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `manage_tags` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `move_file` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `move_note` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `patch_note` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `read_multiple_notes` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `read_note` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `read_note_lines` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `search_notes` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `update_frontmatter` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `wiki_link` | annotations_changed |  |
+| week 2026-51 | `0.18.9` → `0.19.1` | `write_note` | annotations_changed |  |
+
+

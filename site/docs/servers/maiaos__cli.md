@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.1.0-canary.64` |
+| Latest observed version | `0.1.0-canary.357` |
 | Status | crashed |
-| Weekly downloads | 19926 |
+| Weekly downloads | 32943 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 6 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 244 |
-| `median_days_between_releases` | 0.02 |
+| `releases_last_90d` | 389 |
+| `median_days_between_releases` | 0.03 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 

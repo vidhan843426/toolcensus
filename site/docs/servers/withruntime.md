@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.3.0` |
+| Latest observed version | `1.19.1` |
 | Status | ok |
-| Weekly downloads | 19841 |
+| Weekly downloads | 28656 |
 | Protocol version | 2025-11-25 |
 | Registry entry | com.withruntime/runtime |
 | Surface hash | `sha256:2da046e91bf01b2e` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 55 |
-| `median_days_between_releases` | 0.51 |
+| `releases_last_90d` | 76 |
+| `median_days_between_releases` | 0.41 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

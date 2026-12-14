@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `1.0.2` |
 | Status | ok |
-| Weekly downloads | 50003 |
+| Weekly downloads | 85378 |
 | Protocol version | 2025-06-18 |
 | Registry entry | io.github.Flightradar24/fr24api-mcp |
 | Surface hash | `sha256:6f0183733df31792` |

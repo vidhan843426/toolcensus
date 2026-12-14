@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.0.40` |
+| Latest observed version | `0.0.41` |
 | Status | ok |
-| Weekly downloads | 23078 |
+| Weekly downloads | 18440 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:a810e8fc02e25ee6` |
+| Surface hash | `sha256:df933e84b6bf5289` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -27,7 +27,7 @@
 | `direct_dependency_count` | 3 |
 | `maintainer_count` | 1 |
 | `releases_last_90d` | 6 |
-| `median_days_between_releases` | 5.88 |
+| `median_days_between_releases` | 5.98 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -38,10 +38,15 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `knip-docs` | — | yes | no | `9a4172d7a328` |
-| `knip-run` | — | no | no | `fa8d95bf6e84` |
+| `knip-run` | — | no | no | `9411f815597c` |
 
 
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-51 | `0.0.40` → `0.0.41` | `knip-run` | description_changed | length 1289 -&gt; 1564 |
+| week 2026-51 | `0.0.40` → `0.0.41` | `knip-run` | output_schema_changed |  |
+
+

@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `2.2.0` |
 | Status | ok |
-| Weekly downloads | 28826 |
+| Weekly downloads | 32389 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.brave/brave-search-mcp-server |
 | Surface hash | `sha256:a93e371dc550127f` |

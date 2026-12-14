@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.5.0` |
 | Status | requires_configuration |
-| Weekly downloads | 42415 |
+| Weekly downloads | 46174 |
 | Protocol version | — |
 | Registry entry | io.github.Serdnaley/metabase-mcp |
 | Surface hash | `—` |

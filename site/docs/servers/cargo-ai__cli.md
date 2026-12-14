@@ -2,15 +2,17 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.0.166` |
-| Status | crashed |
-| Weekly downloads | 138436 |
+| Latest observed version | `1.0.167` |
+| Status | requires_configuration |
+| Weekly downloads | 163738 |
 | Protocol version | — |
-| Registry entry | io.github.getcargohq/cargo |
+| Registry entry | not listed |
 | Surface hash | `—` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
+    - Consider listing the server in the official MCP Registry.
+    - The server did not start without configuration. Consider advertising tool definitions even when credentials are missing, so clients can inspect them before configuring.
 
 
 
@@ -23,10 +25,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 70 |
-| `median_days_between_releases` | 0.77 |
+| `releases_last_90d` | 66 |
+| `median_days_between_releases` | 0.78 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

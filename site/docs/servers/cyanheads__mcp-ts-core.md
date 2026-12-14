@@ -2,15 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.13.26` |
+| Latest observed version | `0.13.27` |
 | Status | not_mcp |
-| Weekly downloads | 24322 |
+| Weekly downloads | 24192 |
 | Protocol version | — |
-| Registry entry | io.github.cyanheads/mcp-ts-core |
+| Registry entry | not listed |
 | Surface hash | `—` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
+    - Consider listing the server in the official MCP Registry.
 
 
 
@@ -23,10 +24,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 7 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 29 |
+| `releases_last_90d` | 25 |
 | `median_days_between_releases` | 0.24 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

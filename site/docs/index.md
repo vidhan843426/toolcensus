@@ -1,6 +1,6 @@
 # ToolCensus — MCP ecosystem health report
 
-*Week 2026-50 · methodology v1.0.0 · 200 servers measured*
+*Week 2026-51 · methodology v1.0.0 · 200 servers measured*
 
 ToolCensus measures the **published metadata** of popular public MCP servers every week:
 supply-chain signals, how precisely tools are described, annotation adoption and how tool
@@ -11,15 +11,15 @@ definitions change over time. These are neutral measurements, not security verdi
 | Metric | This week |
 |---|---|
 | Servers measured | 200 |
-| Reached status `ok` | 47.0% |
-| Tools measured | 3315 |
-| Packages with npm provenance | 58.5% |
-| Packages with install scripts | 9.5% |
-| Tools declaring any annotation | 61.4% |
-| Servers with all tools annotated | 58.5% |
-| Tools with `additionalProperties: false` | 33.7% |
+| Reached status `ok` | 48.5% |
+| Tools measured | 3926 |
+| Packages with npm provenance | 59.5% |
+| Packages with install scripts | 10.0% |
+| Tools declaring any annotation | 54.9% |
+| Servers with all tools annotated | 55.7% |
+| Tools with `additionalProperties: false` | 29.2% |
 | Tools with non-printing code points | 0.0% |
-| Servers with a tool change vs previous week | 26.6% |
+| Servers with a tool change vs previous week | 26.8% |
 
 
 ## Trends

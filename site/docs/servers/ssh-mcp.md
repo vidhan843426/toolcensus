@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.31.1` |
+| Latest observed version | `2.33.0` |
 | Status | ok |
-| Weekly downloads | 16147 |
+| Weekly downloads | 17116 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:f6424add0505f32f` |
+| Surface hash | `sha256:d27cd2b5c20940af` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -25,8 +25,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 10 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 37 |
-| `median_days_between_releases` | 1.26 |
+| `releases_last_90d` | 36 |
+| `median_days_between_releases` | 1.49 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -46,7 +46,7 @@
 | `read-session-output` | readOnlyHint | yes | no | `effa976f34c7` |
 | `reload-config` | destructiveHint | no | no | `8bcb52f30c5c` |
 | `run-command` | destructiveHint | yes | no | `9e1a8618dd51` |
-| `sftp-download` | readOnlyHint | yes | no | `d7c53499d08b` |
+| `sftp-download` | readOnlyHint | yes | no | `2beb36893ff8` |
 | `sftp-download-file` | destructiveHint | yes | no | `0ec40a0a64b6` |
 | `sftp-list` | readOnlyHint | yes | no | `513abf5a13e0` |
 | `sftp-upload` | destructiveHint | yes | no | `7ceaea8ffd94` |
@@ -76,5 +76,6 @@
 | week 2026-50 | `2.29.0` → `2.31.1` | `sftp-upload` | input_schema_changed (schema_other) | schema changed |
 | week 2026-50 | `2.29.0` → `2.31.1` | `sftp-upload-file` | input_schema_changed (schema_other) | schema changed |
 | week 2026-50 | `2.29.0` → `2.31.1` | `signal-process` | input_schema_changed (schema_other) | schema changed |
+| week 2026-51 | `2.31.1` → `2.33.0` | `sftp-download` | description_changed | length 48 -&gt; 262 |
 
 

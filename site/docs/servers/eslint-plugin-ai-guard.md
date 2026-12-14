@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `1.4.10` |
 | Status | crashed |
-| Weekly downloads | 32222 |
+| Weekly downloads | 23588 |
 | Protocol version | — |
 | Registry entry | io.github.ai-guard-dev/ai-guard |
 | Surface hash | `—` |

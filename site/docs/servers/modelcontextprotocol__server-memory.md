@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `2.2.3` |
 | Status | ok |
-| Weekly downloads | 205549 |
+| Weekly downloads | 222974 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
 | Surface hash | `sha256:f0e6a2acaa6646ee` |

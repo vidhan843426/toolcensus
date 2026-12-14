@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `2.0.3` |
 | Status | requires_configuration |
-| Weekly downloads | 73296 |
+| Weekly downloads | 35431 |
 | Protocol version | — |
 | Registry entry | io.github.anyproto/anytype-mcp |
 | Surface hash | `—` |

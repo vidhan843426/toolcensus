@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.21.0` |
 | Status | requires_configuration |
-| Weekly downloads | 138800 |
+| Weekly downloads | 132523 |
 | Protocol version | — |
 | Registry entry | com.supabase/mcp |
 | Surface hash | `—` |

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.21.47` |
+| Latest observed version | `0.22.4` |
 | Status | ok |
-| Weekly downloads | 1656076 |
+| Weekly downloads | 1873263 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.callstack/agent-device |
-| Surface hash | `sha256:c4f3f452bccbd022` |
+| Surface hash | `sha256:26326a94080bc646` |
 
 
 
@@ -20,8 +20,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 117 |
-| `median_days_between_releases` | 0.68 |
+| `releases_last_90d` | 128 |
+| `median_days_between_releases` | 0.63 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -45,12 +45,12 @@
 | `capabilities` | destructiveHint, readOnlyHint | no | yes | `8d75523d6c30` |
 | `click` | destructiveHint, readOnlyHint | no | yes | `72dac4369e12` |
 | `clipboard` | destructiveHint, readOnlyHint | yes | yes | `18e57c3d4d3a` |
-| `close` | destructiveHint, readOnlyHint | no | yes | `8466d04d15e8` |
+| `close` | destructiveHint, readOnlyHint | no | yes | `6c23ff869b96` |
 | `debug` | destructiveHint, readOnlyHint | yes | yes | `e118c9c44cd7` |
 | `devices` | destructiveHint, readOnlyHint | no | yes | `d718e31706fb` |
-| `diff` | destructiveHint, readOnlyHint | yes | yes | `a5027a60103f` |
+| `diff` | destructiveHint, readOnlyHint | yes | yes | `e228ab8a108a` |
 | `doctor` | destructiveHint, readOnlyHint | no | yes | `612eaff093b2` |
-| `events` | destructiveHint, readOnlyHint | no | yes | `7d120a5506a9` |
+| `events` | destructiveHint, readOnlyHint | no | yes | `617046bb51e8` |
 | `fill` | destructiveHint, readOnlyHint | yes | yes | `3775ac397e8d` |
 | `find` | destructiveHint, readOnlyHint | yes | yes | `a6a4ac841037` |
 | `focus` | destructiveHint, readOnlyHint | yes | yes | `e95ce644b334` |
@@ -69,25 +69,25 @@
 | `logs` | destructiveHint, readOnlyHint | no | yes | `a9d40749a7f9` |
 | `longpress` | destructiveHint, readOnlyHint | no | yes | `e6c266e39468` |
 | `network` | destructiveHint, readOnlyHint | no | yes | `e8f3abc2abff` |
-| `open` | destructiveHint, readOnlyHint | no | yes | `78427512181c` |
+| `open` | destructiveHint, readOnlyHint | no | yes | `8f4701edc642` |
 | `orientation` | destructiveHint, readOnlyHint | yes | yes | `34645a14b806` |
-| `perf` | destructiveHint, readOnlyHint | yes | yes | `cb665327e82c` |
+| `perf` | destructiveHint, readOnlyHint | yes | yes | `8aba2ea3dec7` |
 | `press` | destructiveHint, readOnlyHint | no | yes | `dec0bd4ec15b` |
 | `push` | destructiveHint, readOnlyHint | yes | yes | `6e1ef9255339` |
 | `react-native` | destructiveHint, readOnlyHint | yes | yes | `4fc21b8ab469` |
 | `record` | destructiveHint, readOnlyHint | yes | yes | `771caad2a17b` |
 | `reinstall` | destructiveHint, readOnlyHint | yes | yes | `54e05a74e808` |
-| `replay` | destructiveHint, readOnlyHint | yes | yes | `3d7bab66f10a` |
-| `screenshot` | destructiveHint, readOnlyHint | no | yes | `735e80eefee2` |
+| `replay` | destructiveHint, readOnlyHint | yes | yes | `839f44934fd6` |
+| `screenshot` | destructiveHint, readOnlyHint | no | yes | `587018c95158` |
 | `scroll` | destructiveHint, readOnlyHint | yes | yes | `5cfdf0b84cba` |
-| `session` | destructiveHint, readOnlyHint | no | yes | `f2d456d297c5` |
+| `session` | destructiveHint, readOnlyHint | no | yes | `d13c64907026` |
 | `settings` | destructiveHint, readOnlyHint | yes | yes | `37ca0d63e8c8` |
 | `shake` | destructiveHint, readOnlyHint | no | yes | `e63d52b554b4` |
 | `shutdown` | destructiveHint, readOnlyHint | no | yes | `6b6a87af3d23` |
-| `snapshot` | destructiveHint, readOnlyHint | no | yes | `1fada285bec9` |
+| `snapshot` | destructiveHint, readOnlyHint | no | yes | `1d4933bfaeff` |
 | `swipe` | destructiveHint, readOnlyHint | yes | yes | `a67a8f9c6ad3` |
 | `telephony` | destructiveHint, readOnlyHint | yes | yes | `f2cbe18fc125` |
-| `test` | destructiveHint, readOnlyHint | yes | yes | `7439e3c51483` |
+| `test` | destructiveHint, readOnlyHint | yes | yes | `ea4f3b978d9e` |
 | `trace` | destructiveHint, readOnlyHint | yes | yes | `484304fa52dd` |
 | `trigger-app-event` | destructiveHint, readOnlyHint | yes | yes | `71202c22a679` |
 | `tv-remote` | destructiveHint, readOnlyHint | yes | yes | `b4d5d0862f38` |
@@ -420,5 +420,18 @@
 | week 2026-50 | `0.21.44` → `0.21.47` | `scroll` | input_schema_changed (schema_other) | property 'pixels': type changed |
 | week 2026-50 | `0.21.44` → `0.21.47` | `settings` | description_changed | length 203 -&gt; 211 |
 | week 2026-50 | `0.21.44` → `0.21.47` | `settings` | input_schema_changed (schema_other) | property 'setting': enum values added; property 'app' changed (annotations/descriptions) |
+| week 2026-51 | `0.21.47` → `0.22.4` | `close` | description_changed | length 968 -&gt; 2155 |
+| week 2026-51 | `0.21.47` → `0.22.4` | `close` | input_schema_changed (schema_other) | property 'shutdown' changed (annotations/descriptions) |
+| week 2026-51 | `0.21.47` → `0.22.4` | `diff` | input_schema_changed (schema_narrowed) | property 'out' removed |
+| week 2026-51 | `0.21.47` → `0.22.4` | `events` | description_changed | length 96 -&gt; 118 |
+| week 2026-51 | `0.21.47` → `0.22.4` | `open` | description_changed | length 1123 -&gt; 1239 |
+| week 2026-51 | `0.21.47` → `0.22.4` | `open` | input_schema_changed (schema_other) | property 'snapshot' added (optional); property 'foreground' removed; property 'waitMs' changed (annotations/descriptions) |
+| week 2026-51 | `0.21.47` → `0.22.4` | `perf` | input_schema_changed (schema_other) | property 'tracePath' changed (annotations/descriptions) |
+| week 2026-51 | `0.21.47` → `0.22.4` | `replay` | description_changed | length 219 -&gt; 455 |
+| week 2026-51 | `0.21.47` → `0.22.4` | `screenshot` | input_schema_changed (schema_other) | property 'path' changed (annotations/descriptions) |
+| week 2026-51 | `0.21.47` → `0.22.4` | `session` | input_schema_changed (schema_other) | property 'action' changed (annotations/descriptions) |
+| week 2026-51 | `0.21.47` → `0.22.4` | `snapshot` | description_changed | length 383 -&gt; 413 |
+| week 2026-51 | `0.21.47` → `0.22.4` | `snapshot` | input_schema_changed (schema_other) | property 'observeOnly' changed (annotations/descriptions) |
+| week 2026-51 | `0.21.47` → `0.22.4` | `test` | description_changed | length 96 -&gt; 332 |
 
 

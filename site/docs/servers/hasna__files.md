@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Latest observed version | `0.5.2` |
-| Status | crashed |
-| Weekly downloads | 14154 |
+| Status | install_failed |
+| Weekly downloads | 28428 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -25,7 +25,7 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 17 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 4 |
+| `releases_last_90d` | 3 |
 | `median_days_between_releases` | 0.12 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -34,7 +34,7 @@
 
 ## Tools (0)
 
-No tools observed (server closed the connection).
+No tools observed (4 npm error 404  '@hasna/connectors@1.4.3' is not in this registry. npm error 404 npm error 404 Note that you can also install from a npm error 404 tarball, folder, http url, or git url. npm error A …).
 
 ## Change history
 

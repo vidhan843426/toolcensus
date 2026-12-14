@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `2.7.0` |
 | Status | crashed |
-| Weekly downloads | 69934 |
+| Weekly downloads | 70846 |
 | Protocol version | — |
 | Registry entry | com.xcodebuildmcp/XcodeBuildMCP |
 | Surface hash | `—` |

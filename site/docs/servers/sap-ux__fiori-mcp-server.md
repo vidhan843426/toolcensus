@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.18.9` |
+| Latest observed version | `1.18.14` |
 | Status | ok |
-| Weekly downloads | 91514 |
+| Weekly downloads | 90440 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.SAP/fiori-mcp-server |
 | Surface hash | `sha256:d72cb551973a2da3` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 5 |
-| `releases_last_90d` | 49 |
-| `median_days_between_releases` | 1.29 |
+| `releases_last_90d` | 50 |
+| `median_days_between_releases` | 1.3 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

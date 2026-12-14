@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.38.3` |
+| Latest observed version | `2.38.4` |
 | Status | ok |
-| Weekly downloads | 19829 |
+| Weekly downloads | 14529 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.TencentCloudBase/cloudbase-mcp |
-| Surface hash | `sha256:981cb909d0ccc44f` |
+| Surface hash | `sha256:ca5491b6a135c933` |
 
 !!! tip "Improvement hints"
     - Consider `additionalProperties: false` on the input schema of 40 tool(s) so unexpected arguments are rejected.
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 16 |
-| `releases_last_90d` | 29 |
-| `median_days_between_releases` | 1.05 |
+| `releases_last_90d` | 25 |
+| `median_days_between_releases` | 1.06 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -46,7 +46,7 @@
 | `manageCloudRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `926858b157da` |
 | `manageDataModel` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b88824712378` |
 | `manageEnv` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e86d3550b1ca` |
-| `manageFunctions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a3e4df633895` |
+| `manageFunctions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0b0fbf5f30c4` |
 | `manageGateway` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `50ccc1740573` |
 | `manageHosting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e275937f6a1b` |
 | `manageLogs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d602125140b2` |
@@ -60,7 +60,7 @@
 | `queryApps` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `a5703f1eccba` |
 | `queryCloudRun` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `16d473a1d51c` |
 | `queryEnv` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8b7cb5763ccd` |
-| `queryFunctions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7bd47bb50af5` |
+| `queryFunctions` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `0755e453a4ef` |
 | `queryGateway` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `7900b38e0e75` |
 | `queryHosting` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b4d755024ed8` |
 | `queryLogs` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9fe5fdff418f` |
@@ -134,5 +134,8 @@
 | week 2026-47 | `2.37.5` → `2.37.7` | `queryPermissions` | description_changed | length 1167 -&gt; 1225 |
 | week 2026-48 | `2.37.7` → `2.37.9` | `manageAppAuth` | description_changed | length 677 -&gt; 705 |
 | week 2026-48 | `2.37.7` → `2.37.9` | `manageFunctions` | input_schema_changed (schema_other) | property 'replaceAll' added (optional); property 'dryRun' changed (annotations/descriptions) |
+| week 2026-51 | `2.38.3` → `2.38.4` | `manageFunctions` | input_schema_changed (schema_other) | property 'code' changed (annotations/descriptions) |
+| week 2026-51 | `2.38.3` → `2.38.4` | `queryFunctions` | description_changed | length 1464 -&gt; 1571 |
+| week 2026-51 | `2.38.3` → `2.38.4` | `queryFunctions` | input_schema_changed (schema_other) | property 'functionName' changed (annotations/descriptions) |
 
 

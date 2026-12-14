@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.3.3` |
 | Status | ok |
-| Weekly downloads | 75362 |
+| Weekly downloads | 75033 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.UI5/mcp-server |
 | Surface hash | `sha256:1fba53a36e015611` |
@@ -23,7 +23,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 15 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 6 |
+| `releases_last_90d` | 4 |
 | `median_days_between_releases` | 10.96 |
 | `repo_linked` | True |
 | `registry_listed` | True |

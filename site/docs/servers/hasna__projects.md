@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `1.3.3` |
 | Status | install_failed |
-| Weekly downloads | 20056 |
+| Weekly downloads | 28542 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -34,7 +34,7 @@
 
 ## Tools (0)
 
-No tools observed ( 404 npm error 404  '@hasna/secrets@0.4.2' is not in this registry. npm error 404 npm error 404 Note that you can also install from a npm error 404 tarball, folder, http url, or git url. npm error A …).
+No tools observed (pm error 404  '@hasna/conversations@0.7.8' is not in this registry. npm error 404 npm error 404 Note that you can also install from a npm error 404 tarball, folder, http url, or git url. npm error A …).
 
 ## Change history
 

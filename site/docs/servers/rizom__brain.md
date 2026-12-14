@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.2.0-alpha.912` |
+| Latest observed version | `0.2.0-alpha.1023` |
 | Status | crashed |
-| Weekly downloads | 19233 |
+| Weekly downloads | 27744 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -21,10 +21,10 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 13 |
+| `direct_dependency_count` | 15 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 550 |
-| `median_days_between_releases` | 0.05 |
+| `releases_last_90d` | 633 |
+| `median_days_between_releases` | 0.04 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 

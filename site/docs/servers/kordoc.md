@@ -2,17 +2,17 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.25.54` |
-| Status | ok |
-| Weekly downloads | 128988 |
-| Protocol version | 2025-11-25 |
-| Registry entry | io.github.chrisryugj/kordoc |
-| Surface hash | `sha256:cb7bdc4562f4cb20` |
+| Latest observed version | `4.25.87` |
+| Status | requires_configuration |
+| Weekly downloads | 115831 |
+| Protocol version | — |
+| Registry entry | not listed |
+| Surface hash | `—` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 23 of 23 tools.
-    - Consider `additionalProperties: false` on the input schema of 23 tool(s) so unexpected arguments are rejected.
+    - Consider listing the server in the official MCP Registry.
+    - The server did not start without configuration. Consider advertising tool definitions even when credentials are missing, so clients can inspect them before configuring.
 
 
 
@@ -25,42 +25,16 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 6 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 236 |
-| `median_days_between_releases` | 0.22 |
+| `releases_last_90d` | 268 |
+| `median_days_between_releases` | 0.21 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (23)
+## Tools (0)
 
-| Tool | Annotations | Required declared | additionalProperties false | Tool hash |
-|---|---|---|---|---|
-| `add_memo` | — | yes | no | `09ccffb1411f` |
-| `agency_pack_info` | — | yes | no | `9ba790116f55` |
-| `build_agency_pack` | — | yes | no | `9267f64f5fcf` |
-| `compare_documents` | — | yes | no | `ecc7a56f5b3c` |
-| `convert_to_hwpx` | — | yes | no | `f94f48ea313f` |
-| `crop_regions` | — | yes | no | `2cac515f87f9` |
-| `detect_format` | — | yes | no | `a8140236d5f9` |
-| `extract_profile` | — | yes | no | `b5a8a4f9bfbe` |
-| `extract_tables` | — | yes | no | `fd1e8551b417` |
-| `fill_form` | — | no | no | `a395e9c60318` |
-| `generate_document` | — | yes | no | `bc5dba47655a` |
-| `lint_document` | — | no | no | `6da7d10df0a1` |
-| `parse_chunks` | — | yes | no | `a868c7b00772` |
-| `parse_document` | — | yes | no | `7e612c7adb93` |
-| `parse_form` | — | yes | no | `70c8b5e46ec8` |
-| `parse_metadata` | — | yes | no | `53baa333e95b` |
-| `parse_pages` | — | yes | no | `d118c1741afc` |
-| `parse_table` | — | yes | no | `71db4d02e532` |
-| `patch_document` | — | yes | no | `62b435731090` |
-| `place_seal` | — | yes | no | `e5c3b2684e84` |
-| `redact_document` | — | yes | no | `a7140d739a49` |
-| `render_document` | — | yes | no | `dd59fdee55a1` |
-| `writing_guide` | — | no | no | `2db4f8b38de0` |
-
-
+No tools observed (server closed the connection).
 
 ## Change history
 

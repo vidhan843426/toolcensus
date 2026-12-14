@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.0.1` |
+| Latest observed version | `3.0.3` |
 | Status | crashed |
-| Weekly downloads | 262230 |
+| Weekly downloads | 276583 |
 | Protocol version | — |
 | Registry entry | com.microsoft/azure |
 | Surface hash | `—` |

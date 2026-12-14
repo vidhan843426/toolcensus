@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.52.0` |
+| Latest observed version | `0.59.0` |
 | Status | ok |
-| Weekly downloads | 10545 |
+| Weekly downloads | 13996 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:8345ae403a4c3bed` |
+| Surface hash | `sha256:29fed2e4abc93137` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -26,8 +26,8 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 33 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 38 |
-| `median_days_between_releases` | 1.15 |
+| `releases_last_90d` | 41 |
+| `median_days_between_releases` | 0.73 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -56,7 +56,7 @@
 | `debug_remove-probe` | — | yes | yes | `c887a715f038` |
 | `debug_resolve-source-location` | — | yes | yes | `912ab037cc36` |
 | `debug_status` | — | no | no | `57cbf99dced9` |
-| `execute` | — | yes | yes | `2d78b0b65e2e` |
+| `execute` | — | yes | yes | `f78d3ea05ada` |
 | `flush` | — | no | yes | `a4145fd39019` |
 | `interaction_click` | — | yes | yes | `f1de5a6e8a99` |
 | `interaction_drag` | — | yes | yes | `d3dba3eb5a4b` |
@@ -82,19 +82,19 @@
 | `o11y_set-trace-context` | — | no | yes | `3e9ce55de363` |
 | `react_get-component-for-element` | — | no | yes | `85bc613a2e0e` |
 | `react_get-element-for-component` | — | no | yes | `3a7b78a1bbe4` |
-| `scenario-add` | — | yes | yes | `6cc4863a99ea` |
+| `scenario-add` | — | yes | yes | `abbd5d41bf0c` |
 | `scenario-delete` | — | yes | yes | `e9c2a8662e4a` |
 | `scenario-list` | — | no | yes | `07e37d2c52d0` |
 | `scenario-recorded-actions` | — | no | yes | `cb4829dd9195` |
-| `scenario-run` | — | yes | yes | `3e86cbd70154` |
+| `scenario-run` | — | yes | yes | `dd5c4b448171` |
 | `scenario-search` | — | yes | yes | `00ef2b1bc4ea` |
-| `scenario-update` | — | yes | yes | `e700f157ffc9` |
+| `scenario-update` | — | yes | yes | `5f4e9fed11d5` |
 | `secrets_list` | — | no | no | `45d88d281c8e` |
 | `stub_clear` | — | no | yes | `af1065677435` |
 | `stub_intercept-http-request` | — | yes | yes | `9f23a6762d5d` |
 | `stub_list` | — | no | no | `d45181dff217` |
 | `stub_mock-http-response` | — | yes | yes | `657bab15955e` |
-| `sync_wait-for-network-idle` | — | no | yes | `63df354ca474` |
+| `sync_wait-for-network-idle` | — | no | yes | `711c33d81c0a` |
 
 
 

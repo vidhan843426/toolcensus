@@ -2,17 +2,17 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.80.12` |
+| Latest observed version | `3.88.0` |
 | Status | ok |
-| Weekly downloads | 17470 |
+| Weekly downloads | 13357 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:e9a513b66f9db28e` |
+| Surface hash | `sha256:c91543d8fb323b26` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 394 of 394 tools.
-    - Consider `additionalProperties: false` on the input schema of 357 tool(s) so unexpected arguments are rejected.
+    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 400 of 400 tools.
+    - Consider `additionalProperties: false` on the input schema of 361 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -23,16 +23,16 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 27 |
+| `direct_dependency_count` | 29 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 133 |
+| `releases_last_90d` | 137 |
 | `median_days_between_releases` | 0.04 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
 
 
-## Tools (394)
+## Tools (400)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
@@ -47,8 +47,8 @@
 | `agent_update` | — | yes | no | `e6d2e98ad4ad` |
 | `agentdb_batch` | — | yes | no | `569f06c4778f` |
 | `agentdb_causal-edge` | — | yes | no | `4c0625fde991` |
-| `agentdb_causal-edge-delete` | — | yes | no | `b36a6efac220` |
-| `agentdb_causal-node-delete` | — | yes | no | `a27d12f64ba7` |
+| `agentdb_causal-edge-delete` | — | yes | no | `7b53b1046e65` |
+| `agentdb_causal-node-delete` | — | yes | no | `91dd37cd8cdb` |
 | `agentdb_consolidate` | — | no | no | `0c23943625b3` |
 | `agentdb_context-synthesize` | — | yes | no | `1ac8273b7fb3` |
 | `agentdb_controllers` | — | no | no | `c158217c9fca` |
@@ -152,7 +152,7 @@
 | `embeddings_compare` | — | yes | no | `1ac9bab32aee` |
 | `embeddings_generate` | — | yes | no | `013078017615` |
 | `embeddings_hyperbolic` | — | no | no | `8290026b3e28` |
-| `embeddings_init` | — | no | no | `9abebff47001` |
+| `embeddings_init` | — | no | no | `344ed095afa3` |
 | `embeddings_neural` | — | no | no | `42ed8174ee54` |
 | `embeddings_rabitq_build` | — | no | no | `017697158c0e` |
 | `embeddings_rabitq_search` | — | yes | no | `6e0dd883c1d9` |
@@ -250,7 +250,7 @@
 | `mcp_status` | — | no | no | `ff5860ec510e` |
 | `mcp_stop` | — | no | no | `6c127e3e7a08` |
 | `memory_bridge_status` | — | no | no | `982430194597` |
-| `memory_cleanup` | — | no | no | `45f23983e634` |
+| `memory_cleanup` | — | no | no | `3987623d66bd` |
 | `memory_compress` | — | no | no | `92e3977e5e11` |
 | `memory_delete` | — | yes | no | `399c35edc064` |
 | `memory_detailed-stats` | — | no | no | `dcfab0f25b1e` |
@@ -298,6 +298,12 @@
 | `performance_optimize` | — | no | no | `dae3ec52ff5e` |
 | `performance_profile` | — | no | no | `63edefd19268` |
 | `performance_report` | — | no | no | `08d6e9036900` |
+| `phone_daemon` | — | yes | no | `170202c9218a` |
+| `phone_devices` | — | no | no | `af551db72dc4` |
+| `phone_pair` | — | no | no | `caca6a988506` |
+| `phone_revoke` | — | yes | no | `5a7dbf66cae5` |
+| `phone_setup` | — | no | no | `be1c43f41275` |
+| `phone_status` | — | no | no | `d06e91b26aae` |
 | `policy_evaluate` | — | yes | no | `73b4732410f8` |
 | `policy_status` | — | no | no | `ccbf76606008` |
 | `progress_check` | — | no | no | `d3c4de10a552` |

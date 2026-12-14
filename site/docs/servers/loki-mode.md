@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `11.199.0` |
+| Latest observed version | `11.245.0` |
 | Status | requires_configuration |
-| Weekly downloads | 17173 |
+| Weekly downloads | 20202 |
 | Protocol version | — |
 | Registry entry | io.github.asklokesh/loki-mode |
 | Surface hash | `—` |
@@ -23,9 +23,9 @@
 | `has_provenance` | False |
 | `has_install_scripts` | True |
 | `install_scripts` | ['postinstall'] |
-| `direct_dependency_count` | 1 |
+| `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 573 |
+| `releases_last_90d` | 590 |
 | `median_days_between_releases` | 0.03 |
 | `repo_linked` | True |
 | `registry_listed` | True |

@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.9.1` |
+| Latest observed version | `2.9.3` |
 | Status | ok |
-| Weekly downloads | 27612 |
+| Weekly downloads | 31566 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.browserstack/mcp-server |
 | Surface hash | `sha256:d2e4aab6bc9276ef` |
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 113 |
-| `median_days_between_releases` | 0.56 |
+| `releases_last_90d` | 96 |
+| `median_days_between_releases` | 0.58 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

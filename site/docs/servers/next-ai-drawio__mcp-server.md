@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.4.15` |
 | Status | ok |
-| Weekly downloads | 45953 |
+| Weekly downloads | 78495 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.DayuanJiang/next-ai-drawio |
 | Surface hash | `sha256:3d013c6aca885c91` |

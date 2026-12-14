@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.1.0` |
+| Latest observed version | `2.2.0` |
 | Status | requires_configuration |
-| Weekly downloads | 391741 |
+| Weekly downloads | 720766 |
 | Protocol version | — |
 | Registry entry | io.github.bytebase/dbhub |
 | Surface hash | `—` |
@@ -22,7 +22,7 @@
 | `has_install_scripts` | False |
 | `install_scripts` | — |
 | `direct_dependency_count` | 9 |
-| `maintainer_count` | 4 |
+| `maintainer_count` | 5 |
 | `releases_last_90d` | 15 |
 | `median_days_between_releases` | 3.25 |
 | `repo_linked` | True |

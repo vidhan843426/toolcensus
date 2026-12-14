@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `1.14.0` |
 | Status | ok |
-| Weekly downloads | 37397 |
+| Weekly downloads | 31170 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.draw/mcp |
 | Surface hash | `sha256:b4fc60285deaceb4` |

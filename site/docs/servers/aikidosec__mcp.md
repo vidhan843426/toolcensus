@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.0.36` |
+| Latest observed version | `1.0.37` |
 | Status | ok |
-| Weekly downloads | 97990 |
+| Weekly downloads | 90867 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:934d388b1a3651ab` |
+| Surface hash | `sha256:288a08e940f1a382` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -27,7 +27,7 @@
 | `direct_dependency_count` | 7 |
 | `maintainer_count` | 2 |
 | `releases_last_90d` | 14 |
-| `median_days_between_releases` | 6.96 |
+| `median_days_between_releases` | 7.04 |
 | `repo_linked` | False |
 | `registry_listed` | False |
 
@@ -43,7 +43,7 @@
 | `aikido_full_scan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b08ad1dc8f12` |
 | `aikido_ignore_issue` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `74005dcc51fb` |
 | `aikido_issues_list` | destructiveHint, openWorldHint, readOnlyHint | no | no | `16d8517491ca` |
-| `aikido_login` | destructiveHint, openWorldHint, readOnlyHint | no | no | `c06b5a01c0b9` |
+| `aikido_login` | destructiveHint, openWorldHint, readOnlyHint | no | no | `c370cfd92cc8` |
 | `aikido_oss_dependency_scan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `42f42d76cdc7` |
 | `aikido_scan_paths` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `910cf51d697c` |
 | `aikido_snooze_issue` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ed3003101bec` |
@@ -61,5 +61,6 @@
 | week 2026-46 | `1.0.33` → `1.0.34` | `aikido_deep_review_status` | tool_added |  |
 | week 2026-46 | `1.0.33` → `1.0.34` | `aikido_snooze_issue` | description_changed | length 350 -&gt; 522 |
 | week 2026-46 | `1.0.33` → `1.0.34` | `aikido_snooze_issue` | input_schema_changed (schema_other) | property 'snooze_until_date' added (optional); property 'duration' no longer required; property 'duration' changed (annotations/descriptions) |
+| week 2026-51 | `1.0.36` → `1.0.37` | `aikido_login` | input_schema_changed (schema_other) | property 'region' changed (annotations/descriptions) |
 
 

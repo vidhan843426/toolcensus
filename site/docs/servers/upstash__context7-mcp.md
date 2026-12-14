@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.9.7` |
+| Latest observed version | `4.9.9` |
 | Status | ok |
-| Weekly downloads | 1566033 |
+| Weekly downloads | 1440964 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:adb39cd543c4195a` |
+| Surface hash | `sha256:d4e8309704557540` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -25,8 +25,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 13 |
 | `maintainer_count` | 8 |
-| `releases_last_90d` | 31 |
-| `median_days_between_releases` | 2.96 |
+| `releases_last_90d` | 29 |
+| `median_days_between_releases` | 2.85 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -36,8 +36,8 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `query-docs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `195cd37f040b` |
-| `resolve-library-id` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f23044e56915` |
+| `query-docs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `9298578c4ef1` |
+| `resolve-library-id` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fe33c5a39923` |
 
 
 
@@ -50,5 +50,7 @@
 | week 2026-49 | `4.7.3` → `4.9.1` | `resolve-library-id` | description_changed | length 2006 -&gt; 1839 |
 | week 2026-50 | `4.9.1` → `4.9.7` | `query-docs` | description_changed | length 784 -&gt; 1055 |
 | week 2026-50 | `4.9.1` → `4.9.7` | `resolve-library-id` | description_changed | length 1839 -&gt; 1864 |
+| week 2026-51 | `4.9.7` → `4.9.9` | `query-docs` | other_changed | title or other top-level field changed |
+| week 2026-51 | `4.9.7` → `4.9.9` | `resolve-library-id` | other_changed | title or other top-level field changed |
 
 

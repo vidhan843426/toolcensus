@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.52.206` |
+| Latest observed version | `0.52.208` |
 | Status | ok |
-| Weekly downloads | 16182 |
+| Weekly downloads | 32028 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.artokun/comfyui-mcp |
-| Surface hash | `sha256:8bf1f4cb722e090c` |
+| Surface hash | `sha256:48cdb9210ef48d21` |
 
 !!! tip "Improvement hints"
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 38 of 41 tools.
@@ -22,9 +22,9 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 10 |
+| `direct_dependency_count` | 9 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 9 |
+| `releases_last_90d` | 10 |
 | `median_days_between_releases` | 0.04 |
 | `repo_linked` | True |
 | `registry_listed` | True |
@@ -45,7 +45,7 @@
 | `comfy_cli` | — | yes | no | `d085084b7e1d` |
 | `create_workflow` | — | yes | no | `4b5ba602d738` |
 | `describe_tool` | — | no | no | `dc92d894996b` |
-| `download_model` | destructiveHint, idempotentHint, openWorldHint | yes | no | `aeff22079210` |
+| `download_model` | destructiveHint, idempotentHint, openWorldHint | yes | no | `7892f82f3293` |
 | `enqueue_workflow` | — | yes | no | `024ca07aa808` |
 | `generate_image` | — | yes | no | `7bc99a6505e0` |
 | `get_defaults` | — | yes | no | `58bc5ff571c3` |
@@ -61,19 +61,19 @@
 | `list_packs` | — | yes | no | `6154a5f28e79` |
 | `list_tools` | — | no | no | `7f60c20e8f03` |
 | `model_metadata` | — | yes | no | `2806897cb32c` |
-| `node_pack` | — | yes | no | `153c48992297` |
+| `node_pack` | — | yes | no | `3e2cf1c478ae` |
 | `node_snapshot` | — | yes | no | `904eac33bcd1` |
 | `queue` | — | yes | no | `4103079910f7` |
 | `report_issue` | — | yes | no | `f2184023eb59` |
-| `restart_comfyui` | — | yes | no | `827d9d58b498` |
+| `restart_comfyui` | — | yes | no | `e15641cddade` |
 | `runpod` | destructiveHint, idempotentHint, openWorldHint | yes | no | `41019f356692` |
 | `runpod_watch` | — | yes | no | `3f543ae39b1a` |
 | `save_workflow` | — | yes | no | `e156c8fb7fa7` |
 | `search_custom_nodes` | — | yes | no | `e666874b48b4` |
 | `train_doctor` | — | yes | no | `ba61a88ff8ed` |
-| `train_prepare_dataset` | — | yes | no | `2dd772c2957e` |
+| `train_prepare_dataset` | — | yes | no | `eb4b138e1a64` |
 | `train_start` | — | yes | no | `34fd689dc3ba` |
-| `upload_image` | — | yes | no | `e2f63571a45f` |
+| `upload_image` | — | yes | no | `0bdd85c47289` |
 | `visualize_workflow` | — | yes | no | `dc6fb2d4b3d2` |
 | `workspace` | — | yes | no | `b242ca524720` |
 
@@ -81,4 +81,13 @@
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-51 | `0.52.206` → `0.52.208` | `download_model` | description_changed | length 8972 -&gt; 9703 |
+| week 2026-51 | `0.52.206` → `0.52.208` | `node_pack` | description_changed | length 6224 -&gt; 6310 |
+| week 2026-51 | `0.52.206` → `0.52.208` | `restart_comfyui` | description_changed | length 1338 -&gt; 3430 |
+| week 2026-51 | `0.52.206` → `0.52.208` | `restart_comfyui` | input_schema_changed (schema_widened) | property 'action': enum values added |
+| week 2026-51 | `0.52.206` → `0.52.208` | `train_prepare_dataset` | description_changed | length 3487 -&gt; 3614 |
+| week 2026-51 | `0.52.206` → `0.52.208` | `upload_image` | input_schema_changed (schema_other) | property 'destination' changed (annotations/descriptions) |
+
+

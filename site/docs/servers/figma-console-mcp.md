@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.5.1` |
+| Latest observed version | `2.5.2` |
 | Status | ok |
-| Weekly downloads | 49109 |
+| Weekly downloads | 33294 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:c22f6081f077c0a6` |
+| Surface hash | `sha256:a54bba2167efd65e` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -24,7 +24,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 11 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 37 |
+| `releases_last_90d` | 38 |
 | `median_days_between_releases` | 0.65 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -39,32 +39,32 @@
 | `figma_bind_tokens` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f008529c5ae2` |
 | `figma_call` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f729d535a899` |
 | `figma_capture_screenshot` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d047b2e5447a` |
-| `figma_clone_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `1353a7f26486` |
+| `figma_clone_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4676407185d8` |
 | `figma_create_child` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4a9e62d4f927` |
 | `figma_delete_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e62a01e65892` |
 | `figma_diagnose` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `535cc9e9f4fb` |
 | `figma_enable_toolsets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `13c702677a62` |
-| `figma_execute` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3774703bb886` |
-| `figma_get_design_system_summary` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5bf1dac0e9de` |
+| `figma_execute` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f2c0bf94cada` |
+| `figma_get_design_system_summary` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `fa0119a8d742` |
 | `figma_get_selection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `9a55aa210afd` |
 | `figma_get_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3d70cbe2a620` |
 | `figma_get_text_styles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3a4bf3200ff1` |
-| `figma_get_variables` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `43961afa5e74` |
-| `figma_instantiate_component` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `a98f1ca0eb67` |
-| `figma_lint_design` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `83919539fc82` |
+| `figma_get_variables` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `1f88d1f7ea78` |
+| `figma_instantiate_component` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `df7573f1c267` |
+| `figma_lint_design` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5edda4982c15` |
 | `figma_list_open_files` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `456efbbe965e` |
 | `figma_move_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6abb1ab8d8ee` |
 | `figma_navigate` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7a4c5d94177e` |
 | `figma_reconnect` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5424e23f296c` |
 | `figma_rename_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `dbc5c242964e` |
-| `figma_resize_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `883b84b1e2af` |
-| `figma_resolve_components` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2b9e22b9f98e` |
+| `figma_resize_node` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `948efd67c7d1` |
+| `figma_resolve_components` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `32aefdb0eb83` |
 | `figma_search_components` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `654644ed8921` |
 | `figma_set_fills` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fa0f03f155a6` |
-| `figma_set_instance_properties` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `77cbcf41559b` |
+| `figma_set_instance_properties` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `83a3fbffb0c4` |
 | `figma_set_layout` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `64ee9bcd779a` |
 | `figma_set_strokes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `8482287df0cf` |
-| `figma_set_text` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e4d870e13a78` |
+| `figma_set_text` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0c8aa47873af` |
 
 
 
@@ -370,5 +370,20 @@
 | week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_text` | description_changed | length 467 -&gt; 273 |
 | week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_text` | input_schema_changed (schema_other) | property 'fontFamily' changed (annotations/descriptions) |
 | week 2026-49 | `1.46.0` → `2.5.0` | `figma_set_text` | annotations_changed |  |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_clone_node` | description_changed | length 75 -&gt; 206 |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_clone_node` | input_schema_changed (schema_widened) | property 'parentId' added (optional) |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_execute` | description_changed | length 689 -&gt; 1237 |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_execute` | input_schema_changed (schema_widened) | property 'parentId' added (optional) |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_get_design_system_summary` | description_changed | length 288 -&gt; 412 |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_get_variables` | input_schema_changed (schema_other) | property 'resolveAliases' changed (annotations/descriptions) |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_instantiate_component` | description_changed | length 233 -&gt; 376 |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_instantiate_component` | input_schema_changed (schema_other) | property 'parentId' changed (annotations/descriptions) |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_lint_design` | description_changed | length 487 -&gt; 733 |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_resize_node` | description_changed | length 118 -&gt; 391 |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_resize_node` | input_schema_changed (schema_widened) | property 'allowSizingChange' added (optional) |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_resolve_components` | description_changed | length 518 -&gt; 549 |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_resolve_components` | input_schema_changed (schema_other) | property 'onUnclear' changed (annotations/descriptions) |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_set_instance_properties` | description_changed | length 269 -&gt; 345 |
+| week 2026-51 | `2.5.1` → `2.5.2` | `figma_set_text` | description_changed | length 273 -&gt; 394 |
 
 

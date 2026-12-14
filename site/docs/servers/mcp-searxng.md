@@ -2,15 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.12.0` |
+| Latest observed version | `2.13.0` |
 | Status | ok |
-| Weekly downloads | 14494 |
+| Weekly downloads | 17251 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.ihor-sokoliuk/mcp-searxng |
-| Surface hash | `sha256:2188582ed687d451` |
+| Registry entry | not listed |
+| Surface hash | `sha256:8660c85610449f1c` |
 
 !!! tip "Improvement hints"
-    - Consider `additionalProperties: false` on the input schema of 4 tool(s) so unexpected arguments are rejected.
+    - Consider listing the server in the official MCP Registry.
+    - Consider `additionalProperties: false` on the input schema of 5 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -23,20 +24,21 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 14 |
-| `median_days_between_releases` | 2.13 |
+| `releases_last_90d` | 13 |
+| `median_days_between_releases` | 2.15 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (4)
+## Tools (5)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `searxng_instance_info` | openWorldHint, readOnlyHint | no | no | `8898f6303440` |
-| `searxng_search_suggestions` | openWorldHint, readOnlyHint | yes | no | `1616ab1f714a` |
-| `searxng_web_search` | openWorldHint, readOnlyHint | yes | no | `dcf3b1d05095` |
+| `reverse_image_search` | openWorldHint, readOnlyHint | yes | no | `2ec159f09a43` |
+| `searxng_instance_info` | openWorldHint, readOnlyHint | no | no | `9f4960924392` |
+| `searxng_search_suggestions` | openWorldHint, readOnlyHint | yes | no | `002f54a525b9` |
+| `searxng_web_search` | openWorldHint, readOnlyHint | yes | no | `b21e98d013a5` |
 | `web_url_read` | openWorldHint, readOnlyHint | yes | no | `4d765a61d29e` |
 
 

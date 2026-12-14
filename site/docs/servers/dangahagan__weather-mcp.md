@@ -2,14 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.72.0` |
+| Latest observed version | `1.82.6` |
 | Status | ok |
-| Weekly downloads | 24625 |
+| Weekly downloads | 21305 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.dgahagan/weather-mcp |
-| Surface hash | `sha256:e166ee431ba6b279` |
+| Registry entry | not listed |
+| Surface hash | `sha256:d32c3a81c4d237f7` |
 
 !!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
     - Consider `additionalProperties: false` on the input schema of 5 tool(s) so unexpected arguments are rejected.
 
 
@@ -23,10 +24,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 11 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 200 |
-| `median_days_between_releases` | 0.12 |
+| `releases_last_90d` | 258 |
+| `median_days_between_releases` | 0.09 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
@@ -35,8 +36,8 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `check_service_status` | openWorldHint, readOnlyHint | no | no | `68237c7a2522` |
-| `get_alerts` | openWorldHint, readOnlyHint | no | no | `8fe67f1439e6` |
-| `get_current_conditions` | openWorldHint, readOnlyHint | no | no | `386a3a3266c1` |
+| `get_alerts` | openWorldHint, readOnlyHint | no | no | `66a72aa2e583` |
+| `get_current_conditions` | openWorldHint, readOnlyHint | no | no | `7e8a89c6720e` |
 | `get_forecast` | openWorldHint, readOnlyHint | no | no | `46742d7d49b8` |
 | `get_weather_summary` | openWorldHint, readOnlyHint | no | no | `505245b10b7e` |
 | `search_location` | openWorldHint, readOnlyHint | yes | no | `20fdc4ee38d9` |
@@ -48,5 +49,7 @@
 | Observed | Version | Tool | Change | Details |
 |---|---|---|---|---|
 | week 2026-50 | `1.52.0` → `1.72.0` | `get_alerts` | description_changed | length 727 -&gt; 900 |
+| week 2026-51 | `1.72.0` → `1.82.6` | `get_alerts` | description_changed | length 900 -&gt; 1049 |
+| week 2026-51 | `1.72.0` → `1.82.6` | `get_current_conditions` | input_schema_changed (schema_other) | property 'source' changed (annotations/descriptions) |
 
 

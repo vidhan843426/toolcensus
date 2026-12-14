@@ -2,16 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.22.1` |
+| Latest observed version | `1.23.0` |
 | Status | ok |
-| Weekly downloads | 77386 |
+| Weekly downloads | 112900 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:a8e4689dc9dbf312` |
+| Surface hash | `sha256:42a9c118846e96b5` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
-    - Consider `additionalProperties: false` on the input schema of 9 tool(s) so unexpected arguments are rejected.
+    - Consider `additionalProperties: false` on the input schema of 11 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -24,17 +24,19 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 11 |
 | `maintainer_count` | 9 |
-| `releases_last_90d` | 8 |
-| `median_days_between_releases` | 0.11 |
+| `releases_last_90d` | 9 |
+| `median_days_between_releases` | 0.13 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
 
 
-## Tools (9)
+## Tools (11)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
+| `netlify-agent-runner-services-reader` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `b484ca7ce5b6` |
+| `netlify-agent-runner-services-updater` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `968231781c87` |
 | `netlify-deploy-services-reader` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `93fac3c9647d` |
 | `netlify-deploy-services-updater` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d9af217e4328` |
 | `netlify-extension-services-reader` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `cc9c875f0e08` |
@@ -49,4 +51,9 @@
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-51 | `1.22.1` → `1.23.0` | `netlify-agent-runner-services-reader` | tool_added |  |
+| week 2026-51 | `1.22.1` → `1.23.0` | `netlify-agent-runner-services-updater` | tool_added |  |
+
+
