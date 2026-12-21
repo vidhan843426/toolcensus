@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.18.0` |
 | Status | ok |
-| Weekly downloads | 35861 |
+| Weekly downloads | 33679 |
 | Protocol version | 2025-11-25 |
 | Registry entry | dev.openpencil/mcp |
 | Surface hash | `sha256:ce6773d97d3abdca` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 17 |
-| `median_days_between_releases` | 1.77 |
+| `releases_last_90d` | 21 |
+| `median_days_between_releases` | 1.16 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

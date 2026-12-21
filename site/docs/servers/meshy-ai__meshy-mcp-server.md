@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.6.13` |
+| Latest observed version | `0.7.0` |
 | Status | ok |
-| Weekly downloads | 24831 |
+| Weekly downloads | 28789 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:85130e88c7fd89be` |
+| Surface hash | `sha256:1d009bb57e87e54d` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -24,44 +24,45 @@
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 4 |
 | `releases_last_90d` | 15 |
-| `median_days_between_releases` | 4.57 |
+| `median_days_between_releases` | 5.32 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
 
 
-## Tools (28)
+## Tools (29)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `meshy_analyze_printability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `779ca2397b36` |
-| `meshy_animate` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6afca9995053` |
-| `meshy_auto_split` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6257f735f901` |
-| `meshy_cancel_task` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c106efc94b6a` |
-| `meshy_check_balance` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `34979cfea20f` |
-| `meshy_convert` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8ab5b7f5d341` |
+| `meshy_animate` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8fcb079b5690` |
+| `meshy_auto_split` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9719a23627e1` |
+| `meshy_cancel_task` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `01f1a2844851` |
+| `meshy_check_balance` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `e2c5af91a665` |
+| `meshy_convert` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `149fed5e8625` |
 | `meshy_creative_lab` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c954b91bca02` |
-| `meshy_download_model` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b573115f09bb` |
-| `meshy_get_task_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `672d88f035b0` |
-| `meshy_image_to_3d` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `db9c14c941e1` |
-| `meshy_image_to_image` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4ca663814a66` |
+| `meshy_download_model` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9cfb3383af2a` |
+| `meshy_get_task_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a71d5d094896` |
+| `meshy_image_to_3d` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `91ff14f53d23` |
+| `meshy_image_to_image` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f7fa16575bd3` |
 | `meshy_list_animations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `1c276742f78d` |
-| `meshy_list_models` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `c974bbeb0d5d` |
-| `meshy_list_tasks` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `030057d2719a` |
+| `meshy_list_models` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `1fb5b9d74f68` |
+| `meshy_list_tasks` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `5777f480ab9f` |
 | `meshy_list_usage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `9782ee2594b2` |
-| `meshy_multi_image_to_3d` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `7d721b787cce` |
+| `meshy_multi_image_to_3d` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `f25bcba33586` |
 | `meshy_process_multicolor` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `930963cb487a` |
-| `meshy_remesh` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `c7f635438ef7` |
+| `meshy_relief` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `26360035f96e` |
+| `meshy_remesh` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `f171c3cefa89` |
 | `meshy_repair_printability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `7f753f5544af` |
-| `meshy_resize` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `eeca659a86e5` |
-| `meshy_retexture` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `3bce150efd23` |
-| `meshy_rig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `4ff7c1b4decf` |
+| `meshy_resize` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `8e82034ef606` |
+| `meshy_retexture` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `efa1b89a5f23` |
+| `meshy_rig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `86bf094726fc` |
 | `meshy_send_to_slicer` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bb41bc9e1728` |
-| `meshy_text_to_3d` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5b29ff6a68f4` |
-| `meshy_text_to_3d_refine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `52e5793f0ee5` |
-| `meshy_text_to_image` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9e49ccae3b14` |
-| `meshy_text_to_motion` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0e29f59a72c4` |
-| `meshy_uv_unwrap` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `2a1b8837af17` |
+| `meshy_text_to_3d` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1b061e8ec4dd` |
+| `meshy_text_to_3d_refine` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bb68835965d6` |
+| `meshy_text_to_image` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f73467a71345` |
+| `meshy_text_to_motion` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8b766ea1968f` |
+| `meshy_uv_unwrap` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `21c19f100af0` |
 
 
 

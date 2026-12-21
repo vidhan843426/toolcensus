@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.13.0` |
+| Latest observed version | `2.14.0` |
 | Status | ok |
-| Weekly downloads | 17251 |
+| Weekly downloads | 20065 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:8660c85610449f1c` |
+| Surface hash | `sha256:fadd6711ee047841` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -22,10 +22,10 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 14 |
+| `direct_dependency_count` | 15 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 13 |
-| `median_days_between_releases` | 2.15 |
+| `releases_last_90d` | 14 |
+| `median_days_between_releases` | 2.16 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -35,11 +35,11 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `reverse_image_search` | openWorldHint, readOnlyHint | yes | no | `2ec159f09a43` |
+| `reverse_image_search` | openWorldHint, readOnlyHint | yes | no | `c7b19aa217a8` |
 | `searxng_instance_info` | openWorldHint, readOnlyHint | no | no | `9f4960924392` |
 | `searxng_search_suggestions` | openWorldHint, readOnlyHint | yes | no | `002f54a525b9` |
-| `searxng_web_search` | openWorldHint, readOnlyHint | yes | no | `b21e98d013a5` |
-| `web_url_read` | openWorldHint, readOnlyHint | yes | no | `4d765a61d29e` |
+| `searxng_web_search` | openWorldHint, readOnlyHint | yes | no | `ae038beead78` |
+| `web_url_read` | openWorldHint, readOnlyHint | yes | no | `28d083996718` |
 
 
 
@@ -49,5 +49,9 @@
 |---|---|---|---|---|
 | week 2026-45 | `2.8.1` → `2.9.0` | `searxng_web_search` | input_schema_changed (schema_widened) | property 'pages' added (optional) |
 | week 2026-48 | `2.10.1` → `2.11.0` | `searxng_web_search` | description_changed | length 641 -&gt; 767 |
+| week 2026-52 | `2.13.0` → `2.14.0` | `reverse_image_search` | input_schema_changed (schema_widened) | property 'exclude_domains' added (optional); property 'include_domains' added (optional) |
+| week 2026-52 | `2.13.0` → `2.14.0` | `searxng_web_search` | input_schema_changed (schema_widened) | property 'exclude_domains' added (optional); property 'include_domains' added (optional) |
+| week 2026-52 | `2.13.0` → `2.14.0` | `web_url_read` | description_changed | length 1202 -&gt; 1489 |
+| week 2026-52 | `2.13.0` → `2.14.0` | `web_url_read` | input_schema_changed (schema_widened) | property 'response_format' added (optional) |
 
 

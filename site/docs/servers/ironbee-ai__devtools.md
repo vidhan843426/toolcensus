@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.59.0` |
+| Latest observed version | `0.61.0` |
 | Status | ok |
-| Weekly downloads | 13996 |
+| Weekly downloads | 13701 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:29fed2e4abc93137` |
+| Surface hash | `sha256:b07caeafefc51338` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -26,8 +26,8 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 33 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 41 |
-| `median_days_between_releases` | 0.73 |
+| `releases_last_90d` | 45 |
+| `median_days_between_releases` | 0.64 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -89,7 +89,7 @@
 | `scenario-run` | — | yes | yes | `dd5c4b448171` |
 | `scenario-search` | — | yes | yes | `00ef2b1bc4ea` |
 | `scenario-update` | — | yes | yes | `5f4e9fed11d5` |
-| `secrets_list` | — | no | no | `45d88d281c8e` |
+| `secrets_list` | — | no | no | `01940a61555e` |
 | `stub_clear` | — | no | yes | `af1065677435` |
 | `stub_intercept-http-request` | — | yes | yes | `9f23a6762d5d` |
 | `stub_list` | — | no | no | `d45181dff217` |
@@ -100,4 +100,8 @@
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-52 | `0.59.0` → `0.61.0` | `secrets_list` | output_schema_changed |  |
+
+

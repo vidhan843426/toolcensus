@@ -4,13 +4,14 @@
 |---|---|
 | Latest observed version | `0.9.10` |
 | Status | ok |
-| Weekly downloads | 45171 |
+| Weekly downloads | 55912 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.antvis/mcp-server-chart |
+| Registry entry | not listed |
 | Surface hash | `sha256:6137eddeac5f0722` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
+    - Consider listing the server in the official MCP Registry.
     - Consider `additionalProperties: false` on the input schema of 27 tool(s) so unexpected arguments are rejected.
 
 
@@ -27,7 +28,7 @@
 | `releases_last_90d` | 0 |
 | `median_days_between_releases` | 2.82 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

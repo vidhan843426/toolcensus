@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.15.4` |
 | Status | install_failed |
-| Weekly downloads | 12468 |
+| Weekly downloads | 14662 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -25,7 +25,7 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 56 |
+| `releases_last_90d` | 45 |
 | `median_days_between_releases` | 0.44 |
 | `repo_linked` | True |
 | `registry_listed` | False |

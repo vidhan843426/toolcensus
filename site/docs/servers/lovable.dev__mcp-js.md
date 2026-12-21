@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.7.1` |
+| Latest observed version | `3.7.2` |
 | Status | crashed |
-| Weekly downloads | 943535 |
+| Weekly downloads | 923771 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 7 |
 | `maintainer_count` | 0 |
-| `releases_last_90d` | 36 |
-| `median_days_between_releases` | 0.29 |
+| `releases_last_90d` | 28 |
+| `median_days_between_releases` | 0.31 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 

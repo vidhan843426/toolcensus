@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.13.2` |
+| Latest observed version | `0.13.3` |
 | Status | ok |
-| Weekly downloads | 146210 |
+| Weekly downloads | 199863 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.GLips/Figma-Context-MCP |
 | Surface hash | `sha256:a9fd1241cad4c8fa` |
@@ -20,8 +20,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 0 |
-| `median_days_between_releases` | 4.67 |
+| `releases_last_90d` | 1 |
+| `median_days_between_releases` | 4.76 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

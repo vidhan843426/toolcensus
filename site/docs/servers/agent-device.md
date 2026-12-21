@@ -2,12 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.22.4` |
-| Status | ok |
-| Weekly downloads | 1873263 |
-| Protocol version | 2025-11-25 |
-| Registry entry | io.github.callstack/agent-device |
-| Surface hash | `sha256:26326a94080bc646` |
+| Latest observed version | `0.22.7` |
+| Status | not_mcp |
+| Weekly downloads | 1859101 |
+| Protocol version | — |
+| Registry entry | not listed |
+| Surface hash | `—` |
+
+!!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
 
 
 
@@ -20,83 +23,16 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 128 |
+| `releases_last_90d` | 132 |
 | `median_days_between_releases` | 0.63 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (64)
+## Tools (0)
 
-| Tool | Annotations | Required declared | additionalProperties false | Tool hash |
-|---|---|---|---|---|
-| `action-button` | destructiveHint, readOnlyHint | no | yes | `eff9036cc0c3` |
-| `alert` | destructiveHint, readOnlyHint | no | yes | `cf4b674f72b8` |
-| `app-switcher` | destructiveHint, readOnlyHint | no | yes | `e321c6cd1d61` |
-| `apps` | destructiveHint, readOnlyHint | no | yes | `8c12c60b9ffc` |
-| `appstate` | destructiveHint, readOnlyHint | no | yes | `9b3aba597b55` |
-| `artifacts` | destructiveHint, readOnlyHint | no | yes | `7790b56f2e7f` |
-| `audio` | destructiveHint, readOnlyHint | no | yes | `8bfc10865c23` |
-| `audit` | destructiveHint, readOnlyHint | no | yes | `db8b610ad74d` |
-| `back` | destructiveHint, readOnlyHint | no | yes | `792deb8460c5` |
-| `batch` | destructiveHint, readOnlyHint | yes | yes | `87f3cd881d43` |
-| `boot` | destructiveHint, readOnlyHint | no | yes | `dea66d841d9f` |
-| `capabilities` | destructiveHint, readOnlyHint | no | yes | `8d75523d6c30` |
-| `click` | destructiveHint, readOnlyHint | no | yes | `72dac4369e12` |
-| `clipboard` | destructiveHint, readOnlyHint | yes | yes | `18e57c3d4d3a` |
-| `close` | destructiveHint, readOnlyHint | no | yes | `6c23ff869b96` |
-| `debug` | destructiveHint, readOnlyHint | yes | yes | `e118c9c44cd7` |
-| `devices` | destructiveHint, readOnlyHint | no | yes | `d718e31706fb` |
-| `diff` | destructiveHint, readOnlyHint | yes | yes | `e228ab8a108a` |
-| `doctor` | destructiveHint, readOnlyHint | no | yes | `612eaff093b2` |
-| `events` | destructiveHint, readOnlyHint | no | yes | `617046bb51e8` |
-| `fill` | destructiveHint, readOnlyHint | yes | yes | `3775ac397e8d` |
-| `find` | destructiveHint, readOnlyHint | yes | yes | `a6a4ac841037` |
-| `focus` | destructiveHint, readOnlyHint | yes | yes | `e95ce644b334` |
-| `fold` | destructiveHint, readOnlyHint | no | yes | `b0e38f2e608e` |
-| `gesture` | destructiveHint, readOnlyHint | yes | yes | `5173d51163a3` |
-| `get` | destructiveHint, readOnlyHint | yes | yes | `79004170ed69` |
-| `hardware-button` | destructiveHint, readOnlyHint | yes | yes | `8a923054b941` |
-| `help` | destructiveHint, readOnlyHint | no | yes | `88c7cd9d74ce` |
-| `home` | destructiveHint, readOnlyHint | no | yes | `1e4170f13b9b` |
-| `hover` | destructiveHint, readOnlyHint | no | yes | `e37b16b32d1a` |
-| `install` | destructiveHint, readOnlyHint | yes | yes | `f019a875fee5` |
-| `install-from-source` | destructiveHint, readOnlyHint | yes | yes | `58dcc4dda40a` |
-| `is` | destructiveHint, readOnlyHint | yes | yes | `b36c3970f6f4` |
-| `keyboard` | destructiveHint, readOnlyHint | no | yes | `7fb800317925` |
-| `lock-screen` | destructiveHint, readOnlyHint | yes | yes | `fd6cafb6a2da` |
-| `logs` | destructiveHint, readOnlyHint | no | yes | `a9d40749a7f9` |
-| `longpress` | destructiveHint, readOnlyHint | no | yes | `e6c266e39468` |
-| `network` | destructiveHint, readOnlyHint | no | yes | `e8f3abc2abff` |
-| `open` | destructiveHint, readOnlyHint | no | yes | `8f4701edc642` |
-| `orientation` | destructiveHint, readOnlyHint | yes | yes | `34645a14b806` |
-| `perf` | destructiveHint, readOnlyHint | yes | yes | `8aba2ea3dec7` |
-| `press` | destructiveHint, readOnlyHint | no | yes | `dec0bd4ec15b` |
-| `push` | destructiveHint, readOnlyHint | yes | yes | `6e1ef9255339` |
-| `react-native` | destructiveHint, readOnlyHint | yes | yes | `4fc21b8ab469` |
-| `record` | destructiveHint, readOnlyHint | yes | yes | `771caad2a17b` |
-| `reinstall` | destructiveHint, readOnlyHint | yes | yes | `54e05a74e808` |
-| `replay` | destructiveHint, readOnlyHint | yes | yes | `839f44934fd6` |
-| `screenshot` | destructiveHint, readOnlyHint | no | yes | `587018c95158` |
-| `scroll` | destructiveHint, readOnlyHint | yes | yes | `5cfdf0b84cba` |
-| `session` | destructiveHint, readOnlyHint | no | yes | `d13c64907026` |
-| `settings` | destructiveHint, readOnlyHint | yes | yes | `37ca0d63e8c8` |
-| `shake` | destructiveHint, readOnlyHint | no | yes | `e63d52b554b4` |
-| `shutdown` | destructiveHint, readOnlyHint | no | yes | `6b6a87af3d23` |
-| `snapshot` | destructiveHint, readOnlyHint | no | yes | `1d4933bfaeff` |
-| `swipe` | destructiveHint, readOnlyHint | yes | yes | `a67a8f9c6ad3` |
-| `telephony` | destructiveHint, readOnlyHint | yes | yes | `f2cbe18fc125` |
-| `test` | destructiveHint, readOnlyHint | yes | yes | `ea4f3b978d9e` |
-| `trace` | destructiveHint, readOnlyHint | yes | yes | `484304fa52dd` |
-| `trigger-app-event` | destructiveHint, readOnlyHint | yes | yes | `71202c22a679` |
-| `tv-remote` | destructiveHint, readOnlyHint | yes | yes | `b4d5d0862f38` |
-| `type` | destructiveHint, readOnlyHint | yes | yes | `f254ae14652a` |
-| `uninstall` | destructiveHint, readOnlyHint | yes | yes | `e348f0c542cd` |
-| `viewport` | destructiveHint, readOnlyHint | yes | yes | `9bc4681bf138` |
-| `wait` | destructiveHint, readOnlyHint | no | yes | `46d3cc4f4ca5` |
-
-
+No tools observed (server closed the connection).
 
 ## Change history
 

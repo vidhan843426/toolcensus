@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.6.2` |
+| Latest observed version | `2.6.8` |
 | Status | ok |
-| Weekly downloads | 129061 |
+| Weekly downloads | 30067 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:9750c5fa54dcaee1` |
+| Surface hash | `sha256:7142d1e5525c249c` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 9 |
-| `releases_last_90d` | 30 |
-| `median_days_between_releases` | 0.81 |
+| `releases_last_90d` | 31 |
+| `median_days_between_releases` | 0.8 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -64,10 +64,10 @@
 | `assessments_update_assignees` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4e66913d2495` |
 | `assessments_write_comment` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d40027da89ce` |
 | `config_diff` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `c37d8e72c33c` |
-| `config_get_schema` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `509bf2798f2e` |
+| `config_get_schema` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `ec6b274397de` |
 | `config_preview_push` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `eda10f8d8b30` |
 | `config_pull` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5e946804121b` |
-| `config_push` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0e792c0ac2d2` |
+| `config_push` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `b8e72dae8b5d` |
 | `consent_bulk_triage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `662242fff905` |
 | `consent_cookie_triage_review_app` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0227d1081b0d` |
 | `consent_deploy_bundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7ab3b8b71c79` |
@@ -86,7 +86,7 @@
 | `consent_preview_deploy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `667c36425ae4` |
 | `consent_update_cookies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e6f250f7efc5` |
 | `consent_update_data_flows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `257c95efdddd` |
-| `consent_write_consent_manager` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e2668064d0d8` |
+| `consent_write_consent_manager` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `dd87f6acadb1` |
 | `consent_write_purposes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e91de711f388` |
 | `consent_write_sites` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fd6c57d2fd97` |
 | `custom_functions_get_code` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0ddc5589d5ec` |
@@ -134,7 +134,7 @@
 | `inventory_update_or_create_data_point` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f7be82bfb910` |
 | `inventory_write_business_entities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `21df8b4e14ed` |
 | `inventory_write_category` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `afdf98a74832` |
-| `inventory_write_custom_fields` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `90a4b716b255` |
+| `inventory_write_custom_fields` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3ba8ccafdb8f` |
 | `inventory_write_data_silo` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3724659234a5` |
 | `inventory_write_data_subjects` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `101609da904b` |
 | `inventory_write_identifiers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `159612b907e5` |
@@ -161,7 +161,7 @@
 | `privacy_center_list_intl_messages` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `bc242eb23213` |
 | `privacy_center_list_policies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f2a6e5cdf35f` |
 | `privacy_center_write` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `69a138522740` |
-| `privacy_center_write_intl_messages` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fb2916a88204` |
+| `privacy_center_write_intl_messages` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `926e8f233e83` |
 | `privacy_center_write_policies` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `114b9b85cabd` |
 | `workflows_list` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5924b09fa167` |
 | `workflows_list_email_templates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c3be584ca957` |
@@ -178,5 +178,11 @@
 | week 2026-50 | `2.6.0` → `2.6.0` | `consent_list_cookies` | input_schema_changed (schema_widened) | property 'orderField': enum values added |
 | week 2026-50 | `2.6.0` → `2.6.0` | `consent_list_data_flows` | input_schema_changed (schema_widened) | property 'orderField': enum values added |
 | week 2026-50 | `2.6.0` → `2.6.0` | `inventory_update_or_create_data_point` | input_schema_changed (schema_other) | property 'subDataPoints' changed (annotations/descriptions) |
+| week 2026-52 | `2.6.2` → `2.6.8` | `config_get_schema` | input_schema_changed (schema_other) | property 'resources' changed (annotations/descriptions) |
+| week 2026-52 | `2.6.2` → `2.6.8` | `config_push` | description_changed | length 383 -&gt; 361 |
+| week 2026-52 | `2.6.2` → `2.6.8` | `consent_write_consent_manager` | description_changed | length 278 -&gt; 201 |
+| week 2026-52 | `2.6.2` → `2.6.8` | `consent_write_consent_manager` | input_schema_changed (schema_other) | property 'consentManager' changed (annotations/descriptions) |
+| week 2026-52 | `2.6.2` → `2.6.8` | `inventory_write_custom_fields` | input_schema_changed (schema_other) | property 'attributes' changed (annotations/descriptions) |
+| week 2026-52 | `2.6.2` → `2.6.8` | `privacy_center_write_intl_messages` | input_schema_changed (schema_other) | property 'messages' changed (annotations/descriptions) |
 
 

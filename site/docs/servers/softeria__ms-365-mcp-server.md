@@ -2,14 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.205.1` |
+| Latest observed version | `0.207.1` |
 | Status | ok |
-| Weekly downloads | 116824 |
+| Weekly downloads | 115680 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.Softeria/ms-365-mcp-server |
-| Surface hash | `sha256:bffc6c55ac45d747` |
+| Registry entry | not listed |
+| Surface hash | `sha256:01bcaa8ad67f14f8` |
 
 !!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
     - Consider `additionalProperties: false` on the input schema of 191 tool(s) so unexpected arguments are rejected.
 
 
@@ -23,10 +24,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 108 |
-| `median_days_between_releases` | 0.4 |
+| `releases_last_90d` | 110 |
+| `median_days_between_releases` | 0.42 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
@@ -35,9 +36,9 @@
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
 | `accept-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `f71df80ffc9e` |
-| `add-calendar-event-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `667ab7b6a9f1` |
+| `add-calendar-event-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `8317f7d8cf10` |
 | `add-excel-table-rows` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `ae3038d700e4` |
-| `add-mail-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4a21353f3298` |
+| `add-mail-attachment` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `2225b43c7b54` |
 | `cancel-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `510c8908ceaa` |
 | `clear-excel-range` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d3e4696eea56` |
 | `copy-drive-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `fb73a28c708e` |
@@ -54,7 +55,7 @@
 | `create-excel-chart` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e1c9e632dc05` |
 | `create-excel-table` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `91b22346ff33` |
 | `create-focused-inbox-override` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6519e14e85a4` |
-| `create-forward-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `b8ab53d1be60` |
+| `create-forward-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `65bf25d84091` |
 | `create-mail-attachment-upload-session` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4a9aa431a8b6` |
 | `create-mail-child-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e41f8ebcac41` |
 | `create-mail-folder` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4deac755d929` |
@@ -71,8 +72,8 @@
 | `create-planner-plan` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `9f34aa8f2d18` |
 | `create-planner-task` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `5b6132b7e097` |
 | `create-planner-task-message` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `e5f1b0118e85` |
-| `create-reply-all-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `95514844f5a4` |
-| `create-reply-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `356b28ca8ea4` |
+| `create-reply-all-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `cbcbb68f3cf0` |
+| `create-reply-draft` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `6bef0c64e78f` |
 | `create-specific-calendar-event` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `efac87cd3164` |
 | `create-subscription` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `d30266fde616` |
 | `create-todo-checklist-item` | destructiveHint, openWorldHint, readOnlyHint | yes | no | `4325ef1fbe27` |
@@ -649,5 +650,10 @@
 | week 2026-51 | `0.201.0` → `0.205.1` | `list-todo-task-lists-delta` | input_schema_changed (schema_other) | property 'fetchAllPages' changed (annotations/descriptions) |
 | week 2026-51 | `0.201.0` → `0.205.1` | `list-todo-tasks` | input_schema_changed (schema_other) | property 'fetchAllPages' changed (annotations/descriptions) |
 | week 2026-51 | `0.201.0` → `0.205.1` | `search-onedrive-files` | input_schema_changed (schema_other) | property 'fetchAllPages' changed (annotations/descriptions) |
+| week 2026-52 | `0.205.1` → `0.207.1` | `add-calendar-event-attachment` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.205.1` → `0.207.1` | `add-mail-attachment` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.205.1` → `0.207.1` | `create-forward-draft` | input_schema_changed (schema_other) | property 'select' changed (annotations/descriptions) |
+| week 2026-52 | `0.205.1` → `0.207.1` | `create-reply-all-draft` | input_schema_changed (schema_other) | property 'select' changed (annotations/descriptions) |
+| week 2026-52 | `0.205.1` → `0.207.1` | `create-reply-draft` | input_schema_changed (schema_other) | property 'select' changed (annotations/descriptions) |
 
 

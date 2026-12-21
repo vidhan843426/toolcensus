@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.13.0` |
 | Status | crashed |
-| Weekly downloads | 17317 |
+| Weekly downloads | 17574 |
 | Protocol version | — |
 | Registry entry | io.github.DeusData/codebase-memory-mcp |
 | Surface hash | `—` |
@@ -23,7 +23,7 @@
 | `install_scripts` | ['postinstall'] |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 5 |
+| `releases_last_90d` | 4 |
 | `median_days_between_releases` | 2.4 |
 | `repo_linked` | True |
 | `registry_listed` | True |

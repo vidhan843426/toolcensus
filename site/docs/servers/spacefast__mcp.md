@@ -2,18 +2,18 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.17.0` |
+| Latest observed version | `0.19.0` |
 | Status | ok |
-| Weekly downloads | 15458 |
+| Weekly downloads | 58189 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:438a6eb319ebaa95` |
+| Surface hash | `sha256:ca6db47d1c813afb` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
     - Consider adding a `repository` field pointing at the public source repository.
     - Consider listing the server in the official MCP Registry.
-    - Consider `additionalProperties: false` on the input schema of 32 tool(s) so unexpected arguments are rejected.
+    - Consider `additionalProperties: false` on the input schema of 33 tool(s) so unexpected arguments are rejected.
 
 
 
@@ -25,15 +25,15 @@
 | `has_install_scripts` | False |
 | `install_scripts` | — |
 | `direct_dependency_count` | 13 |
-| `maintainer_count` | 2 |
-| `releases_last_90d` | 11 |
-| `median_days_between_releases` | 2.42 |
+| `maintainer_count` | 3 |
+| `releases_last_90d` | 12 |
+| `median_days_between_releases` | 3.3 |
 | `repo_linked` | False |
 | `registry_listed` | False |
 
 
 
-## Tools (574)
+## Tools (584)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
@@ -42,15 +42,16 @@
 | `acceptSpaceTransfer` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c9c920257f06` |
 | `acceptTeamInvitation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c9b6ca69e775` |
 | `acknowledgeSpaceContentSync` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7366de49be11` |
-| `addSpaceCustomDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ccd308f33002` |
+| `addSpaceCustomDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `aecfba10e0b6` |
 | `addSpaceLabel` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6ced09ee37c7` |
 | `addSpaceRequesterToSubteam` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `600f9b81195d` |
 | `addSubTeamMember` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `560c8c13bd72` |
+| `addTeamSpaceBoost` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c3fde5978159` |
 | `analyzeSpaceSourceConnection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f7adc534df6e` |
-| `appendUploadChunk` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5be99a5c532e` |
+| `appendUploadChunk` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ac20301740b0` |
 | `applyDomainDnsRecordBatch` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d739355116a1` |
 | `applySpaceRuntimeChanges` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `750a5285f330` |
-| `applySpaceTagConfig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `903c3dff68b2` |
+| `applySpaceTagConfig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `36c45c1da074` |
 | `applyTeamTagConfig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `94e43c72a361` |
 | `approveConnectorServingRequest` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5b8d1c9c482c` |
 | `approvePublicSpaceRequest` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ebf4aec75244` |
@@ -60,24 +61,25 @@
 | `approveTeamTagRevision` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c779e60aea01` |
 | `archiveSpace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b22236e03a81` |
 | `askDocs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `86ebb13ed87c` |
-| `attachDomainDnsProviderZone` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e3cb8bb2fa72` |
+| `attachDomainDnsProviderZone` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `cdf1f0d0c166` |
 | `bindSpaceConnector` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5e486af64d5f` |
 | `blockSpaceCommenter` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a49943f802bf` |
 | `cancelBuild` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a1c0cc85c9fb` |
 | `cancelSpaceTransfer` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `fcefb4e1368a` |
 | `cancelTeamPurchase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `75acf99adc90` |
+| `cancelTeamSpaceBoost` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `99bf7934c427` |
 | `cancelUpload` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8b1732b9204d` |
 | `checkConnectionHealth` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7fe0cf39c4f6` |
 | `checkDomainAvailabilityBatch` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `5cf3f0414c65` |
 | `checkSpaceShare` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `65e037dd3521` |
-| `choose_space` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f0fcc564edf9` |
+| `choose_space` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `63f26f9adb72` |
 | `clearUsageBudget` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `218bcb99ff9b` |
 | `cli_login` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `1216a2e4dbed` |
 | `closeSpaceSourceWorkspace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3d01c90c22ca` |
-| `commitSpaceSourceWorkspaceChanges` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ccf442fff0ae` |
+| `commitSpaceSourceWorkspaceChanges` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c8667c970e05` |
 | `compareSpaceDeploymentVersions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `34e3a7501d59` |
-| `compare_space_deployment_versions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f423a59247bd` |
-| `compare_space_source_versions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a474c7e4e861` |
+| `compare_space_deployment_versions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7d17ecb903f5` |
+| `compare_space_source_versions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `ee9691e9d85d` |
 | `completeUpload` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6739ea9cba88` |
 | `computeSpaceRouting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f9dbc94945f6` |
 | `confirmTeamPurchase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `49806a74a892` |
@@ -91,12 +93,12 @@
 | `createDomainContact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8c0cf66dc3f6` |
 | `createDomainDnsRecord` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `62f976c481d7` |
 | `createDomainRegistrationAction` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1d67d546fd48` |
-| `createFeedback` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5f10d09e94a9` |
+| `createFeedback` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ba4979860501` |
 | `createOAuthApp` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4ed31b29091c` |
 | `createPublicSpaceRequest` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `49472db8c868` |
-| `createPublish` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c931e8a8dcc8` |
+| `createPublish` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c68d37dbd944` |
 | `createPushRemote` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `5fc489a65288` |
-| `createSpace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `538fa08494dd` |
+| `createSpace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `71e86e8637ac` |
 | `createSpaceBuild` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0d83764221b3` |
 | `createSpaceCommentReply` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8a6cd14a05e1` |
 | `createSpaceContentAdminLink` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `535e902731df` |
@@ -107,7 +109,7 @@
 | `createSpaceMobileBundle` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b53f0e57d986` |
 | `createSpaceOpenLink` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `25a65f905957` |
 | `createSpaceRestApiToken` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4a44d625fdf0` |
-| `createSpaceShareEntry` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d8192a18606e` |
+| `createSpaceShareEntry` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9cdbc501f2b8` |
 | `createSpaceShareRequest` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0805514cf704` |
 | `createSpaceSourceBranch` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `773fb908cdae` |
 | `createSpaceSourceCommit` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `056a798599e0` |
@@ -138,7 +140,7 @@
 | `createTeamOAuthClient` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `041430796679` |
 | `createTeamTagPreviewSession` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b9f8f18f4ff7` |
 | `createTeamTagRevision` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2d53b1ac3786` |
-| `createUpload` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `011070427ea7` |
+| `createUpload` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `fd34978c3475` |
 | `createWebhook` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `083093780ec1` |
 | `decide_execution_approval` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bfe558bd8164` |
 | `declineTeamInvitation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b30fe9579484` |
@@ -171,12 +173,13 @@
 | `denyConnectorServingRequest` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ab78f7ec43e4` |
 | `denyPublicSpaceRequest` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4690e724a6e3` |
 | `denySpaceShareRequest` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3a65301df7d3` |
+| `describeSpaceEditing` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5f4916139ded` |
 | `detectConnectorSource` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e5bda79d4c73` |
 | `diffSpaceTagRevision` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `600c86e87bbd` |
 | `diffTeamTagRevision` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ba9e9380938a` |
 | `disconnectConnection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b3daf0b79ac6` |
 | `downloadSpaceSourceArchive` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `222a2945fa3d` |
-| `editSpaceSourceWorkspaceFiles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `963fa798b126` |
+| `editSpaceSourceWorkspaceFiles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `da4fd0e35290` |
 | `endSpaceShareSessions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `924cf549f16c` |
 | `enrollTeamLabs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `cea21c7594cd` |
 | `ensureTeamContext` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `88c2d15bc8de` |
@@ -184,10 +187,11 @@
 | `exportDomainDnsZone` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1a197439acb6` |
 | `exportSpaceComments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b073512f507e` |
 | `exportSpaceVersionComments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `acc34e121da7` |
-| `finalizeSpaceVersion` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `22f7deb50253` |
+| `finalizeSpaceVersion` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `038ccf81087a` |
 | `getAccount` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `655717823c45` |
 | `getApiKey` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `04eaf9445765` |
 | `getApprovalPolicy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `60b75951d95d` |
+| `getApprovalStatus` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `90cd3e55a484` |
 | `getBuild` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5867611fc1e9` |
 | `getBuildReceipt` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `73fc4c36ed63` |
 | `getConnection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `412365e8f266` |
@@ -196,11 +200,11 @@
 | `getConnectorCredentialGuidance` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7367d0cf7df9` |
 | `getConnectorRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4bfaa67cf65c` |
 | `getConnectorServingRequest` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `144320d9f762` |
-| `getContext` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `6777029e9d5a` |
-| `getDocsPage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0bfa7b0ee80e` |
+| `getContext` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `bd7e1362243f` |
+| `getDocsPage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2b4b77c152bc` |
 | `getDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8af23d46a023` |
 | `getDomainAvailability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `f16338b6ba51` |
-| `getDomainDiagnostics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c427db4c0815` |
+| `getDomainDiagnostics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `66cd53ce7eb6` |
 | `getDomainDnsCapabilities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7c89e52c82c8` |
 | `getDomainDnsOperation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d74725c7c89d` |
 | `getDomainDnsRelease` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8cb4b5a3e146` |
@@ -217,7 +221,7 @@
 | `getNamedTeamDesignSystem` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `01f9a3f8c3e6` |
 | `getOAuthApp` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `32db044f7ef1` |
 | `getOperation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d8c1762cc12e` |
-| `getPlanCode` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8be3d80b267c` |
+| `getPlanCode` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a01e85280614` |
 | `getPricing` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `19566e38c806` |
 | `getSlugAvailability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `de3f37d3299f` |
 | `getSpace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2c10843a6660` |
@@ -235,11 +239,11 @@
 | `getSpaceContext` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `667e92f91fd6` |
 | `getSpaceCustomDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `09f4e14c4c9f` |
 | `getSpaceCustomDomainConnectSetup` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2e5146db255f` |
-| `getSpaceCustomDomainDiagnostics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `eca16060ffb4` |
+| `getSpaceCustomDomainDiagnostics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `50be06ec8b4d` |
 | `getSpaceDatabase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6bdd9305cc40` |
 | `getSpaceDatabaseDump` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ae15332d03ed` |
-| `getSpaceDatabaseExport` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e23002596e01` |
-| `getSpaceDatabaseExportPage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8e59eadc16f5` |
+| `getSpaceDatabaseExport` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `eb825b13ad8c` |
+| `getSpaceDatabaseExportPage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `359c1067ea3b` |
 | `getSpaceDiagnostics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1d7f518f4fd0` |
 | `getSpaceEffectiveTag` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7ed7bd76d9a0` |
 | `getSpaceEffectiveTags` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `00d668b39eeb` |
@@ -248,7 +252,7 @@
 | `getSpacePlanPolicy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `af411ead86be` |
 | `getSpacePublicIdentity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5adab2b5c5d5` |
 | `getSpaceRuntime` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `46cba2451866` |
-| `getSpaceShare` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bcbdd7d6f180` |
+| `getSpaceShare` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `aea5fced1bbb` |
 | `getSpaceShareEntry` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d84cd3bb0c05` |
 | `getSpaceSourceAvailability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `244a74264b1a` |
 | `getSpaceSourceBlame` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `03eb5edeb1a1` |
@@ -263,7 +267,7 @@
 | `getSpaceSourceWorkspaceDiff` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `67a4f3c00e10` |
 | `getSpaceSourceWorkspaceStatus` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4856e932077e` |
 | `getSpaceStats` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6bf8d0a3ce43` |
-| `getSpaceStatsReport` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f0c528ec694f` |
+| `getSpaceStatsReport` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `62e1839839ab` |
 | `getSpaceSubjects` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4d7f0129a7c0` |
 | `getSpaceTagConsentPolicy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `693ab96c8d92` |
 | `getSpaceTagInheritance` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `cbed04572343` |
@@ -287,6 +291,8 @@
 | `getTeamAgentContext` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `45a16a1d5024` |
 | `getTeamApprovalPolicy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `39fc37a9d3fe` |
 | `getTeamBilling` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `af22d6532264` |
+| `getTeamBillingSettings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1713f95374d2` |
+| `getTeamBillingWallet` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e631dc42535e` |
 | `getTeamDesignSystem` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d4377e38717b` |
 | `getTeamDesignSystemAsset` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `93839b7b6233` |
 | `getTeamDesignSystemMarkdown` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `175a41d7e1b2` |
@@ -302,6 +308,7 @@
 | `getTeamPlanPolicy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4a9bd8ad9a0a` |
 | `getTeamPurchase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `173391bb8fb0` |
 | `getTeamSettings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bcf008dd7f0a` |
+| `getTeamSpaceBoost` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2c0d8bcf8f5f` |
 | `getTeamSubteamUsage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f32b03a0dbd1` |
 | `getTeamTagPreviewSession` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `72b480df9a83` |
 | `getTeamTagRelease` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6cf08f0a4131` |
@@ -309,10 +316,10 @@
 | `getTeamTagRevisionGraph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2ee32e870568` |
 | `getTrafficRuleCatalog` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `6b314fb418e1` |
 | `getUpload` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `44e767053375` |
-| `getUsage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `83cfcc7e69c3` |
+| `getUsage` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d72c308c772e` |
 | `getWebhook` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3cf77f1872fe` |
 | `getWebhookDelivery` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `319f4a8507fa` |
-| `importUploadFile` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `8a89bdb55751` |
+| `importUploadFile` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `126c7bc0c7f0` |
 | `leaveTeamLabs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `51c306fe9287` |
 | `listActivity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `c373953bb936` |
 | `listAgents` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `cf71a00e094e` |
@@ -329,7 +336,7 @@
 | `listDomainConnectAuthorizations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `77d9c62fabb5` |
 | `listDomainConnectTemplates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `49a415e8398b` |
 | `listDomainContacts` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `456ea80dfe5f` |
-| `listDomainDnsHostZones` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6be2987194b4` |
+| `listDomainDnsHostZones` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4f4c80252dc4` |
 | `listDomainDnsOperations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5e254eecbdbe` |
 | `listDomainDnsRecords` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `39f19cc33369` |
 | `listDomainDnsReleases` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4ce0686c7d3b` |
@@ -362,7 +369,7 @@
 | `listSpaceContextMemories` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d3f614c3e208` |
 | `listSpaceCreationDestinations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `6ac70929a769` |
 | `listSpaceCrons` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `176c1282595d` |
-| `listSpaceDatabaseRows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ca8102c2c33b` |
+| `listSpaceDatabaseRows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `28c375cab528` |
 | `listSpaceDatabaseTables` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e225daef89c5` |
 | `listSpaceDomains` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `73607b08269b` |
 | `listSpaceEdgeLogs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a65bf7a84860` |
@@ -386,7 +393,7 @@
 | `listSpaceTagReleases` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1574cf114bb7` |
 | `listSpaceTagRevisions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `dd94785e9040` |
 | `listSpaceTagTemplates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9463c9d61314` |
-| `listSpaceTrafficRules` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9511fd9d37fc` |
+| `listSpaceTrafficRules` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `21dc45485356` |
 | `listSpaceTransfers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `87734a1ff980` |
 | `listSpaceVariables` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bb49338349b5` |
 | `listSpaceVersionComments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2eba1083e529` |
@@ -396,14 +403,14 @@
 | `listSpaceVersionLogs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3307c18d5513` |
 | `listSpaceVersions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a7b7ca763d69` |
 | `listSpaceZeroAbilities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c58662332640` |
-| `listSpaces` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `d131f6da5996` |
+| `listSpaces` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `8f5548fcc561` |
 | `listSubTeamMembers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `672ee29d3fb4` |
 | `listSubTeams` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6ccc00f0ec02` |
 | `listTagTemplates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `60955d161c94` |
 | `listTeamActivity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `593927c32bee` |
 | `listTeamApprovalRules` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `796785e918cc` |
 | `listTeamAutoEnrollEntries` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `abaf3247ea3a` |
-| `listTeamCredits` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `373fb6d3c127` |
+| `listTeamCredits` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `09160bea4948` |
 | `listTeamDesignSystems` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `fae6060bf35f` |
 | `listTeamExternalAccess` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0920ba595710` |
 | `listTeamExternalAccessPeople` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0acc2dae7439` |
@@ -429,7 +436,7 @@
 | `listTeamTagTemplates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1a6b361e92eb` |
 | `listTeamVariables` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d5be98db2538` |
 | `listTeams` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `5ca2c4d0eab5` |
-| `listUsageBudgets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `439903583ee7` |
+| `listUsageBudgets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `73084212471a` |
 | `listVisitorConnectionUsers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3392db48305f` |
 | `listWebhookDeliveries` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bf0f171876fe` |
 | `listWebhooks` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `d2cd2f6847be` |
@@ -439,26 +446,27 @@
 | `migrateSpaceDatabase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f84962e792e5` |
 | `moderateShowAndTellEntry` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `407d6c7dca54` |
 | `moveSpaceSubjects` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c50476d98aba` |
-| `open_space_file` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `56ae8855f165` |
-| `open_spacefast` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `20a61a2b0a3f` |
-| `operation_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `a08f4bf65c9a` |
-| `patchSpaceCustomDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5625c7f977eb` |
+| `open_space_file` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `757cd6b147b4` |
+| `open_spacefast` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `a8a7b70c080b` |
+| `operation_status` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `0886a2f9180e` |
+| `patchSpaceCustomDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9500803c4ebd` |
 | `patchSpaceTagRevisionGraph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7d39d7143c70` |
 | `patchTeamTagRevisionGraph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8597480f86b4` |
 | `pauseSpaceTrafficRules` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9f003a17c552` |
 | `preflightDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `74645b792a5d` |
 | `prepareSpaceSourceWorkspaceUndo` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7da0417f2e15` |
 | `promoteSpaceVersion` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0f9ceed5b802` |
-| `publish` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `4591bfe7d35f` |
+| `publish` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `46d6b7d4c10a` |
 | `purchaseDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7350106796ee` |
 | `rankDomainCandidates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d123fc30ce85` |
 | `readSpaceComments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f0581b0ca400` |
+| `readSpaceSourceFiles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3cc1a084a949` |
 | `readSpaceStorageObject` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `506eeb1f1e95` |
 | `read_domain_app` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `dac8653524ab` |
-| `read_execution_approval` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `41f0f3c11baa` |
+| `read_execution_approval` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a917e226c270` |
 | `read_plugin_settings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `1707a5c70aca` |
-| `read_space_app` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5eb12f20347c` |
-| `read_space_library` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `4f6a6cbd3c74` |
+| `read_space_app` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `81ef9bffd078` |
+| `read_space_library` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `df81d42f70c1` |
 | `reconcileSpaceContentSync` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8550b2fc3cfd` |
 | `reconnectConnection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ee396576b495` |
 | `redeemTeamCredit` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c5216a8c7737` |
@@ -478,10 +486,10 @@
 | `renameSpaceVariable` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3741a50da6f2` |
 | `renameTeamVariable` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `60700b416f14` |
 | `replaceSpaceCustomDomainDnsRecords` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8236961daba4` |
-| `replaceSpaceTagRevisionGraph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `99fa6a12cb85` |
-| `replaceSpaceVariables` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `de21a2eec59d` |
-| `replaceTeamTagRevisionGraph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4bd9323b7149` |
-| `requestApproval` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4d921dd443e5` |
+| `replaceSpaceTagRevisionGraph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ad2695ab1daa` |
+| `replaceSpaceVariables` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e91a0c948a6a` |
+| `replaceTeamTagRevisionGraph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c9ea22942341` |
+| `requestApproval` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ce213cb5749d` |
 | `requestSpaceConnectorServing` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `84e6be8a1e76` |
 | `resendSpaceShareInvitation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0be34250cbab` |
 | `resendTeamInvitation` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ebfb00a6bc29` |
@@ -516,38 +524,39 @@
 | `rotateSpaceShareSecret` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `cb6bb5da3a4e` |
 | `rotateTeamOAuthClientSecret` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `4f49755f4ba5` |
 | `rotateWebhook` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d232b1584f6c` |
-| `runSpaceCron` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `dfdb9eaf4736` |
+| `runSpaceCron` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b95974260ad4` |
 | `search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `155718326a9b` |
-| `searchDocs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `86ff7013fbaf` |
+| `searchDocs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `81bb20152da3` |
 | `searchDomains` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `9b66ceef8269` |
 | `searchKnowledge` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `094ac5aaaf8e` |
 | `searchSpaceSourceFiles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1eeb9d941474` |
-| `search_connector_tools` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7bee6ca5ee4d` |
+| `search_connector_tools` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4772f8d8065f` |
 | `search_space_mentions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `71545f5f51ba` |
 | `setSpaceAddition` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ade68856a676` |
 | `setSpaceConnectorPublicServing` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b12f0be354fd` |
 | `setSpaceSourceAvailability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `addb5514fc74` |
-| `setSpaceVariable` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9405fed8bc8b` |
+| `setSpaceVariable` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9b6263abc0d8` |
 | `setTeamAccessDefaults` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d73b07e12dd5` |
 | `setTeamAddition` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `54f89c008da7` |
-| `setTeamVariable` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e939723da983` |
-| `setUsageBudget` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `5a242e2cb625` |
+| `setTeamVariable` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `cf04cf97a0aa` |
+| `setUsageBudget` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `020cd5e7e77c` |
 | `setupSpaceEmail` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b2b42ff8a854` |
-| `show_domains` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `fa140d188ef0` |
-| `show_space_analytics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `6ad025357f19` |
-| `show_space_apps` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c9e100ad7a8c` |
-| `show_space_build_logs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `382ec1230fe8` |
-| `show_space_comments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `93449570ee41` |
-| `show_space_database` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `58b6ebfdef40` |
-| `show_space_deployments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f449a535def9` |
-| `show_space_domains` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `23c4bcb1d4be` |
-| `show_space_preview` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `2c445417c017` |
-| `show_space_share` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `23d92acc88fc` |
-| `show_space_source_changes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `ae4ac6e3ebf3` |
-| `show_space_source_files` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `55eab55f014c` |
-| `show_space_source_history` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `735ba0f9cc30` |
-| `show_space_stats` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `55ce29bb0830` |
-| `sign_in` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `78df95f5d801` |
+| `show_domains` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d33bb3e7893a` |
+| `show_secrets` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `eb90916b40af` |
+| `show_space_analytics` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3add9f5cd96a` |
+| `show_space_apps` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `03efae3cd805` |
+| `show_space_build_logs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7bb6b45f3961` |
+| `show_space_comments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `c0a882724ac3` |
+| `show_space_database` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `29f962b06b51` |
+| `show_space_deployments` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `428e163109e6` |
+| `show_space_domains` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3b7474f484f6` |
+| `show_space_preview` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `274576b03b4d` |
+| `show_space_share` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `50198a2cfe7d` |
+| `show_space_source_changes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `0a456320a91c` |
+| `show_space_source_files` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a8ca3f907854` |
+| `show_space_source_history` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `95bdbe46c443` |
+| `show_space_stats` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `739543cd5d72` |
+| `sign_in` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `534edff57e72` |
 | `simulateApprovalPolicy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `8b3e442233d7` |
 | `stageSpaceSourceWorkspaceChanges` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `093f6b9408c2` |
 | `submitShowAndTellEntry` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `18fd9f44fcd3` |
@@ -564,18 +573,18 @@
 | `updateConnection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `027a32858b10` |
 | `updateConnector` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `403277f46120` |
 | `updateConnectorPolicy` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `59407c26bbfe` |
-| `updateDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ab2924d52245` |
+| `updateDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `e39ae6b629ea` |
 | `updateDomainContact` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b07c28c7fce5` |
 | `updateDomainDnsMode` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2f848aa419fd` |
 | `updateDomainDnsRecord` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `45f1f9b829e6` |
 | `updateDomainNameservers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `49da5adeb7a9` |
 | `updateDomainRegistration` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9e09647d6ca2` |
-| `updateFeedback` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `899bc7e932b6` |
+| `updateFeedback` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d2f01c70b6fa` |
 | `updateMySettings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | yes | `bfa81a63da51` |
 | `updateNamedTeamDesignSystem` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `7fb4a56c87db` |
 | `updateNotifications` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1ef4ef3bbade` |
 | `updateOAuthApp` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2f2093105895` |
-| `updateSpace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `8e33a6ac1258` |
+| `updateSpace` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1ee5ff93fcb8` |
 | `updateSpaceChannel` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `d82aa2772cde` |
 | `updateSpaceComment` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bc7498089c55` |
 | `updateSpaceCommentReaction` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `df1645499d0e` |
@@ -583,14 +592,15 @@
 | `updateSpaceDatabaseRows` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `60c1a68e4338` |
 | `updateSpaceKnowledgeBinding` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `904c7194d357` |
 | `updateSpacePublicIdentity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `0630216bc1a4` |
-| `updateSpaceShare` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `bd87007c80ed` |
+| `updateSpaceShare` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `987a7e171c5b` |
 | `updateSpaceShareEntry` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `dd6a59df33e3` |
 | `updateSpaceSourceConnection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3e4db04d1869` |
 | `updateSpaceTagInheritance` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b4f42d8c8283` |
 | `updateSpaceTagRevision` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `109bc2ea87c9` |
-| `updateSpaceTelemetry` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `b87a65f58b60` |
+| `updateSpaceTelemetry` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `9e3fb7f66a96` |
 | `updateSubTeam` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3ca35b667ef4` |
 | `updateTeam` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `38516cc2a39d` |
+| `updateTeamBillingSettings` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3d09d6bcaa38` |
 | `updateTeamDesignSystem` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c60bb59c3c05` |
 | `updateTeamIdentityConnection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1f2ba039085a` |
 | `updateTeamLabel` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `eb1aef62f401` |
@@ -605,7 +615,7 @@
 | `uploadSpaceBuildSourceArchive` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `820d51932403` |
 | `uploadTeamDesignSystemAsset` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `c75120af6719` |
 | `validateSpaceTagRevision` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `df4a8b545372` |
-| `validateSpaceTrafficRules` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `908e0067229e` |
+| `validateSpaceTrafficRules` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `40536d018aee` |
 | `validateTeamTagRevision` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f71cd55cb2f5` |
 | `verifyDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `31ca2c986ac7` |
 | `verifySpaceCustomDomain` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `191900bdb4d0` |
@@ -1710,5 +1720,111 @@
 | week 2026-51 | `0.13.0` → `0.17.0` | `updateTeamDesignSystem` | description_changed | length 1212 -&gt; 1210 |
 | week 2026-51 | `0.13.0` → `0.17.0` | `updateTeamDesignSystem` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
 | week 2026-51 | `0.13.0` → `0.17.0` | `updateTeamOAuthClient` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `addTeamSpaceBoost` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `cancelTeamSpaceBoost` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `describeSpaceEditing` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getApprovalStatus` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getTeamBillingSettings` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getTeamBillingWallet` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getTeamSpaceBoost` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `readSpaceSourceFiles` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_secrets` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `updateTeamBillingSettings` | tool_added |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `addSpaceCustomDomain` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `appendUploadChunk` | description_changed | length 196 -&gt; 241 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `appendUploadChunk` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `applySpaceTagConfig` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `attachDomainDnsProviderZone` | description_changed | length 288 -&gt; 187 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `choose_space` | input_schema_changed (schema_other) | property 'query' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `choose_space` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `commitSpaceSourceWorkspaceChanges` | description_changed | length 138 -&gt; 334 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `commitSpaceSourceWorkspaceChanges` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `compare_space_deployment_versions` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `compare_space_source_versions` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `createFeedback` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `createPublish` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `createSpace` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `createSpaceShareEntry` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `createUpload` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `editSpaceSourceWorkspaceFiles` | description_changed | length 113 -&gt; 342 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `editSpaceSourceWorkspaceFiles` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `finalizeSpaceVersion` | input_schema_changed (schema_widened) | property 'expand' added (optional) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getContext` | description_changed | length 510 -&gt; 702 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getDocsPage` | description_changed | length 170 -&gt; 234 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getDomainDiagnostics` | description_changed | length 84 -&gt; 233 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getPlanCode` | description_changed | length 248 -&gt; 246 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getSpaceCustomDomainDiagnostics` | description_changed | length 64 -&gt; 228 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getSpaceDatabaseExport` | description_changed | length 161 -&gt; 150 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getSpaceDatabaseExportPage` | description_changed | length 165 -&gt; 333 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getSpaceShare` | input_schema_changed (schema_widened) | property 'controls' added (optional); property 'expand' added (optional) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getSpaceStatsReport` | description_changed | length 223 -&gt; 383 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `getUsage` | description_changed | length 369 -&gt; 373 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `importUploadFile` | input_schema_changed (schema_other) | property 'receipt' added (optional); property 'file' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `listDomainDnsHostZones` | description_changed | length 171 -&gt; 156 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `listSpaceDatabaseRows` | description_changed | length 401 -&gt; 514 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `listSpaceDatabaseRows` | input_schema_changed (schema_other) | property 'columns' added (optional); property 'groupBy' added (optional); property 'summary' added (optional); property 'limit': maximum changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `listSpaceTrafficRules` | description_changed | length 386 -&gt; 450 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `listSpaces` | input_schema_changed (schema_other) | property 'query' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `listTeamCredits` | description_changed | length 258 -&gt; 271 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `listUsageBudgets` | description_changed | length 315 -&gt; 427 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `open_space_file` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `open_spacefast` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `operation_status` | description_changed | length 566 -&gt; 540 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `operation_status` | input_schema_changed (schema_widened) | property 'includeActivation' added (optional) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `operation_status` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `patchSpaceCustomDomain` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `publish` | description_changed | length 3086 -&gt; 3150 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `publish` | input_schema_changed (schema_other) | property 'path' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `publish` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `read_execution_approval` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `read_space_app` | input_schema_changed (schema_other) | property 'request' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `read_space_app` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `read_space_library` | input_schema_changed (schema_other) | schema changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `read_space_library` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `replaceSpaceTagRevisionGraph` | input_schema_changed (schema_narrowed) | property 'If-Match' added (required) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `replaceSpaceVariables` | description_changed | length 185 -&gt; 401 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `replaceSpaceVariables` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `replaceTeamTagRevisionGraph` | input_schema_changed (schema_narrowed) | property 'If-Match' added (required) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `requestApproval` | description_changed | length 634 -&gt; 710 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `runSpaceCron` | description_changed | length 573 -&gt; 416 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `searchDocs` | description_changed | length 420 -&gt; 484 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `search_connector_tools` | description_changed | length 1256 -&gt; 1316 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `search_connector_tools` | input_schema_changed (schema_other) | property 'addresses' added (optional); property 'calls' added (optional); property 'cursor' added (optional); property 'includeSchema' added (optional); property 'revision' added (optional); property 'action': enum values added; property 'address': maxLength added; property 'connector': maxLength added; property 'limit' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `search_connector_tools` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `setSpaceVariable` | description_changed | length 336 -&gt; 509 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `setSpaceVariable` | input_schema_changed (schema_other) | property 'body': type changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `setTeamVariable` | description_changed | length 136 -&gt; 309 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `setTeamVariable` | input_schema_changed (schema_other) | property 'body': type changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `setUsageBudget` | description_changed | length 928 -&gt; 1689 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `setUsageBudget` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_domains` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_analytics` | description_changed | length 150 -&gt; 183 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_analytics` | input_schema_changed (schema_other) | property 'window' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_analytics` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_analytics` | annotations_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_apps` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_build_logs` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_comments` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_database` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_deployments` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_domains` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_preview` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_share` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_source_changes` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_source_files` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_source_history` | other_changed | title or other top-level field changed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_stats` | description_changed | length 206 -&gt; 250 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_stats` | input_schema_changed (schema_narrowed) | property 'window': enum values removed |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_stats` | output_schema_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `show_space_stats` | annotations_changed |  |
+| week 2026-52 | `0.17.0` → `0.19.0` | `sign_in` | description_changed | length 341 -&gt; 420 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `sign_in` | input_schema_changed (schema_widened) | property 'temporaryAccount' added (optional) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `updateDomain` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `updateFeedback` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `updateSpace` | description_changed | length 152 -&gt; 266 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `updateSpace` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `updateSpaceShare` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
+| week 2026-52 | `0.17.0` → `0.19.0` | `updateSpaceTelemetry` | description_changed | length 256 -&gt; 241 |
+| week 2026-52 | `0.17.0` → `0.19.0` | `validateSpaceTrafficRules` | input_schema_changed (schema_other) | property 'body' changed (annotations/descriptions) |
 
 

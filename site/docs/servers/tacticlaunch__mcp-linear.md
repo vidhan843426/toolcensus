@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `1.4.6` |
 | Status | requires_configuration |
-| Weekly downloads | 54015 |
+| Weekly downloads | 40664 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |

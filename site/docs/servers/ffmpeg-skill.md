@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `4.40.11` |
+| Latest observed version | `4.40.43` |
 | Status | crashed |
-| Weekly downloads | 21127 |
+| Weekly downloads | 18644 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -23,7 +23,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 316 |
+| `releases_last_90d` | 275 |
 | `median_days_between_releases` | 0.08 |
 | `repo_linked` | True |
 | `registry_listed` | False |

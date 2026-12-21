@@ -2,16 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.31.0` |
-| Status | ok |
-| Weekly downloads | 46434 |
-| Protocol version | 2025-11-25 |
-| Registry entry | io.github.YawLabs/ctxlint |
-| Surface hash | `sha256:e259f94b5a101b42` |
+| Latest observed version | `0.31.2` |
+| Status | crashed |
+| Weekly downloads | 32785 |
+| Protocol version | — |
+| Registry entry | not listed |
+| Surface hash | `—` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
-    - Consider `additionalProperties: false` on the input schema of 7 tool(s) so unexpected arguments are rejected.
+    - Consider listing the server in the official MCP Registry.
 
 
 
@@ -24,26 +24,16 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 13 |
-| `median_days_between_releases` | 0.69 |
+| `releases_last_90d` | 14 |
+| `median_days_between_releases` | 0.71 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (7)
+## Tools (0)
 
-| Tool | Annotations | Required declared | additionalProperties false | Tool hash |
-|---|---|---|---|---|
-| `ctxlint_audit` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `96455e82373b` |
-| `ctxlint_fix` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `ef01ee5721e6` |
-| `ctxlint_mcp_audit` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `563684e646e1` |
-| `ctxlint_session_audit` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `2d918d352deb` |
-| `ctxlint_skill_audit` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `9bfc149678f9` |
-| `ctxlint_token_report` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3c6ecbe459d0` |
-| `ctxlint_validate_path` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f6ecc836fb97` |
-
-
+No tools observed (server closed the connection).
 
 ## Change history
 

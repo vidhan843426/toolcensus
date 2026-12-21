@@ -4,12 +4,13 @@
 |---|---|
 | Latest observed version | `0.1.0` |
 | Status | ok |
-| Weekly downloads | 45400 |
+| Weekly downloads | 45514 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.cap-js/mcp-server |
+| Registry entry | not listed |
 | Surface hash | `sha256:97d093523e37c32c` |
 
 !!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
     - Consider `additionalProperties: false` on the input schema of 2 tool(s) so unexpected arguments are rejected.
 
 
@@ -23,10 +24,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 8 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 4 |
+| `releases_last_90d` | 3 |
 | `median_days_between_releases` | 18.13 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

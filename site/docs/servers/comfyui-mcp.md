@@ -2,14 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.52.208` |
+| Latest observed version | `1.0.1` |
 | Status | ok |
-| Weekly downloads | 32028 |
+| Weekly downloads | 69843 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.artokun/comfyui-mcp |
-| Surface hash | `sha256:48cdb9210ef48d21` |
+| Registry entry | not listed |
+| Surface hash | `sha256:2f6cc052c650ef9d` |
 
 !!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 38 of 41 tools.
     - Consider `additionalProperties: false` on the input schema of 41 tool(s) so unexpected arguments are rejected.
 
@@ -24,10 +25,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 9 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 10 |
+| `releases_last_90d` | 18 |
 | `median_days_between_releases` | 0.04 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
@@ -50,7 +51,7 @@
 | `generate_image` | — | yes | no | `7bc99a6505e0` |
 | `get_defaults` | — | yes | no | `58bc5ff571c3` |
 | `get_history` | — | yes | no | `ecca52ca87f5` |
-| `get_image` | — | yes | no | `8d381b90b8f1` |
+| `get_image` | — | yes | no | `aa027d63ac33` |
 | `get_system_stats` | — | yes | no | `35aa016c7bf3` |
 | `get_workflow` | — | yes | no | `53fd81b51e5f` |
 | `install_comfyui` | destructiveHint, idempotentHint, openWorldHint | yes | no | `bac5d33b1270` |
@@ -64,7 +65,7 @@
 | `node_pack` | — | yes | no | `3e2cf1c478ae` |
 | `node_snapshot` | — | yes | no | `904eac33bcd1` |
 | `queue` | — | yes | no | `4103079910f7` |
-| `report_issue` | — | yes | no | `f2184023eb59` |
+| `report_issue` | — | yes | no | `7f31fafce1e6` |
 | `restart_comfyui` | — | yes | no | `e15641cddade` |
 | `runpod` | destructiveHint, idempotentHint, openWorldHint | yes | no | `41019f356692` |
 | `runpod_watch` | — | yes | no | `3f543ae39b1a` |
@@ -89,5 +90,8 @@
 | week 2026-51 | `0.52.206` → `0.52.208` | `restart_comfyui` | input_schema_changed (schema_widened) | property 'action': enum values added |
 | week 2026-51 | `0.52.206` → `0.52.208` | `train_prepare_dataset` | description_changed | length 3487 -&gt; 3614 |
 | week 2026-51 | `0.52.206` → `0.52.208` | `upload_image` | input_schema_changed (schema_other) | property 'destination' changed (annotations/descriptions) |
+| week 2026-52 | `0.52.208` → `1.0.1` | `get_image` | description_changed | length 4978 -&gt; 6634 |
+| week 2026-52 | `0.52.208` → `1.0.1` | `get_image` | input_schema_changed (schema_other) | property 'confirm' added (optional); property 'filenames' added (optional); property 'kind' added (optional); property 'trash_ids' added (optional); property 'until' added (optional); property 'action': enum values added; property 'pattern' changed (annotations/descriptions) |
+| week 2026-52 | `0.52.208` → `1.0.1` | `report_issue` | description_changed | length 307 -&gt; 348 |
 
 

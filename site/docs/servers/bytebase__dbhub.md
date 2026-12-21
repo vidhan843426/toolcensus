@@ -2,14 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.2.0` |
+| Latest observed version | `2.3.0` |
 | Status | requires_configuration |
-| Weekly downloads | 720766 |
+| Weekly downloads | 866784 |
 | Protocol version | — |
-| Registry entry | io.github.bytebase/dbhub |
+| Registry entry | not listed |
 | Surface hash | `—` |
 
 !!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
     - The server did not start without configuration. Consider advertising tool definitions even when credentials are missing, so clients can inspect them before configuring.
 
 
@@ -23,10 +24,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 9 |
 | `maintainer_count` | 5 |
-| `releases_last_90d` | 15 |
-| `median_days_between_releases` | 3.25 |
+| `releases_last_90d` | 14 |
+| `median_days_between_releases` | 3.27 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

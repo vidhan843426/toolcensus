@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `1.5.0` |
 | Status | requires_configuration |
-| Weekly downloads | 231329 |
+| Weekly downloads | 157747 |
 | Protocol version | — |
 | Registry entry | ai.perplexity/mcp-server |
 | Surface hash | `—` |

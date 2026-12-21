@@ -2,12 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `3.0.0` |
+| Latest observed version | `3.3.12` |
 | Status | ok |
-| Weekly downloads | 19129 |
+| Weekly downloads | 24234 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.appium/appium-mcp |
-| Surface hash | `sha256:1f23bbf8a0d50e31` |
+| Registry entry | not listed |
+| Surface hash | `sha256:66ad5beda63b8366` |
+
+!!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
 
 
 
@@ -20,10 +23,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 16 |
 | `maintainer_count` | 5 |
-| `releases_last_90d` | 32 |
-| `median_days_between_releases` | 0.73 |
+| `releases_last_90d` | 49 |
+| `median_days_between_releases` | 0.65 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
@@ -43,7 +46,7 @@
 | `appium_gesture` | openWorldHint, readOnlyHint | yes | yes | `2bf62ebdd5f0` |
 | `appium_get_active_element` | openWorldHint, readOnlyHint | no | yes | `0ad5efad282e` |
 | `appium_get_element_attribute` | openWorldHint, readOnlyHint | yes | yes | `69ead406484a` |
-| `appium_get_page_source` | openWorldHint, readOnlyHint | no | yes | `7d793ebf7831` |
+| `appium_get_page_source` | openWorldHint, readOnlyHint | no | yes | `1c3cd3c1bddb` |
 | `appium_get_text` | openWorldHint, readOnlyHint | yes | yes | `a1efa1cc3dd6` |
 | `appium_get_window_size` | openWorldHint, readOnlyHint | no | yes | `d672b747ffba` |
 | `appium_mobile_clipboard` | openWorldHint, readOnlyHint | yes | yes | `006591b1b7aa` |
@@ -71,5 +74,6 @@
 | Observed | Version | Tool | Change | Details |
 |---|---|---|---|---|
 | week 2026-45 | `1.99.0` → `1.99.2` | `appium_screen_recording` | input_schema_changed (schema_other) | property 'videoScale': pattern changed |
+| week 2026-52 | `3.0.0` → `3.3.12` | `appium_get_page_source` | input_schema_changed (schema_other) | property 'selector' changed (annotations/descriptions) |
 
 

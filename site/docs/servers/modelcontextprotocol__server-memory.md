@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.2.3` |
+| Latest observed version | `2.2.4` |
 | Status | ok |
-| Weekly downloads | 222974 |
+| Weekly downloads | 226923 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:f0e6a2acaa6646ee` |
+| Surface hash | `sha256:756ccbd68b61a5a6` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -24,8 +24,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 3 |
 | `maintainer_count` | 6 |
-| `releases_last_90d` | 8 |
-| `median_days_between_releases` | 8.17 |
+| `releases_last_90d` | 9 |
+| `median_days_between_releases` | 8.6 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -35,14 +35,14 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `add_observations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `147c89e583f7` |
+| `add_observations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4d75680ae765` |
 | `create_entities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `60bce5ffea18` |
 | `create_relations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `99dd1feb7fed` |
 | `delete_entities` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e43bb6d53a07` |
 | `delete_observations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `e3a38069a901` |
 | `delete_relations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `cb091cb036ae` |
 | `open_nodes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `d7cb69f81228` |
-| `read_graph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `442f341a763a` |
+| `read_graph` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `89ac34d012f7` |
 | `search_nodes` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `edac315bc1ec` |
 
 
@@ -71,5 +71,7 @@
 | week 2026-47 | `2.1.0` → `2.1.1` | `delete_relations` | description_changed | length 50 -&gt; 378 |
 | week 2026-50 | `2.2.2` → `2.2.3` | `create_relations` | description_changed | length 106 -&gt; 259 |
 | week 2026-50 | `2.2.2` → `2.2.3` | `create_relations` | output_schema_changed |  |
+| week 2026-52 | `2.2.3` → `2.2.4` | `add_observations` | description_changed | length 64 -&gt; 216 |
+| week 2026-52 | `2.2.3` → `2.2.4` | `read_graph` | description_changed | length 266 -&gt; 370 |
 
 

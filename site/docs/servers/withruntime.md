@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.19.1` |
+| Latest observed version | `1.28.16` |
 | Status | ok |
-| Weekly downloads | 28656 |
+| Weekly downloads | 35133 |
 | Protocol version | 2025-11-25 |
 | Registry entry | com.withruntime/runtime |
-| Surface hash | `sha256:2da046e91bf01b2e` |
+| Surface hash | `sha256:efcd9bc8139a3cb6` |
 
 !!! tip "Improvement hints"
     - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 1 of 1 tools.
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 76 |
-| `median_days_between_releases` | 0.41 |
+| `releases_last_90d` | 126 |
+| `median_days_between_releases` | 0.14 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
@@ -34,10 +34,14 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `runtime_connect` | — | no | yes | `4ed71344b24f` |
+| `runtime_connect` | — | no | yes | `f25df04e92c7` |
 
 
 
 ## Change history
 
-No tool-definition changes observed.
+| Observed | Version | Tool | Change | Details |
+|---|---|---|---|---|
+| week 2026-52 | `1.19.1` → `1.28.16` | `runtime_connect` | description_changed | length 291 -&gt; 297 |
+
+

@@ -4,12 +4,13 @@
 |---|---|
 | Latest observed version | `0.3.3` |
 | Status | ok |
-| Weekly downloads | 75033 |
+| Weekly downloads | 74675 |
 | Protocol version | 2025-11-25 |
-| Registry entry | io.github.UI5/mcp-server |
+| Registry entry | not listed |
 | Surface hash | `sha256:1fba53a36e015611` |
 
 !!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
     - Consider `additionalProperties: false` on the input schema of 7 tool(s) so unexpected arguments are rejected.
 
 
@@ -26,7 +27,7 @@
 | `releases_last_90d` | 4 |
 | `median_days_between_releases` | 10.96 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

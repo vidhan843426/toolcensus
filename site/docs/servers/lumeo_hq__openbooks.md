@@ -2,16 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.2.8` |
+| Latest observed version | `0.3.3` |
 | Status | ok |
-| Weekly downloads | 30863 |
+| Weekly downloads | 23857 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.Sagexd08/openbooks-mcp |
 | Surface hash | `sha256:f580ffcbe124c4ce` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
-    - Consider whether the install-time script(s) (postinstall) are necessary; many users install with `--ignore-scripts`.
     - Consider `additionalProperties: false` on the input schema of 2 tool(s) so unexpected arguments are rejected.
 
 
@@ -21,12 +20,12 @@
 | Signal | Value |
 |---|---|
 | `has_provenance` | False |
-| `has_install_scripts` | True |
-| `install_scripts` | ['postinstall'] |
+| `has_install_scripts` | False |
+| `install_scripts` | — |
 | `direct_dependency_count` | 4 |
 | `maintainer_count` | 4 |
-| `releases_last_90d` | 13 |
-| `median_days_between_releases` | 0.48 |
+| `releases_last_90d` | 17 |
+| `median_days_between_releases` | 0.42 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 

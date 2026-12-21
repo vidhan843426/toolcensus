@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `30.4.2` |
 | Status | ok |
-| Weekly downloads | 15045 |
+| Weekly downloads | 16731 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.IgniteUI/igniteui-theming |
 | Surface hash | `sha256:1410fbd544f3a2bf` |
@@ -24,7 +24,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 3 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 15 |
+| `releases_last_90d` | 17 |
 | `median_days_between_releases` | 1.46 |
 | `repo_linked` | True |
 | `registry_listed` | True |

@@ -2,14 +2,15 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.43.2` |
+| Latest observed version | `0.47.0` |
 | Status | requires_configuration |
-| Weekly downloads | 17275 |
+| Weekly downloads | 15113 |
 | Protocol version | — |
-| Registry entry | io.github.b1ff/atlassian-dc-mcp-jira |
+| Registry entry | not listed |
 | Surface hash | `—` |
 
 !!! tip "Improvement hints"
+    - Consider listing the server in the official MCP Registry.
     - The server did not start without configuration. Consider advertising tool definitions even when credentials are missing, so clients can inspect them before configuring.
 
 
@@ -23,10 +24,10 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 4 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 18 |
+| `releases_last_90d` | 19 |
 | `median_days_between_releases` | 0.21 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 

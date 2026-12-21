@@ -2,15 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.0.576` |
-| Status | not_mcp |
-| Weekly downloads | 14360 |
+| Latest observed version | `0.0.594` |
+| Status | requires_configuration |
+| Weekly downloads | 21530 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
+    - The server did not start without configuration. Consider advertising tool definitions even when credentials are missing, so clients can inspect them before configuring.
 
 
 
@@ -21,9 +22,9 @@
 | `has_provenance` | True |
 | `has_install_scripts` | False |
 | `install_scripts` | — |
-| `direct_dependency_count` | 60 |
+| `direct_dependency_count` | 53 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 274 |
+| `releases_last_90d` | 268 |
 | `median_days_between_releases` | 0.28 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -32,7 +33,7 @@
 
 ## Tools (0)
 
-No tools observed (no complete answer within 60s).
+No tools observed (server closed the connection).
 
 ## Change history
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.16.0` |
+| Latest observed version | `1.17.0` |
 | Status | ok |
-| Weekly downloads | 3570710 |
+| Weekly downloads | 3710601 |
 | Protocol version | 2025-11-25 |
 | Registry entry | io.github.ChromeDevTools/chrome-devtools-mcp |
-| Surface hash | `sha256:cf3468ee38bdeb98` |
+| Surface hash | `sha256:51cbb02cdddb24c0` |
 
 
 
@@ -20,14 +20,14 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 8 |
-| `median_days_between_releases` | 5.67 |
+| `releases_last_90d` | 9 |
+| `median_days_between_releases` | 5.68 |
 | `repo_linked` | True |
 | `registry_listed` | True |
 
 
 
-## Tools (37)
+## Tools (38)
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@
 | `navigate_page` | readOnlyHint | yes | yes | `74ba9498f961` |
 | `new_page` | readOnlyHint | yes | yes | `debd9f89eb2a` |
 | `open_devtools` | readOnlyHint | yes | yes | `59584c2f6a86` |
+| `performance_analyze_custom_track` | readOnlyHint | yes | yes | `4239df3c4007` |
 | `performance_analyze_insight` | readOnlyHint | yes | yes | `f155d05fb475` |
 | `performance_start_trace` | readOnlyHint | yes | yes | `37e876a0cc19` |
 | `performance_stop_trace` | readOnlyHint | yes | yes | `52aa9f649258` |
@@ -58,13 +59,13 @@
 | `resize_page` | readOnlyHint | yes | yes | `d72e12d79237` |
 | `resolve_devtools_comment` | readOnlyHint | yes | yes | `5093b1af343a` |
 | `reveal_in_devtools` | readOnlyHint | yes | yes | `96ea6c9584ce` |
-| `screencast_start` | readOnlyHint | yes | yes | `a1a42df994a8` |
+| `screencast_start` | readOnlyHint | yes | yes | `f047b7e4d430` |
 | `screencast_stop` | readOnlyHint | yes | yes | `54030d4a8c85` |
 | `select_page` | readOnlyHint | yes | yes | `e2e65a2963bf` |
 | `set_logpoints` | readOnlyHint | yes | yes | `91cf9f244253` |
 | `take_heapsnapshot` | readOnlyHint | yes | yes | `6bf0c536a019` |
 | `take_screenshot` | readOnlyHint | yes | yes | `68a4eb802179` |
-| `take_snapshot` | readOnlyHint | yes | yes | `663e45047e74` |
+| `take_snapshot` | readOnlyHint | yes | yes | `4e54a6c4b866` |
 | `type_text` | readOnlyHint | yes | yes | `0602a661ed3d` |
 | `upload_file` | readOnlyHint | yes | yes | `ab7f2dbb65c5` |
 | `wait_for` | readOnlyHint | yes | yes | `7e0df49572f3` |
@@ -89,5 +90,9 @@
 | week 2026-51 | `1.15.0` → `1.16.0` | `resolve_devtools_comment` | tool_added |  |
 | week 2026-51 | `1.15.0` → `1.16.0` | `reveal_in_devtools` | tool_added |  |
 | week 2026-51 | `1.15.0` → `1.16.0` | `take_snapshot` | input_schema_changed (schema_widened) | property 'selector' added (optional) |
+| week 2026-52 | `1.16.0` → `1.17.0` | `performance_analyze_custom_track` | tool_added |  |
+| week 2026-52 | `1.16.0` → `1.17.0` | `screencast_start` | description_changed | length 57 -&gt; 110 |
+| week 2026-52 | `1.16.0` → `1.17.0` | `screencast_start` | input_schema_changed (schema_widened) | property 'browserWindow' added (optional) |
+| week 2026-52 | `1.16.0` → `1.17.0` | `take_snapshot` | input_schema_changed (schema_narrowed) | property 'selector' removed |
 
 

@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.1.1184` |
+| Latest observed version | `0.1.1203` |
 | Status | ok |
-| Weekly downloads | 13163 |
+| Weekly downloads | 13292 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:a6a993edc9e8be01` |
+| Surface hash | `sha256:caf546f732f57c2c` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -27,7 +27,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 2 |
 | `maintainer_count` | 2 |
-| `releases_last_90d` | 322 |
+| `releases_last_90d` | 311 |
 | `median_days_between_releases` | 0.03 |
 | `repo_linked` | False |
 | `registry_listed` | False |
@@ -65,9 +65,9 @@
 | `check_rubric` | — | yes | yes | `7028b47999fe` |
 | `commit_blueprint` | — | yes | no | `c669b4c3831f` |
 | `complete_sender_research` | — | no | yes | `e02054d8289f` |
-| `confirm_harvest_job_companies` | — | yes | yes | `e3e5b119ee95` |
+| `confirm_harvest_job_companies` | — | yes | yes | `2935a269eb89` |
 | `confirm_lead_list` | — | yes | no | `1410ec55a629` |
-| `confirm_prospeo_company_accounts` | — | yes | no | `980ec5825a1e` |
+| `confirm_prospeo_company_accounts` | — | yes | no | `473278443f5b` |
 | `copy_sender_config` | — | yes | yes | `e3c483a6be76` |
 | `create_campaign` | — | no | no | `bf387d047ffc` |
 | `create_campaign_experiment` | — | yes | yes | `44dd7ac10149` |
@@ -76,7 +76,7 @@
 | `create_table` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6499247b7254` |
 | `create_workflow_table` | — | yes | no | `8fb4f39c995a` |
 | `create_workspace` | — | yes | yes | `58ee4fd1a4e0` |
-| `customer_program` | — | yes | yes | `5e0d53faaed5` |
+| `customer_program` | — | yes | yes | `d9f2f5288a76` |
 | `decide_agent_endpoint_proposal` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `392013c075a6` |
 | `decide_dream_proposal` | — | yes | yes | `cd8e86018dc1` |
 | `delete_battle_card` | — | yes | yes | `fe33a2cc7bfa` |
@@ -107,7 +107,7 @@
 | `get_campaign_refill_state` | — | yes | yes | `29fa045e732f` |
 | `get_campaign_table_schema` | — | no | yes | `46a39cb9e686` |
 | `get_campaign_waterfall` | — | no | yes | `874c97dc7002` |
-| `get_campaigns` | — | no | no | `2ded89b7285d` |
+| `get_campaigns` | — | no | no | `0b6365d8ee1c` |
 | `get_column_schema` | — | no | yes | `f82a6d39ead2` |
 | `get_company_info` | — | no | yes | `9e13337888e9` |
 | `get_engage_memory` | — | no | yes | `25e5e4605421` |
@@ -134,8 +134,8 @@
 | `get_sender` | — | yes | yes | `0f72bcbe096e` |
 | `get_sender_routing` | — | no | yes | `b49fc9ed072c` |
 | `get_source_scout_registry` | — | no | yes | `43a28be1cfa5` |
-| `get_subskill_asset` | — | yes | yes | `ca5a90eff0b2` |
-| `get_subskill_prompt` | — | yes | yes | `ff18d34f5923` |
+| `get_subskill_asset` | — | yes | yes | `64ed764ec4f4` |
+| `get_subskill_prompt` | — | yes | yes | `dcc10f4f0038` |
 | `get_table_rows` | — | yes | no | `eb0cd0b6c2ec` |
 | `get_user_posts` | — | yes | no | `fd51d7cd1ef2` |
 | `get_workspace` | — | yes | yes | `f040378f2b67` |
@@ -164,7 +164,7 @@
 | `load_csv_dnc_entries` | — | no | no | `fe7a8ed4b529` |
 | `load_csv_domains` | — | yes | no | `5c8aeadd7066` |
 | `load_csv_linkedin_leads` | — | yes | no | `2c314f7b3316` |
-| `lookup_sales_nav_filter` | — | yes | no | `044cab8a857d` |
+| `lookup_sales_nav_filter` | — | yes | no | `28b67a5a4374` |
 | `mark_post_published` | — | yes | yes | `ecbab16e58b6` |
 | `migrate_flat_configs` | — | yes | yes | `888c7d17e1ca` |
 | `opportunity_sequence_enroll` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `2273e022e277` |
@@ -179,13 +179,13 @@
 | `publish_agent_endpoint` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `1c37c2c02194` |
 | `publish_campaign_page` | — | yes | yes | `c09b89487a9b` |
 | `publish_pre_call_brief` | — | yes | yes | `e1c2db9142ea` |
-| `queue_campaign_cells` | — | yes | yes | `0df7c14580dc` |
+| `queue_campaign_cells` | — | yes | yes | `8b7b2f62fa0e` |
 | `queue_cells` | — | yes | no | `b87a6efbaedc` |
 | `read_slack_history` | — | no | yes | `c7718accc1f0` |
 | `record_campaign_review_batch` | — | yes | yes | `05322979c537` |
 | `record_engage_proven_search` | — | yes | yes | `3bc3124d03e6` |
 | `refill_sends` | — | no | yes | `14c5526c2388` |
-| `refill_v3_advance` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f9b4d09bc910` |
+| `refill_v3_advance` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ec061063a29d` |
 | `refill_v3_continue` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `3d1027911e8d` |
 | `refill_v3_edit_selected_campaign` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `f31391b944ae` |
 | `refill_v3_fill_ready` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `82d87abcda45` |
@@ -193,7 +193,7 @@
 | `refresh_paid_inmail_credits` | — | yes | yes | `376a52060a85` |
 | `refresh_sender_engagement` | — | yes | yes | `9f2c5a30d538` |
 | `reissue_find_leads_watch_link` | — | yes | yes | `429afb74f7f3` |
-| `render_first_campaign_message` | — | yes | yes | `5870a235900b` |
+| `render_first_campaign_message` | — | yes | yes | `31c10aee64b4` |
 | `render_linkedin_post_preview` | — | no | yes | `4de1aa69d652` |
 | `reorder_columns` | — | yes | yes | `235096970596` |
 | `report_agent_issue` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `172c87ff67be` |
@@ -211,15 +211,15 @@
 | `search_apollo` | — | no | no | `b450d9febfa5` |
 | `search_available_integrations` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `ace9eeff391d` |
 | `search_engagement_posts` | — | yes | yes | `797365ac7167` |
-| `search_harvest_jobs` | — | no | yes | `0e2f0ce51d98` |
+| `search_harvest_jobs` | — | no | yes | `3f6092f76d2b` |
 | `search_inbox_threads` | destructiveHint, openWorldHint, readOnlyHint | no | yes | `3ab783a5b687` |
 | `search_prospeo` | — | yes | no | `49d1a6123fa5` |
-| `search_prospeo_companies` | — | no | no | `ee78696e7235` |
-| `search_sales_nav` | — | yes | no | `5064455a757a` |
-| `search_signals` | — | no | no | `2132492443d4` |
+| `search_prospeo_companies` | — | no | no | `d717ed1961e6` |
+| `search_sales_nav` | — | yes | no | `95c7071f9df6` |
+| `search_signals` | — | no | no | `3b3334e7f0f7` |
 | `search_subskill_prompts` | — | yes | yes | `2dcd2b7511dc` |
 | `search_workspace_brain` | — | yes | yes | `876ba7ccd4de` |
-| `select_campaign_cells` | — | yes | yes | `cea19c96231d` |
+| `select_campaign_cells` | — | yes | yes | `922ab0167b4a` |
 | `select_necessary_rubrics` | — | yes | yes | `07d01104abaa` |
 | `select_promising_posts` | — | yes | no | `c2329297b97d` |
 | `send_inbox_draft` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `6583d5a448cd` |
@@ -237,7 +237,7 @@
 | `setup_evergreen_campaigns` | — | no | yes | `8f30a00e4a56` |
 | `snapshot_workspace_brain` | — | no | yes | `25b04adf4d9c` |
 | `start_campaign` | — | yes | no | `0a3bc5063a02` |
-| `start_campaign_message_preparation` | — | yes | yes | `6a99b4408c6c` |
+| `start_campaign_message_preparation` | — | yes | yes | `4873f38d1c26` |
 | `start_cli_login` | — | yes | yes | `5fa4f3492902` |
 | `start_direct_campaign` | — | yes | no | `48e144c2b54a` |
 | `start_integration_connection` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | yes | `a5ec520951de` |
@@ -256,7 +256,7 @@
 | `update_published_post_metrics` | — | yes | yes | `d951dbf9fcb1` |
 | `update_rubric_item` | — | yes | yes | `06b3d647bb65` |
 | `upload_post_media` | — | yes | no | `510cc0bfe94c` |
-| `upsert_battle_card` | — | no | yes | `1cf85e7d4cb1` |
+| `upsert_battle_card` | — | no | yes | `d4f6885b4280` |
 | `upsert_engage_tracked_person` | — | yes | yes | `6c7a21aaab3b` |
 | `upsert_rubric` | — | yes | no | `6c2093ca8cdc` |
 | `validate_campaign1_kickoff_handoff` | — | yes | yes | `b6d4486e97ca` |
@@ -328,5 +328,25 @@
 | week 2026-51 | `0.1.1141` → `0.1.1184` | `update_campaign` | input_schema_changed (schema_other) | property 'customWriterEndpointAskedByCustomer' added (optional); property 'experimentArmKey' added (optional); property 'experimentId' added (optional); property 'experimentWeight' added (optional); property 'followUpScheduleOverride' added (optional); property 'maxFollowUps' added (optional); property 'conversationAskedByCustomer' changed (annotations/descriptions) |
 | week 2026-51 | `0.1.1141` → `0.1.1184` | `update_inbox_draft` | input_schema_changed (schema_widened) | property 'workspaceId' added (optional) |
 | week 2026-51 | `0.1.1141` → `0.1.1184` | `write_with_claude` | description_changed | length 418 -&gt; 597 |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `confirm_harvest_job_companies` | input_schema_changed (schema_widened) | property 'workspaceId' added (optional) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `confirm_prospeo_company_accounts` | input_schema_changed (schema_widened) | property 'workspaceId' added (optional) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `customer_program` | description_changed | length 4817 -&gt; 4940 |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `customer_program` | input_schema_changed (schema_other) | property 'askIdentity' changed (annotations/descriptions) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `get_campaigns` | description_changed | length 101 -&gt; 207 |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `get_subskill_asset` | input_schema_changed (schema_widened) | property 'subskillName': enum values added |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `get_subskill_prompt` | input_schema_changed (schema_widened) | property 'subskillName': enum values added |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `lookup_sales_nav_filter` | input_schema_changed (schema_widened) | property 'workspaceId' added (optional) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `queue_campaign_cells` | input_schema_changed (schema_other) | property 'rowSelector' changed (annotations/descriptions) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `refill_v3_advance` | description_changed | length 2354 -&gt; 2467 |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `refill_v3_advance` | output_schema_changed |  |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `render_first_campaign_message` | description_changed | length 2882 -&gt; 3043 |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `render_first_campaign_message` | input_schema_changed (schema_other) | property 'alternative' added (optional); property 'answers' added (optional); property 'cardIds' added (optional); property 'email' added (optional); property 'event' added (optional); property 'firstName' added (optional); property 'linkedinProfileUrl' added (optional); property 'prospect' added (optional); property 'teammates' added (optional); property 'kind': enum values added; property 'comp… |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `search_harvest_jobs` | input_schema_changed (schema_widened) | property 'workspaceId' added (optional) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `search_prospeo_companies` | input_schema_changed (schema_widened) | property 'workspaceId' added (optional) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `search_sales_nav` | input_schema_changed (schema_widened) | property 'workspaceId' added (optional) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `search_signals` | input_schema_changed (schema_widened) | property 'workspaceId' added (optional) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `select_campaign_cells` | input_schema_changed (schema_other) | property 'rowSelector' changed (annotations/descriptions) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `start_campaign_message_preparation` | input_schema_changed (schema_other) | property 'rowSelector' changed (annotations/descriptions) |
+| week 2026-52 | `0.1.1184` → `0.1.1203` | `upsert_battle_card` | input_schema_changed (schema_other) | property 'targetPersonas' added (optional); property 'initialDrafts': maxItems changed; property 'refreshDrafts': maxItems changed |
 
 

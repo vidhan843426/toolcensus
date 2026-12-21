@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `4.0.0` |
 | Status | ok |
-| Weekly downloads | 23696 |
+| Weekly downloads | 16502 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
 | Surface hash | `sha256:5dab2f5f60026f6c` |
@@ -25,7 +25,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 4 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 3 |
+| `releases_last_90d` | 2 |
 | `median_days_between_releases` | 0.38 |
 | `repo_linked` | True |
 | `registry_listed` | False |

@@ -4,7 +4,7 @@
 |---|---|
 | Latest observed version | `0.13.3` |
 | Status | timeout |
-| Weekly downloads | 33635 |
+| Weekly downloads | 18035 |
 | Protocol version | — |
 | Registry entry | dev.emailmd/emailmd |
 | Surface hash | `—` |

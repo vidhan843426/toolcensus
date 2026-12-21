@@ -3,14 +3,15 @@
 | | |
 |---|---|
 | Latest observed version | `2.2.0` |
-| Status | ok |
-| Weekly downloads | 32389 |
-| Protocol version | 2025-11-25 |
-| Registry entry | io.github.brave/brave-search-mcp-server |
-| Surface hash | `sha256:a93e371dc550127f` |
+| Status | requires_configuration |
+| Weekly downloads | 32498 |
+| Protocol version | — |
+| Registry entry | not listed |
+| Surface hash | `—` |
 
 !!! tip "Improvement hints"
-    - Consider `additionalProperties: false` on the input schema of 9 tool(s) so unexpected arguments are rejected.
+    - Consider listing the server in the official MCP Registry.
+    - The server did not start without configuration. Consider advertising tool definitions even when credentials are missing, so clients can inspect them before configuring.
 
 
 
@@ -23,28 +24,16 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 6 |
 | `maintainer_count` | 10 |
-| `releases_last_90d` | 3 |
+| `releases_last_90d` | 2 |
 | `median_days_between_releases` | 0.05 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (9)
+## Tools (0)
 
-| Tool | Annotations | Required declared | additionalProperties false | Tool hash |
-|---|---|---|---|---|
-| `brave_answers` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `761976879d0a` |
-| `brave_image_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `73ac0ce74dbd` |
-| `brave_llm_context` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `eea9f08b16a7` |
-| `brave_local_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4de30c7b32fd` |
-| `brave_news_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `77864f4b41d8` |
-| `brave_place_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3e00057da890` |
-| `brave_summarizer` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `7ab28f7960bc` |
-| `brave_video_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `19136dd15bab` |
-| `brave_web_search` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6469ca7263c7` |
-
-
+No tools observed (server closed the connection).
 
 ## Change history
 

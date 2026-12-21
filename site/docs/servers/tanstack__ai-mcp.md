@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Latest observed version | `1.4.1` |
-| Status | install_failed |
-| Weekly downloads | 346708 |
+| Latest observed version | `1.5.0` |
+| Status | crashed |
+| Weekly downloads | 385695 |
 | Protocol version | — |
 | Registry entry | not listed |
 | Surface hash | `—` |
@@ -23,8 +23,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 3 |
-| `releases_last_90d` | 25 |
-| `median_days_between_releases` | 2.49 |
+| `releases_last_90d` | 22 |
+| `median_days_between_releases` | 2.56 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -32,7 +32,7 @@
 
 ## Tools (0)
 
-No tools observed ( matching version found for @tanstack/ai@^1.14.0. npm error notarget In most cases you or one of your dependencies are requesting npm error notarget a package version that doesn't exist. npm error A …).
+No tools observed (server closed the connection).
 
 ## Change history
 

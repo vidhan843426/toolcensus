@@ -2,16 +2,16 @@
 
 | | |
 |---|---|
-| Latest observed version | `2.9.3` |
-| Status | ok |
-| Weekly downloads | 31566 |
-| Protocol version | 2025-11-25 |
-| Registry entry | io.github.browserstack/mcp-server |
-| Surface hash | `sha256:d2e4aab6bc9276ef` |
+| Latest observed version | `2.10.2` |
+| Status | requires_configuration |
+| Weekly downloads | 31952 |
+| Protocol version | — |
+| Registry entry | not listed |
+| Surface hash | `—` |
 
 !!! tip "Improvement hints"
-    - Consider adding tool annotations (`readOnlyHint`, `destructiveHint`, ...) to 1 of 50 tools.
-    - Consider `additionalProperties: false` on the input schema of 49 tool(s) so unexpected arguments are rejected.
+    - Consider listing the server in the official MCP Registry.
+    - The server did not start without configuration. Consider advertising tool definitions even when credentials are missing, so clients can inspect them before configuring.
 
 
 
@@ -24,69 +24,16 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 14 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 96 |
+| `releases_last_90d` | 94 |
 | `median_days_between_releases` | 0.58 |
 | `repo_linked` | True |
-| `registry_listed` | True |
+| `registry_listed` | False |
 
 
 
-## Tools (50)
+## Tools (0)
 
-| Tool | Annotations | Required declared | additionalProperties false | Tool hash |
-|---|---|---|---|---|
-| `addPercySnapshotCommands` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `470230e6c034` |
-| `addTestResult` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `2b28dc7bc058` |
-| `askBrowserStackAI` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `44b80282553e` |
-| `createAccessibilityAuthConfig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `ce09a0d9fd15` |
-| `createLCASteps` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `48a9017d74e4` |
-| `createProjectOrFolder` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e2a684d1ebbd` |
-| `createTestCase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `96ac3b64100b` |
-| `createTestRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3a2a044e0fff` |
-| `describeCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `ec5824a46d90` |
-| `describeEntity` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4bcbb2b20f92` |
-| `expandPercyVisualTesting` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `b564655f9cb7` |
-| `fetchAccessibilityIssues` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `d1fcf79541e9` |
-| `fetchAutomationScreenshots` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f8ebf936acc1` |
-| `fetchBuildInsights` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `1993fc8ec583` |
-| `fetchPercyChanges` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `3713154564de` |
-| `fetchRCA` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `669eec694df9` |
-| `fetchSelfHealedSelectors` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e7de36110721` |
-| `getAccessibilityAuthConfig` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `a70b10eaf5a2` |
-| `getBuildId` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f48c59460529` |
-| `getFailureLogs` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `50fd97bd32ba` |
-| `getSubTestPlan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `00e2f11a23b1` |
-| `getTestPlan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `849e2117283b` |
-| `invokeCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `e4565e3f7980` |
-| `listBuildId` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `5702c17e6f16` |
-| `listFolders` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fed8f57a5f9f` |
-| `listProducts` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f1e31628e46a` |
-| `listSessions` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `1f04b5186279` |
-| `listSubTestPlans` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `9bacf442c316` |
-| `listTestCaseTemplates` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `6ff0cc4763de` |
-| `listTestCases` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `89062cd4fac9` |
-| `listTestFiles` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `f492f8213996` |
-| `listTestIds` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `651687aa9518` |
-| `listTestPlans` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `919fb2363454` |
-| `listTestRuns` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `70ea9abf7f3a` |
-| `managePercyBuildApproval` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `5635eb86ad4e` |
-| `percyVisualTestIntegrationAgent` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `46731c762a53` |
-| `prepareSelfHealingPlan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f4c2a44ddd2f` |
-| `runAppLiveSession` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `94adddda460b` |
-| `runAppTestsOnBrowserStack` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `f88fd640ceee` |
-| `runBrowserLiveSession` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4bbd5758f356` |
-| `runPercyScan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `fe2d509295d3` |
-| `searchCapability` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `353bb3dd75f8` |
-| `setupBrowserStackAppAutomateTests` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `946541dc7984` |
-| `setupBrowserStackAutomateTests` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `229266611249` |
-| `startAccessibilityScan` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `30cc91306861` |
-| `submitFeedback` | — | yes | no | `2bf20ada29c1` |
-| `takeAppScreenshot` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `6bc2527a2427` |
-| `testManagementAIAgents` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `bb643a8873a3` |
-| `updateTestCase` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `456757fa48c2` |
-| `updateTestRun` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `4487c369f00e` |
-
-
+No tools observed (server closed the connection).
 
 ## Change history
 

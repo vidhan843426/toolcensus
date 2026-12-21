@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `0.33.0` |
+| Latest observed version | `0.39.0` |
 | Status | ok |
-| Weekly downloads | 174673 |
+| Weekly downloads | 145972 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:653a32f19274547a` |
+| Surface hash | `sha256:4cb0effd00961302` |
 
 !!! tip "Improvement hints"
     - Consider listing the server in the official MCP Registry.
@@ -25,7 +25,7 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 0 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 118 |
+| `releases_last_90d` | 166 |
 | `median_days_between_releases` | 0.01 |
 | `repo_linked` | True |
 | `registry_listed` | False |
@@ -36,7 +36,7 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `wpm` | — | yes | no | `9b43c1473955` |
+| `wpm` | — | yes | no | `e8ea4dd1b9d7` |
 
 
 
@@ -47,5 +47,7 @@
 | week 2026-50 | `0.17.0` → `0.24.1` | `wpm` | input_schema_changed (schema_other) | schema changed |
 | week 2026-51 | `0.24.1` → `0.33.0` | `wpm` | description_changed | length 9655 -&gt; 16222 |
 | week 2026-51 | `0.24.1` → `0.33.0` | `wpm` | input_schema_changed (schema_widened) | property 'action': enum values added |
+| week 2026-52 | `0.33.0` → `0.39.0` | `wpm` | description_changed | length 16222 -&gt; 3153 |
+| week 2026-52 | `0.33.0` → `0.39.0` | `wpm` | input_schema_changed (schema_widened) | property 'action': enum values added |
 
 

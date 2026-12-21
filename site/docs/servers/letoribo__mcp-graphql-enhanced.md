@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Latest observed version | `5.2.1` |
+| Latest observed version | `5.4.4` |
 | Status | ok |
-| Weekly downloads | 61600 |
+| Weekly downloads | 59747 |
 | Protocol version | 2025-11-25 |
 | Registry entry | not listed |
-| Surface hash | `sha256:ffed93769ea468fb` |
+| Surface hash | `sha256:c638bff168a408e9` |
 
 !!! tip "Improvement hints"
     - Consider publishing from CI with npm provenance (`npm publish --provenance`).
@@ -25,8 +25,8 @@
 | `install_scripts` | — |
 | `direct_dependency_count` | 5 |
 | `maintainer_count` | 1 |
-| `releases_last_90d` | 22 |
-| `median_days_between_releases` | 1.27 |
+| `releases_last_90d` | 29 |
+| `median_days_between_releases` | 1.17 |
 | `repo_linked` | True |
 | `registry_listed` | False |
 
@@ -36,8 +36,8 @@
 
 | Tool | Annotations | Required declared | additionalProperties false | Tool hash |
 |---|---|---|---|---|
-| `introspect-schema` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `3ce81bf1a5d6` |
-| `query-graphql` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `8fef03f99981` |
+| `introspect-schema` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | no | no | `4134becbc0c6` |
+| `query-graphql` | destructiveHint, idempotentHint, openWorldHint, readOnlyHint | yes | no | `030cdba1e743` |
 
 
 
@@ -53,5 +53,8 @@
 | week 2026-51 | `5.1.0` → `5.2.1` | `introspect-schema` | input_schema_changed (schema_widened) | property 'filter' added (optional) |
 | week 2026-51 | `5.1.0` → `5.2.1` | `introspect-schema` | annotations_changed |  |
 | week 2026-51 | `5.1.0` → `5.2.1` | `query-graphql` | annotations_changed |  |
+| week 2026-52 | `5.2.1` → `5.4.4` | `introspect-schema` | description_changed | length 651 -&gt; 973 |
+| week 2026-52 | `5.2.1` → `5.4.4` | `query-graphql` | description_changed | length 489 -&gt; 814 |
+| week 2026-52 | `5.2.1` → `5.4.4` | `query-graphql` | input_schema_changed (schema_other) | property 'validateOnly' added (optional); property 'endpoint' changed (annotations/descriptions) |
 
 
